@@ -11,6 +11,7 @@
 :root{color-scheme:light;--bg:light-dark(#f4f7f5,#0a110e);--card:light-dark(#fff,#111b17);--ink:light-dark(#10231b,#e6eeea);--mute:light-dark(#5f6f68,#92a59c);--line:light-dark(#e2e9e5,#213029);--soft:light-dark(#eff5f1,#16231e);--em:#0a8445;--gold:#e9a23b}
 :root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 Inter,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -187,6 +188,19 @@ textarea{min-height:84px;resize:vertical}
 .cd h4{font-size:17px}.cd p{margin:0;color:var(--mute);font-size:14px}
 .cd .row>:not(.ci){flex:1 1 120px;width:auto}
 .mk{width:72px;min-height:38px;padding:6px 8px;text-align:center}
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.gc{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.gc:hover{box-shadow:0 16px 30px -20px rgba(10,110,60,.55);transform:translateY(-2px)}
+.gch{display:flex;gap:12px;align-items:center;padding:16px;background:linear-gradient(115deg,#e6f6ec,#fff 75%)}
+.gph{display:flex;flex:none}.gph .av{border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.14);font-size:15px}.gph .av+.av{margin-left:-16px}
+.gch b{font-size:16px;display:block;line-height:1.25}.gch small{color:var(--mute);font-size:13px}
+.gcb{padding:12px 16px 14px;display:grid;gap:7px;font-size:14px}
+.gline{display:flex;gap:9px;align-items:flex-start;color:var(--mute)}.gline svg{flex:none;margin-top:2px;color:var(--em)}.gline b{color:var(--ink);font-weight:600}
+.kids{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.kid{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:3px 11px 3px 3px;background:var(--soft);font-size:13px;font-weight:600;min-height:34px}
+.kid:hover{border-color:var(--em)}.kid .av{width:28px;height:28px;font-size:10.5px}.kid small{font-weight:500;color:var(--mute)}
+.gcf{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 16px;border-top:1px solid var(--line);margin-top:auto}
+.anim .gc{animation:fu .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:.15s}
 .kvl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 24px}
 .kvl div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
 .kvl span{color:var(--mute)}.kvl b{font-weight:600;text-align:end;overflow-wrap:anywhere}
@@ -411,7 +425,7 @@ search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',plus:'<path d
 dl:'<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/>',trash:'<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
 eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',id:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.6-2.2 3-2.2s2.5.7 3 2.2M14 10h4M14 14h3"/>',
 rcpt:'<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/>',up:'<path d="M12 19V5M5 12l7-7 7 7"/>',down:'<path d="M12 5v14M19 12l-7 7-7-7"/>',
-copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',check:'<path d="m5 12 5 5 9-10"/>',back:'<path d="M15 18l-6-6 6-6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',file:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>'};
+copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',check:'<path d="m5 12 5 5 9-10"/>',back:'<path d="M15 18l-6-6 6-6"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',file:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',pin:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'};
 const ic=(n,s=20)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]||""}</svg>`;
 $(".hbg").innerHTML=ic("menu",22);$("#gsw").insertAdjacentHTML("afterbegin",ic("search",19));$("#pvdl").innerHTML=ic("dl",18)+"<span>Download PDF (A4)</span>";$("#pvpr").innerHTML=ic("printer",18)+"<span>Print / Save PDF</span>";
 
@@ -428,7 +442,7 @@ outCats:["Salaries","Food & Groceries","Electricity","Rent","Gas & Water","Stati
 undertaking:"মাদরাসার সকল নিয়ম-কানুন ও শৃঙ্খলা মেনে চলতে আমার সন্তানকে উৎসাহিত করব। | I will encourage my child to follow all rules and discipline of the madrasah.\nনির্ধারিত সময়ের মধ্যে মাসিক বেতন ও অন্যান্য ফি পরিশোধ করব। | I will pay the monthly tuition and other fees on time.\nকর্তৃপক্ষের অনুমতি ছাড়া ছাত্রকে ছুটিতে নিয়ে যাব না। | I will not take my child on leave without the authority's permission.\nনিয়মিত উপস্থিতি, পড়াশোনা ও আচরণের খোঁজখবর রাখব। | I will keep track of my child's attendance, studies and conduct.\nশৃঙ্খলাভঙ্গের ক্ষেত্রে কর্তৃপক্ষের সিদ্ধান্ত মেনে নেব। | I will accept the authority's decision in any case of indiscipline.\nমাদরাসা ত্যাগ করলে সকল বকেয়া পরিশোধ করে ছাড়পত্র গ্রহণ করব। | If my child leaves, I will clear all dues and collect the transfer certificate."};
 const MONTHLY="Monthly Tuition";
 const S={db:null,dl:null,cfg:{},apps:[],students:[],staff:[],exams:[],fees:{},ledger:{},att:{},satt:{},photos:{},photosAll:false,yr:NOWY,note:"",since:"",yrSubs:[],loadedMo:{}};
-const U={admQ:"",admSt:"",q:"",cls:"",stat:"active",res:"",gq:"",gcls:"",tq:"",attD:today(),attC:"",ad:{},adirty:{},sattD:today(),sd:{},sdirty:{},regT:"students",regMo:curYM(),regC:"",hz:"",hzLogs:null,hzFor:null,exam:null,mk:null,mkFor:null,feeMo:curYM(),feeC:"",feeQ:"",dueC:"",salMo:curYM(),accMo:curYM()};
+const U={gf:"",admQ:"",admSt:"",q:"",cls:"",stat:"active",res:"",gq:"",gcls:"",tq:"",attD:today(),attC:"",ad:{},adirty:{},sattD:today(),sd:{},sdirty:{},regT:"students",regMo:curYM(),regC:"",hz:"",hzLogs:null,hzFor:null,exam:null,mk:null,mkFor:null,feeMo:curYM(),feeC:"",feeQ:"",dueC:"",salMo:curYM(),accMo:curYM()};
 const cfg=()=>{const c={...DEF,...S.cfg};if(!c.outCats.includes("Salaries"))c.outCats=["Salaries",...c.outCats];return c};
 const act=()=>S.students.filter(s=>s.status!=="left");
 const stu=id=>S.students.find(s=>s.id===id);
@@ -633,15 +647,48 @@ async function viewStudent(id){const s=stu(id);if(!s)return;await Promise.all([l
 
 /* --- guardians --- */
 const gKey=s=>{const p=String(s.phone||s.fatherPhone||"").replace(/\D/g,"").slice(-10);return p||"n:"+(s.father||s.id)};
-const guardians=cls=>{const m=new Map();act().forEach(s=>{const k=gKey(s);if(!m.has(k))m.set(k,{k,father:s.father,mother:s.mother,phone:s.phone,fatherPhone:s.fatherPhone,motherPhone:s.motherPhone,occ:s.fatherOcc,address:s.address,kids:[]});m.get(k).kids.push(s)});return [...m.values()].filter(g=>!cls||g.kids.some(s=>s.cls===cls)).sort((a,b)=>(a.father||"").localeCompare(b.father||""))};
+const GF=["father","fatherPhone","fatherOcc","fatherNid","mother","motherPhone","motherOcc","motherNid","phone","lgName","lgRel","lgOcc","lgPhone","address","permAddr"];
+const guardians=cls=>{const m=new Map();act().sort(byRoll).forEach(s=>{const k=gKey(s);if(!m.has(k)){const g={k,kids:[]};GF.forEach(f=>g[f]=s[f]);g.occ=s.fatherOcc;m.set(k,g)}const g=m.get(k);GF.forEach(f=>{if(!g[f]&&s[f])g[f]=s[f]});g.kids.push(s)});return [...m.values()].filter(g=>!cls||g.kids.some(s=>s.cls===cls)).sort((a,b)=>(a.father||"").localeCompare(b.father||""))};
+const famPh=(g,x)=>{const k=g.kids.find(c=>isImg(S.photos[c.id+x]));return k?k.id+x:g.k+x};
+const famDue=g=>g.kids.reduce((a,c)=>a+dueM(c).length*(+c.fee||0),0);
+const attPct=id=>{const ym=curYM();let p=0,t=0;Object.values(S.att).forEach(a=>{const v=a.rec?.[id];if(v&&a.date.startsWith(ym)){t++;if(v!=="A"&&v!=="E")p++}});return t?Math.round(p/t*100):null};
+const telA=(n,cls="btn ghost sm")=>n?`<a class="${cls}" href="tel:${esc(String(n).replace(/[^\d+]/g,""))}">${ic("phone",16)}<span>Call</span></a>`:"";
+let G_PH=false;
 R.guardians=()=>{
-  const q=U.gq.toLowerCase(),gs=guardians(U.gcls).filter(g=>!q||[g.father,g.mother,g.phone,...g.kids.map(k=>k.name)].some(x=>String(x||"").toLowerCase().includes(q)));
-  const all=guardians(),multi=all.filter(g=>g.kids.length>1).length;
-  return banner("home","People","Guardians","Parents and local guardians, grouped by family contact number",P("guardians","Print contact list"))+
-  `<div class="kg">${kpi("Families",nf(all.length),"Unique guardian contacts","home","#0f7a4f")}${kpi("Families with siblings",nf(multi),"More than one child enrolled","users","#7c3aed")}${kpi("Guardians with dues",nf(all.filter(g=>g.kids.some(k=>dueM(k).length)).length),"At least one unpaid month","alert","#d97706")}</div>`+
-  panel("Guardian directory",`${gs.length} families`,`<div class="fb"><input class="grow" id="gq2" placeholder="Search guardian, phone or child…" value="${esc(U.gq)}">${clsSel("gcls",U.gcls)}</div><div id="list">${
-  table([["Guardian"],["Contact"],["Mother"],["Children"],["Dues",1],[""]],gs.map(g=>{const due=g.kids.reduce((a,k)=>a+dueM(k).length*(+k.fee||0),0);return `<tr><td>${pc(g.father||"—","Father"+(g.occ?" · "+g.occ:""),g.k)}</td><td><b>${esc(g.phone)}</b>${g.fatherPhone&&g.fatherPhone!==g.phone?`<div class="mute small">Father: ${esc(g.fatherPhone)}</div>`:""}</td><td>${esc(g.mother||"—")}<div class="mute small">${esc(g.motherPhone||"")}</div></td><td>${g.kids.map(k=>`<button class="btn ghost sm" style="margin:2px" data-a="view-student" data-id="${esc(k.id)}">${esc(k.name)} · ${esc(k.cls)}</button>`).join("")}</td><td class="r">${due?`<b style="color:#d97706">${tk(due)}</b>`:tg("Clear")}</td><td>${due?`<button class="btn ghost sm" data-a="remind-g" data-k="${esc(g.k)}">${ic("copy",16)}Reminder</button>`:""}</td></tr>`}),"No guardians yet — they appear when you admit students")}</div>`);
+  if(!G_PH&&S.db&&S.students.length){G_PH=true;loadPhotos(S.students.flatMap(s=>[s.id,s.id+"_f",s.id+"_m"])).then(later)}
+  const q=U.gq.toLowerCase(),all=guardians();
+  const gs=guardians(U.gcls).filter(g=>(!q||[g.father,g.mother,g.phone,g.fatherPhone,g.lgName,...g.kids.map(k=>k.name)].some(x=>String(x||"").toLowerCase().includes(q)))&&(U.gf!=="due"||famDue(g))&&(U.gf!=="sib"||g.kids.length>1));
+  const card=g=>{const due=famDue(g);return `<article class="gc"><div class="gch"><div class="gph">${av(g.father||"?",famPh(g,"_f"),52)}${av(g.mother||"?",famPh(g,"_m"),52)}</div><div style="flex:1"><b>${esc(g.father||"—")}</b><small>Father${g.fatherOcc?" · "+esc(g.fatherOcc):""}</small></div>${g.kids.length>1?tg(g.kids.length+" children","in"):""}</div>
+    <div class="gcb"><div class="gline">${ic("phone",16)}<b>${esc(g.phone||"—")}</b><span class="small">primary</span></div>${g.mother?`<div class="gline">${ic("user",16)}<span>Mother: <b>${esc(g.mother)}</b>${g.motherPhone?" · "+esc(g.motherPhone):""}</span></div>`:""}${g.lgName?`<div class="gline">${ic("users",16)}<span>Guardian: <b>${esc(g.lgName)}</b>${g.lgRel?" ("+esc(g.lgRel)+")":""}</span></div>`:""}${g.address?`<div class="gline">${ic("pin",16)}<span>${esc(g.address)}</span></div>`:""}
+    <div class="kids">${g.kids.map(c=>`<button class="kid" data-a="view-student" data-id="${esc(c.id)}">${av(c.name,c.id)}<span>${esc(c.name)}<small> · ${esc(c.cls)}</small></span></button>`).join("")}</div></div>
+    <div class="gcf">${due?`<span class="tg wa">Due ${tk(due)}</span>`:tg("No dues")}<span class="sp"></span>${telA(g.phone)}${due?`<button class="btn ghost sm" data-a="remind-g" data-k="${esc(g.k)}">${ic("copy",16)}Reminder</button>`:""}<button class="btn sm" data-a="view-guardian" data-k="${esc(g.k)}">${ic("eye",16)}Open</button></div></article>`};
+  return banner("home","People","Guardians","Filled in automatically from every student's admission — one card per family",P("guardians","Print contact list"))+
+  `<div class="kg">${kpi("Families",nf(all.length),`${act().length} students`,"home","#0f7a4f")}${kpi("Families with siblings",nf(all.filter(g=>g.kids.length>1).length),"More than one child enrolled","users","#7c3aed")}${kpi("Families with dues",nf(all.filter(famDue).length),"At least one unpaid month","alert","#d97706")}${kpi("Total family dues",tk(all.reduce((a,g)=>a+famDue(g),0)),"Unpaid tuition","wallet","#dc2626")}</div>`+
+  panel("Families",`${gs.length} shown`,`<div class="fb"><input class="grow" id="gq2" placeholder="Search father, mother, phone or child…" value="${esc(U.gq)}">${clsSel("gcls",U.gcls)}<select id="gf" aria-label="Show">${opt([["","All families"],["due","With dues"],["sib","With siblings"]],U.gf||"")}</select></div><div id="list">${gs.length?`<div class="gcards">${gs.map(card).join("")}</div>`:`<div class="empty">${S.students.length?"No families match":"No guardians yet — they appear here automatically when you admit students"}</div>`}</div>`);
 };
+function viewGuardian(k){const g=guardians().find(x=>x.k===k);if(!g)return;const due=famDue(g),pf=S.photos[famPh(g,"_f")],pm=S.photos[famPh(g,"_m")];
+  const kv=rows=>`<div class="kvl">${rows.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1]||"—")}</b></div>`).join("")}</div>`;
+  const ph=(v,n,l)=>`<div style="text-align:center"><div class="ph" style="width:84px;height:100px">${isImg(v)?`<img src="${v}" alt="">`:esc(ini(n||"?"))}</div><small style="opacity:.85">${l}</small></div>`;
+  modal(`<div class="prof">${ph(pf,g.father,"Father")}${ph(pm,g.mother,"Mother")}<div style="flex:1 1 240px"><div class="eb" style="opacity:.8">Family · ${g.kids.length} ${g.kids.length>1?"children":"child"}</div><h3>${esc(g.father||"—")}</h3><div class="row" style="margin-top:10px;gap:6px">${tg(g.phone||"No phone")}${due?tg("Due "+tk(due)):tg("No dues")}</div></div><button class="x" data-a="close" aria-label="Close">${ic("x",20)}</button></div>
+  <div class="pgrid"><section><h4>Father</h4>${kv([["Name",g.father],["Phone",g.fatherPhone],["Occupation",g.fatherOcc],["NID no.",g.fatherNid]])}</section>
+  <section><h4>Mother</h4>${kv([["Name",g.mother],["Phone",g.motherPhone],["Occupation",g.motherOcc],["NID no.",g.motherNid]])}</section>
+  <section><h4>Contact & local guardian</h4>${kv([["Primary contact",g.phone],["Local guardian",g.lgName],["Relation",g.lgRel],["Guardian's phone",g.lgPhone]])}</section>
+  <section><h4>Address</h4>${kv([["Present",g.address],["Permanent",g.permAddr]])}</section>
+  <section style="grid-column:1/-1"><h4>Children</h4>${table([["Student"],["Class · Roll"],["Attendance"],["Tuition",1],["Dues",1],[""]],g.kids.map(c=>{const m=dueM(c),a=attPct(c.id);return `<tr><td>${pc(c.name,c.sidNo,c.id)}</td><td>${esc(c.cls)} · ${esc(c.roll||"—")}</td><td>${a==null?"—":a+"%"}</td><td class="r">${tk(c.fee)}</td><td class="r">${m.length?`<b style="color:#d97706">${tk(m.length*(+c.fee||0))}</b><div class="mute small">${m.map(ymS).join(", ")}</div>`:tg("Clear")}</td><td><button class="btn ghost sm" data-a="view-student" data-id="${esc(c.id)}">${ic("eye",16)}Open</button></td></tr>`}))}</section></div>
+  <div class="mf">${telA(g.phone,"btn ghost")}${due?`<button class="btn ghost" data-a="remind-g" data-k="${esc(k)}">${ic("copy",18)}Copy reminder</button>`:""}<span class="sp"></span>${P("family","Print family sheet","ghost",` data-k="${esc(k)}"`)}<button class="btn gold" data-a="edit-guardian" data-k="${esc(k)}">${ic("edit",18)}Edit guardian info</button></div>`,true)}
+async function editGuardian(k){const g=guardians().find(x=>x.k===k);if(!g)return;const first=g.kids.find(c=>isImg(S.photos[c.id+"_f"])||isImg(S.photos[c.id+"_m"]))||g.kids[0];
+  const fields=[{s:"Father · পিতা"},{k:"father",l:"Father's name",req:1},{k:"fatherPhone",l:"Father's phone",t:"tel"},{k:"fatherOcc",l:"Father's occupation"},{k:"fatherNid",l:"Father's NID no."},
+  {s:"Mother · মাতা"},{k:"mother",l:"Mother's name"},{k:"motherPhone",l:"Mother's phone",t:"tel"},{k:"motherOcc",l:"Mother's occupation"},{k:"motherNid",l:"Mother's NID no."},
+  {k:"photoF",l:"Father's photo (passport size)",t:"photo",pid:first.id+"_f",sfx:"f"},{k:"photoM",l:"Mother's photo (passport size)",t:"photo",pid:first.id+"_m",sfx:"m"},
+  {s:"Contact & local guardian · অভিভাবক"},{k:"phone",l:"Primary contact (calls & SMS)",t:"tel",req:1},{k:"lgName",l:"Local guardian (if any)"},{k:"lgRel",l:"Relation to students"},{k:"lgOcc",l:"Guardian's occupation"},{k:"lgPhone",l:"Guardian's phone",t:"tel"},
+  {s:"Address · ঠিকানা"},{k:"address",l:"Present address",w:1},{k:"permAddr",l:"Permanent address",w:1}];
+  form({title:"Edit guardian info",fields,vals:g,wide:true,extra:`<p class="note" style="margin:16px 0 0">Saving updates all ${g.kids.length} ${g.kids.length>1?"children":"child"} in this family: ${g.kids.map(c=>esc(c.name)).join(", ")}.</p>`,
+  onSave:async(o,ph,phs)=>{for(const c of g.kids){await S.db.doc("students/"+c.id).update(o);for(const f of fields.filter(x=>x.t==="photo")){const v=phs?.[f.k];if(v){const key=c.id+"_"+f.sfx;await S.db.doc("photos/"+key).set({img:v,kind:f.sfx==="f"?"father":"mother"});S.photos[key]=v}}}}})}
+async function printFamily(p){const g=guardians().find(x=>x.k===p.k);if(!g)return null;await loadPhotos(g.kids.flatMap(c=>[c.id+"_f",c.id+"_m"]));const pf=S.photos[famPh(g,"_f")],pm=S.photos[famPh(g,"_m")],tot=famDue(g);
+  const box=(v,l)=>`<div style="text-align:center"><div class="pph" style="width:80px;height:96px;font-size:11px">${isImg(v)?`<img src="${v}" alt="">`:"Photo"}</div><div style="font-size:9.5px;color:#5b6b63;margin-top:3px">${l}</div></div>`;
+  return {title:"Family Sheet",file:"Family-"+(g.father||g.phone),meta:`${esc(g.father||"")} · ${g.kids.length} ${g.kids.length>1?"children":"child"} · ${stamp()}`,blocks:[H(`<div style="display:flex;gap:14px;align-items:flex-start"><div style="flex:1"><div class="psec" style="margin-top:0">Parents & guardian</div>${pkv([["Father",g.father],["Father's phone",g.fatherPhone],["Father's occupation",g.fatherOcc],["Father's NID",g.fatherNid],["Mother",g.mother],["Mother's phone",g.motherPhone],["Primary contact",g.phone],["Local guardian",[g.lgName,g.lgRel].filter(Boolean).join(" · ")]])}</div>${box(pf,"Father")}${box(pm,"Mother")}</div><div class="psec">Address</div>${pkv([["Present",g.address],["Permanent",g.permAddr]],true)}<div class="psec">Children</div>`),
+  T([["#","5%","center"],["Student","24%"],["Student ID","14%"],["Class · Roll","13%"],["Attendance","10%","center"],["Tuition","10%","right"],["Unpaid months","13%"],["Dues","11%","right"]],g.kids.map((c,i)=>{const m=dueM(c),a=attPct(c.id);return [i+1,`<b>${esc(c.name)}</b>`,esc(c.sidNo),`${esc(c.cls)} · ${esc(c.roll||"—")}`,a==null?"—":a+"%",tk(c.fee),m.map(ymS).join(", ")||"—",tk(m.length*(+c.fee||0))]}),["","","","","","","Total",tk(tot)])],sign:["Guardian","Accountant","Principal"]}}
+
 
 /* --- staff --- */
 const staffF=()=>[{s:"Personal information"},{k:"name",l:"Full name",req:1},{k:"staffNo",l:"Staff ID",def:()=>nextTid()},{k:"role",l:"Designation",def:"Teacher",list:"roles"},{k:"subject",l:"Department / subject"},{k:"gender",l:"Gender",t:"select",opts:["Male","Female"]},{k:"phone",l:"Phone",t:"tel",req:1},{k:"email",l:"Email",t:"email"},{k:"nid",l:"NID no."},{k:"blood",l:"Blood group",t:"select",opts:["","A+","A-","B+","B-","AB+","AB-","O+","O-"]},{k:"qual",l:"Qualification"},
@@ -922,7 +969,7 @@ async function downloadPDF(){
   finally{b.disabled=false;lab.textContent="Download PDF (A4)"}}
 
 /* ===== PRINT DOCUMENTS ===== */
-const PRINT={};
+const PRINT={family:printFamily};
 const stamp=()=>`Session ${S.yr} · Printed ${fd(today())}`;
 PRINT.students=p=>{const cls=p.cls??U.cls,list=act().filter(s=>!cls||s.cls===cls).sort(byRoll);
   return {title:"Student List",file:`Student-List-${cls||"All-Classes"}`,meta:`${esc(cls||"All classes")} · ${list.length} active students · ${stamp()}`,
@@ -1062,7 +1109,7 @@ const renderList=()=>{const t=document.createElement("div");t.innerHTML=R[view()
 let RT,READY=false;const later=()=>{if(!READY)return;clearTimeout(RT);RT=setTimeout(()=>render(),60)};
 const markReady=()=>{if(READY)return;READY=true;clearTimeout(RT);render(true)};
 window.addEventListener("hashchange",()=>{$("#sb").classList.remove("open");$("#sbo").classList.remove("on");render(true);scrollTo(0,0)});
-$("#yr").innerHTML=opt([...Array(NOWY-2019+1)].map((_,i)=>2020+i).concat(NOWY+1).map(y=>[y,"Session "+y]),NOWY);
+$("#yr").innerHTML=opt([...new Set([2025,2026,2027,2028,NOWY])].sort().map(y=>[y,"Session "+y]),NOWY);
 
 /* ===== EVENTS ===== */
 document.addEventListener("click",async e=>{
@@ -1095,6 +1142,7 @@ document.addEventListener("click",async e=>{
     pay:()=>{closeM();collect(d.id,d.m)},receipt:()=>preview(PRINT.receipt({sid:d.id,pid:d.p})),
     "del-pay":()=>confirmBox("Delete this payment? The receipt will no longer be valid.",()=>removeKey("fees/"+d.id+"_"+S.yr,"pays",d.p)),
     remind:()=>{const s=stu(d.id),m=dueM(s);navigator.clipboard.writeText(remindText(s.name,s.cls,m,s.fee)).then(()=>toast("Reminder copied — send it to "+s.phone),()=>toast("Copy was blocked by the browser"))},
+    "view-guardian":()=>viewGuardian(d.k),"edit-guardian":()=>editGuardian(d.k),
     "remind-g":()=>{const g=guardians().find(x=>x.k===d.k);if(!g)return;const t=g.kids.filter(k=>dueM(k).length).map(k=>remindText(k.name,k.cls,dueM(k),k.fee)).join("\n\n");navigator.clipboard.writeText(t).then(()=>toast("Reminder copied — send it to "+g.phone),()=>toast("Copy was blocked by the browser"))},
     "pay-salary":()=>{closeM();paySalary(d.id)},voucher:()=>preview(PRINT.voucher({mo:d.mo,id:d.id})),
     "del-led":()=>confirmBox("Delete this transaction?",()=>removeKey("ledger/"+d.mo,"items",d.id)),
@@ -1115,7 +1163,7 @@ document.addEventListener("change",async e=>{const t=e.target,id=t.id,v=t.value;
   if(id==="yr"){S.yr=+v;const m=curYM().slice(5);U.feeMo=U.salMo=S.yr+"-"+m;subYear();render();return}
   if(t.dataset.ph&&t.files[0]&&FORM){try{const v=await toPhoto(t.files[0]);FORM.photos[t.dataset.ph]=v;$("#pv_"+t.dataset.ph).innerHTML=`<img src="${v}" alt="">`}catch(err){toast("Could not read that image")}return}
   if(id==="phf"&&t.files[0]){try{FORM.photo=await toPhoto(t.files[0]);$("#phv").innerHTML=`<img src="${FORM.photo}" alt="">`}catch(err){toast("Could not read that image")}return}
-  const M={admSt:"admSt",scls:"cls",sst:"stat",sres:"res",gcls:"gcls",attC:"attC",regT:"regT",regC:"regC",hzs:"hz",feeMo:"feeMo",feeC:"feeC",dueC:"dueC",salMo:"salMo"};
+  const M={gf:"gf",admSt:"admSt",scls:"cls",sst:"stat",sres:"res",gcls:"gcls",attC:"attC",regT:"regT",regC:"regC",hzs:"hz",feeMo:"feeMo",feeC:"feeC",dueC:"dueC",salMo:"salMo"};
   if(M[id]){U[M[id]]=v;render();return}
   if(id==="attD"){U.attD=v||today();render();return}
   if(id==="sattD"){U.sattD=v||today();render();return}
@@ -1161,7 +1209,7 @@ async function connectSupabase(){
 function setChip(demo){const sy=$("#sync"),t=sy.querySelector("span");
   if(!demo){sy.className="sync ok";t.textContent="Synced";return}
   if(!S.sb){sy.className="sync";t.textContent="Connecting…";return}
-  sy.className=S.sb.ok?"sync ok":"sync bad";t.textContent=S.sb.ok?"Supabase connected":"Supabase error"}
+  if(S.sb.ok){sy.hidden=true;return}sy.hidden=false;sy.className="sync bad";t.textContent="Connection error"}
 
 /* ===== CONNECT ===== */
 function subYear(){S.yrSubs.forEach(u=>{try{u()}catch(_){}});S.yrSubs=[];S.fees={};S.ledger={};if(!S.db)return;
