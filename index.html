@@ -188,6 +188,34 @@ textarea{min-height:84px;resize:vertical}
 .cd h4{font-size:17px}.cd p{margin:0;color:var(--mute);font-size:14px}
 .cd .row>:not(.ci){flex:1 1 120px;width:auto}
 .mk{width:72px;min-height:38px;padding:6px 8px;text-align:center}
+.xtabs{display:flex;gap:6px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;margin-bottom:18px}
+.xtabs button{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;min-height:42px;padding:0 15px;border-radius:11px;font-weight:600;color:var(--mute);font-size:14px}
+.xtabs button.on{background:linear-gradient(115deg,#0b8f4d,#2bc47d);color:#fff;box-shadow:0 4px 14px rgba(11,143,77,.28)}
+.xtabs button:not(.on):hover{background:var(--soft);color:var(--ink)}
+.xcc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.xcc button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:7px 14px;min-height:46px;text-align:start;font-weight:600;color:var(--ink);font-size:14px;line-height:1.25}
+.xcc button small{display:block;font-weight:500;color:var(--mute);font-size:11.5px}
+.xcc button.on{border-color:#0f7a4f;background:#e8f6ee;box-shadow:inset 0 0 0 1px #0f7a4f}
+.xflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:22px}
+.xflow div{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:600;font-size:14px;color:var(--em)}
+.xflow span{color:var(--ink)}
+.xflow b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#e8f6ee;color:#0a8445;font-size:12.5px;flex:none}
+.xbar{display:grid;grid-template-columns:66px 1fr auto;gap:10px;align-items:center;font-size:13px}.xbar span{color:var(--mute)}.xbar b{font-weight:600}
+.xpr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px}.xpr .btn{justify-content:flex-start}
+.mkt th,.mkt td{padding:6px 3px}
+.mkt th{text-align:center;vertical-align:bottom;white-space:normal;min-width:52px;line-height:1.25;font-size:11.5px;letter-spacing:0;text-transform:none}
+.mkt th:nth-child(2),.mkt td:nth-child(2){position:sticky;left:0;z-index:1;background:var(--card);text-align:start;box-shadow:1px 0 0 var(--line);padding-inline:8px}.mkt thead th:nth-child(2){background:var(--soft)}.mkt th small{display:block;font-weight:500;text-transform:none;letter-spacing:0;font-size:11px;opacity:.85}
+.mkt td.c{text-align:center;white-space:nowrap}
+.mkt .mk{width:52px;min-height:38px;padding:4px}
+.mk.bad{border-color:#dc2626!important;background:#fdeaea!important;color:#b91c1c}
+.rtt th,.rtt td{padding:8px 6px}.rtt input{min-width:126px}.rtt input[type=date]{min-width:150px}
+.tgl{display:inline-flex;align-items:center;gap:8px;margin:0;color:var(--ink);font-weight:500;font-size:14px}.tgl input{width:18px;height:18px;min-height:0;accent-color:#0f7a4f}
+.netbox{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:linear-gradient(115deg,#e9f8ef,#fff);border:1px solid #bfe6cf;border-radius:14px;padding:12px 16px;margin-top:4px}
+.netbox div{display:flex;flex-direction:column}.netbox span{font-size:12px;color:var(--mute)}.netbox b{font-size:18px}
+.netbox i{font-style:normal;font-size:20px;color:var(--mute)}.netbox .d b{color:#d97706}.netbox .n b{color:var(--em);font-size:22px}.netbox .y{margin-left:auto;text-align:end}
+.dstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.dstats div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:linear-gradient(135deg,var(--card) 55%,#eef4ff)}
+.dstats span{display:block;font-size:12.5px;color:var(--mute)}.dstats b{font-size:22px;color:#1d4ed8}
 .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
 .gc{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
 .gc:hover{box-shadow:0 16px 30px -20px rgba(10,110,60,.55);transform:translateY(-2px)}
@@ -328,6 +356,14 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .rw{font-size:10.5px;margin:2px 0 6px}
 .pg .rsig{display:flex;gap:40px;margin-top:auto}
 .pg .rsig div{flex:1;border-top:1px solid #333;text-align:center;padding-top:4px;font-size:10px}
+.pg .rc2{padding:12px 18px}.pg .rc2 .rh{padding-bottom:6px;gap:10px}.pg .rc2 .rh img{width:52px;height:52px}
+.pg .bism2{font-size:8.5px;color:#0b3d2b;line-height:1.2}.pg .rc2 .n{font-size:16px}.pg .rc2 .nb{font-size:11px;font-weight:600;color:#0f6b45;line-height:1.25}.pg .rc2 .rh small{font-size:8.3px;margin-top:1px}
+.pg .rc2 .cp{font-size:9px}.pg .rc2 .cp .mr{margin-top:3px;font-weight:700;color:#0b3d2b;font-size:10px;line-height:1.25}
+.pg .rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 14px;margin:6px 0 7px}.pg .rgrid div{border-bottom:1px dotted #9aa9a2;padding-bottom:1px}.pg .rgrid .w2{grid-column:span 2}
+.pg .rgrid span{display:block;font-size:8.2px;color:#5b6b63;line-height:1.15}.pg .rgrid b{font-size:10.5px;color:#0b3d2b}
+.pg table.rct{margin-bottom:5px}.pg table.rct td{padding:2.4px 6px;font-size:10px}.pg table.rct th{padding:4px 6px;font-size:9.5px}.pg table.rct .e{color:#6b7a73;font-size:8.6px}.pg table.rct tr.on td{font-weight:700;color:#0b3d2b;background:#e4f4ea}.pg table.rct tfoot td{font-size:11.5px;padding:4px 6px}
+.pg .rnote{background:#eaf3ee;border:1px solid #b9dfc8;border-radius:12px;padding:3px 10px;font-size:9.5px;color:#0b3d2b;text-align:center;margin:2px 0 0}
+.pg .rc2 .rsig div{font-size:9px;line-height:1.3}
 .pg .cut{height:29px;display:flex;align-items:center;gap:8px;color:#8a9a92;font-size:9.5px}
 .pg .cut i{flex:1;border-top:1.5px dashed #9aa9a2}
 .pg .idg{display:grid;grid-template-columns:repeat(2,325px);grid-auto-rows:204px;gap:24px 34px;justify-content:center;margin-top:8px}
@@ -366,6 +402,53 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .office{border:1.5px solid #0f6b45;border-radius:10px;padding:10px 14px 14px;margin-top:16px;background:#fbfdfc}
 .pg .office .oh{text-align:center;font-weight:700;color:#0b3d2b;font-size:12.5px;margin-bottom:2px}
 .pg .sig5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:46px}.pg .sig5 div{border-top:1px solid #333;text-align:center;padding-top:4px;font-size:9px;line-height:1.35}
+.pg.bnp{font-family:"Hind Siliguri",Inter,Arial,sans-serif;font-size:12.5px;line-height:1.5}
+.pg .blh{display:flex;align-items:center;gap:14px;padding-bottom:8px;border-bottom:3px solid #0f6b45;margin-bottom:4px;box-shadow:0 3px 0 -2px #e9a23b}
+.pg .blh img{width:72px;height:72px;flex:none}
+.pg .blh .t{flex:1;text-align:center}
+.pg .blh .n{font-size:26px;font-weight:600;color:#0b3d2b;line-height:1.3}
+.pg .blh .a{font-size:12px;color:#33433b;line-height:1.4}
+.pg .blh .r{width:72px;flex:none}
+.pg .bpt{text-align:center;margin:12px 0 6px}.pg .bpt span{display:inline-block;background:#0f6b45;color:#fff;font-size:15px;font-weight:600;padding:2px 22px 4px;border-radius:20px;line-height:1.5}
+.pg .bpt.big span{font-size:21px;padding:2px 36px 5px}
+.pg .bsub{text-align:center;font-size:15.5px;font-weight:600;color:#0b3d2b;margin-bottom:8px}
+.pg table.bt th{font-size:12px;font-weight:600;padding:5px 6px;line-height:1.3;vertical-align:middle}
+.pg table.bt td{font-size:12.5px;padding:5px 6px;vertical-align:middle}
+.pg table.tbs th{font-size:10.8px;padding:4px 2px;text-align:center}
+.pg table.tbs td{font-size:12px;padding:4px 3px;text-align:center}
+.pg table.tbs td:nth-child(2){text-align:left;padding-left:6px}
+.pg table.rtb td{padding:7px 5px;font-size:13px}
+.pg .psec.bn{font-size:13.5px;font-weight:600}
+.pg .bsg{margin-top:54px}.pg .bsg div{font-size:12px;line-height:1.45}
+.pg .bsg.one{justify-content:flex-end}.pg .bsg.one div{flex:0 0 240px}
+.pg .rnotes{margin-top:4px;font-size:12.5px}.pg .rnotes p{margin:3px 0}
+.pg .nrow{display:flex;justify-content:space-between;margin:14px 0 2px;font-size:13px}
+.pg .nsub{font-size:14.5px;font-weight:600;margin:8px 0 8px}
+.pg .nbody{font-size:14.2px;line-height:1.8;text-align:justify}.pg .nbody p{margin:0 0 10px;text-indent:2.2em}
+.pg .nsig{display:flex;justify-content:flex-end;margin-top:64px}.pg .nsig div{width:260px;border-top:1px solid #333;text-align:center;padding-top:5px;font-size:12.5px;line-height:1.5}
+.pg .admg{display:flex;flex-direction:column}
+.pg .adm{height:335px;border:1.5px solid #0f6b45;border-radius:12px;padding:12px 18px 10px;display:flex;flex-direction:column;background:rgba(255,255,255,.6)}
+.pg .adh{display:flex;align-items:center;gap:14px}
+.pg .adh .lg{width:80px;height:80px;flex:none}
+.pg .adh .t{flex:1;text-align:center}
+.pg .adh .n{font-size:23px;font-weight:600;color:#0b3d2b;line-height:1.3}
+.pg .adh .e{font-size:14px;color:#1a201d}
+.pg .adh .ac{display:inline-block;margin-top:3px;background:#0f6b45;color:#fff;font-size:13px;font-weight:600;padding:0 16px 2px;border-radius:14px}
+.pg .adh .ph{width:78px;height:94px;border:1.5px solid #e9a23b;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#8a9a92;font-size:11px;flex:none;background:#f6faf8}
+.pg .adh .ph img{width:100%;height:100%;object-fit:cover}
+.pg table.adt{margin:10px 0 6px}.pg table.adt td{font-size:13.5px;padding:5px 10px;border:1px solid #9fb3a9;background:#fff!important}.pg table.adt span{color:#4b5a53}.pg table.adt b{font-weight:600;color:#0b3d2b}
+.pg .adr{font-size:12.8px;line-height:1.6;color:#0b3d2b}.pg .adr b{color:#c62828;display:block;font-weight:600}
+.pg .ads{margin-top:auto;display:flex;justify-content:flex-end}.pg .ads span{border-top:1px solid #333;padding:3px 26px 0;font-size:12px}
+.pg .rcg{display:flex;gap:22px;flex:1}
+.pg .rcd{flex:1;border:1.5px solid #0f6b45;border-radius:12px;padding:12px 16px 10px;display:flex;flex-direction:column;background:rgba(255,255,255,.6)}
+.pg .rcd.ghost{border:0;background:none}
+.pg .rch{display:flex;align-items:center;gap:10px}.pg .rch>img{width:58px;height:58px;flex:none}.pg .rch .t{flex:1;text-align:center}.pg .rch .n{font-size:19.5px;font-weight:600;color:#0b3d2b;line-height:1.3}.pg .rch .a{font-size:11.5px;color:#33433b}
+.pg .rch .ph{width:56px;height:68px;border:1.5px solid #e9a23b;border-radius:5px;overflow:hidden;flex:none;background:#f6faf8}.pg .rch .ph img{width:100%;height:100%;object-fit:cover}
+.pg .rcd .bpt{margin:8px 0 8px}.pg .rcd .bpt span{font-size:13.5px}
+.pg .rcf{display:grid;grid-template-columns:1fr 1fr;gap:5px 16px;margin-bottom:10px;font-size:13px}.pg .rcf .w{grid-column:1/-1}.pg .rcf div{border-bottom:1px dotted #7d8c85;display:flex;gap:6px}.pg .rcf span{color:#4b5a53;flex:none}.pg .rcf b{font-weight:600;color:#0b3d2b}
+.pg table.rtab{margin-bottom:8px}.pg table.rtab th{font-size:10.8px;padding:4px 3px;text-align:center;line-height:1.25;vertical-align:middle}.pg table.rtab td{font-size:12.5px;padding:6px 6px;vertical-align:middle}.pg table.rtab td.c{text-align:center}.pg table.rtab td.m{text-align:center;font-weight:600;font-size:14px;background:#f3f8f5!important;color:#0b3d2b}
+.pg .rres{font-size:12.5px;display:flex;flex-direction:column;gap:2px}.pg .rres span{font-size:10.2px;color:#5b6b63}
+.pg .rsg3{display:flex;gap:16px;margin-top:auto}.pg .rsg3 div{flex:1;border-top:1px solid #333;text-align:center;padding-top:3px;font-size:10.8px}
 </style>
 
 <script>
@@ -438,11 +521,51 @@ const view=()=>{const h=location.hash.slice(1);return VIEWS.some(v=>v[0]===h)?h:
 const DEF={name:"Darul Quran Hafizia Cadet Madrasah",tagline:"A distinctive Islamic institution for the needs of our time",estd:"2020",address:"Jamgora, Bagbari Road, Ashulia, Savar, Dhaka",phone:"",email:"",principal:"Hafez Mawlana Md. Golam Kibria",nameBn:"দারুল কুরআন হাফিজিয়া ক্যাডেট মাদরাসা",addressBn:"জামগড়া, বাগবাড়ি রোড, আশুলিয়া, সাভার, ঢাকা",idPrefix:"DQ",
 classes:["Noorani","Nazera","Hifz A","Hifz B","Play","Nursery","Class 1","Class 2","Class 3","Class 4","Class 5","Class 6","Class 7","Class 8"],hifzClasses:["Hifz A","Hifz B"],
 feeTypes:["Admission Fee","Session Fee","Exam Fee","Boarding & Meals","Books & Stationery","Other"],inCats:["Donation / Sadaqah","Zakat","Grant","Other Income"],
-outCats:["Salaries","Food & Groceries","Electricity","Rent","Gas & Water","Stationery","Maintenance","Other Expense"],subjects:"Quran Recitation:100\nTajweed:50\nArabic:100\nBangla:100\nEnglish:100\nMathematics:100",
+outCats:["Salaries","Food & Groceries","Electricity","Rent","Gas & Water","Stationery","Maintenance","Other Expense"],principalBn:"হাফেজ মাওলানা মোঃ গোলাম কিবরিয়া",examTime:"সকাল ১০.০০ - ১২.৩০",passPct:33,passRule:"paper",
+admitRules:"পরীক্ষার হলে অবশ্যই প্রবেশপত্র সাথে আনতে হবে।\nপরীক্ষার শুরুর কমপক্ষে ১৫ মিনিট পূর্বে পরীক্ষার হলে উপস্থিত হতে হবে।",
+clsBn:"Noorani = নূরানী বিভাগ\nNazera = নাজেরা বিভাগ\nHifz A = হিফজ বিভাগ (ক)\nHifz B = হিফজ বিভাগ (খ)\nPlay = শিশু শ্রেণি (প্লে)\nNursery = নার্সারি শ্রেণি\nClass 1 = ইবতেদায়ি প্রথম শ্রেণি\nClass 2 = ইবতেদায়ি দ্বিতীয় শ্রেণি\nClass 3 = ইবতেদায়ি তৃতীয় শ্রেণি\nClass 4 = ইবতেদায়ি চতুর্থ শ্রেণি\nClass 5 = ইবতেদায়ি পঞ্চম শ্রেণি\nClass 6 = ষষ্ঠ শ্রেণি\nClass 7 = সপ্তম শ্রেণি\nClass 8 = অষ্টম শ্রেণি",
+subjTpl:`[Shishu & Nursery] Play, Nursery, Noorani, Nazera
+arabic | Arabic | আরবি | 100
+bangla | Bangla | বাংলা | 100
+math | Mathematics | গণিত | 100
+english | English | ইংরেজি | 100
+gk | General knowledge | সাধারণ জ্ঞান | 100
+kalima | Kalima & Dua | কালিমা ও দোয়া | 100
+hadis | Hadith & Masala | হাদিস ও মাসয়ালা | 100
+quran | Quran & Tajweed | কুরআন তাজভিদ | 100
+
+[Class 1-2] Class 1, Class 2
+bangla | Bangla | বাংলা | 100
+math | Mathematics | গণিত | 100
+english | English | ইংরেজি | 100
+quran | Quran & Tajweed | কুরআন তাজভিদ | 100
+aqaid | Aqaid & Fiqh | আকাইদ ও ফিকহ | 100
+durus | Ad-Durusul Arabiyyah | আদদুরুসুল আরাবিয়্যাহ | 100
+kalima | Kalima (oral) | কালিমা (মৌখিক) | 100
+hadis | Hadith (oral) | হাদিস (মৌখিক) | 100
+
+[Class 3-8] Class 3, Class 4, Class 5, Class 6, Class 7, Class 8
+bangla1 | Bangla 1st paper | বাংলা ১ম পত্র | 100 | bangla
+bangla2 | Bangla 2nd paper | বাংলা ২য় পত্র | 50 | bangla
+math | Mathematics | গণিত | 100
+english1 | English 1st paper | ইংরেজি ১ম পত্র | 100 | english
+english2 | English 2nd paper | ইংরেজি ২য় পত্র | 50 | english
+quran | Quran & Tajweed | কুরআন তাজভিদ | 100
+aqaid | Aqaid & Fiqh | আকাইদ ও ফিকহ | 100
+durus | Ad-Durusul Arabiyyah | আদদুরুসুল আরাবিয়্যাহ | 100
+bgs | Bangladesh & Global Studies | বাংলাদেশ ও বিশ্বপরিচয় | 100
+science | Science | বিজ্ঞান | 100
+
+[Hifz] Hifz A, Hifz B
+hifz | Hifz (memorisation) | হিফজ (মুখস্থ) | 100
+tajvid | Tajweed | তাজভিদ | 100
+kalima | Kalima & Dua | কালিমা ও দোয়া | 100
+hadis | Hadith & Masala | হাদিস ও মাসয়ালা | 100`,
+feeDay:1000,feeRes:1200,gen:50,genScope:"all",examFees:"Play:220\nNursery:220\nClass 1:270\nClass 2:270\nClass 3:270\nClass 4:320\nClass 5:320",receiptNote:"বিঃ দ্রঃ ১ থেকে ১২ তারিখের মধ্যে বেতন ও অন্যান্য পাওনা পরিশোধ করতে হবে।",
 undertaking:"মাদরাসার সকল নিয়ম-কানুন ও শৃঙ্খলা মেনে চলতে আমার সন্তানকে উৎসাহিত করব। | I will encourage my child to follow all rules and discipline of the madrasah.\nনির্ধারিত সময়ের মধ্যে মাসিক বেতন ও অন্যান্য ফি পরিশোধ করব। | I will pay the monthly tuition and other fees on time.\nকর্তৃপক্ষের অনুমতি ছাড়া ছাত্রকে ছুটিতে নিয়ে যাব না। | I will not take my child on leave without the authority's permission.\nনিয়মিত উপস্থিতি, পড়াশোনা ও আচরণের খোঁজখবর রাখব। | I will keep track of my child's attendance, studies and conduct.\nশৃঙ্খলাভঙ্গের ক্ষেত্রে কর্তৃপক্ষের সিদ্ধান্ত মেনে নেব। | I will accept the authority's decision in any case of indiscipline.\nমাদরাসা ত্যাগ করলে সকল বকেয়া পরিশোধ করে ছাড়পত্র গ্রহণ করব। | If my child leaves, I will clear all dues and collect the transfer certificate."};
 const MONTHLY="Monthly Tuition";
 const S={db:null,dl:null,cfg:{},apps:[],students:[],staff:[],exams:[],fees:{},ledger:{},att:{},satt:{},photos:{},photosAll:false,yr:NOWY,note:"",since:"",yrSubs:[],loadedMo:{}};
-const U={gf:"",admQ:"",admSt:"",q:"",cls:"",stat:"active",res:"",gq:"",gcls:"",tq:"",attD:today(),attC:"",ad:{},adirty:{},sattD:today(),sd:{},sdirty:{},regT:"students",regMo:curYM(),regC:"",hz:"",hzLogs:null,hzFor:null,exam:null,mk:null,mkFor:null,feeMo:curYM(),feeC:"",feeQ:"",dueC:"",salMo:curYM(),accMo:curYM()};
+const U={gf:"",admQ:"",admSt:"",q:"",cls:"",stat:"active",res:"",gq:"",gcls:"",tq:"",attD:today(),attC:"",ad:{},adirty:{},sattD:today(),sd:{},sdirty:{},regT:"students",regMo:curYM(),regC:"",hz:"",hzLogs:null,hzFor:null,exam:null,exTab:"overview",exCls:"",exAC:"",exPaid:false,mk:{},mkDirty:{},mkFor:null,rt:null,rtFor:null,rtDirty:false,feeMo:curYM(),feeC:"",feeQ:"",dueC:"",salMo:curYM(),accMo:curYM()};
 const cfg=()=>{const c={...DEF,...S.cfg};if(!c.outCats.includes("Salaries"))c.outCats=["Salaries",...c.outCats];return c};
 const act=()=>S.students.filter(s=>s.status!=="left");
 const stu=id=>S.students.find(s=>s.id===id);
@@ -453,10 +576,26 @@ const byName=(a,b)=>(a.name||"").localeCompare(b.name||"");
 const isHifz=s=>cfg().hifzClasses.includes(s.cls);
 const pMonths=p=>p.months||(p.month?[p.month]:[]);
 const isM=p=>p.kind==="monthly";
+const HEADS=[["tuition","Monthly tuition","মাসিক বেতন"],["admission","Admission / re-admission fee","ভর্তি ফি / পুনঃ ভর্তি ফি"],["generator","Generator bill / other","জেনারেটর বিল / অন্যান্য"],["tc","Transfer / testimonial certificate fee","ছাড়পত্র ফি / প্রশংসাপত্র ফি"],["exam","Exam fee (1st / 2nd term & annual)","পরীক্ষার ফি ১ম / ২য় ও বার্ষিক"],["coaching","Coaching fee","কোচিং ফি"],["arrears","Due tuition & fine","বকেয়া বেতন ও জরিমানা"],["form","Admission form","ভর্তি ফরম"]];
+const HN=k=>(HEADS.find(h=>h[0]===k)||[k,k])[1];
+const genFee=s=>{const c=cfg(),sc=c.genScope||"all";return +c.gen&&(sc==="all"||(sc==="day"&&s.resid!=="Residential")||(sc==="res"&&s.resid==="Residential"))?+c.gen:0};
+const mfee=s=>(+s.fee||0)?(+s.fee)+genFee(s):0;
+const examRates=()=>{const o={};String(cfg().examFees||"").split("\n").forEach(l=>{const i=l.lastIndexOf(":");if(i>0)o[l.slice(0,i).trim()]=+l.slice(i+1)||0});return o};
+const DREASONS=["Sibling discount","Orphan (Yatim)","Hafiz / Ulama family","Staff's child","Financial need","Merit scholarship","Other"];
+const stdFee=s=>+(s.feeStd??s.fee)||0;
+const discAmt=s=>Math.max(0,stdFee(s)-(+s.fee||0));
+const discPct=s=>stdFee(s)?Math.round(discAmt(s)/stdFee(s)*100):0;
+const discLabel=s=>discAmt(s)?`−${tk(discAmt(s))}/month${s.discReason?" · "+s.discReason:""}`:"";
+const netFee=(std,t,v)=>{std=+std||0;v=+v||0;return t==="amt"?Math.max(0,std-v):t==="pct"?Math.max(0,Math.round(std*(1-Math.min(100,v)/100))):t==="free"?0:std};
+const discFields=def=>[{k:"feeStd",l:"Standard monthly tuition (৳)",t:"number",def},{k:"discType",l:"Discount",t:"select",opts:[["none","No discount"],["amt","Fixed amount (৳)"],["pct","Percentage (%)"],["free","Full free (100%)"]]},{k:"discVal",l:"Discount amount (৳) or percent (%)",t:"number"},{k:"discReason",l:"Reason for discount",t:"select",opts:[["","—"],...DREASONS]},{k:"feeNote",l:"Discount note (optional)"},{k:"_net",t:"html",html:`<div id="netbox" class="netbox"></div>`}];
+function updNet(){const b=$("#netbox");if(!b)return;const std=+($("#f_feeStd")?.value||0),t=$("#f_discType")?.value||"none",dv=$("#f_discVal"),v=+(dv?.value||0),net=netFee(std,t,v),off=std-net;if(dv)dv.disabled=t==="none"||t==="free";
+  b.innerHTML=`<div><span>Standard</span><b>${tk(std)}</b></div><i>−</i><div class="d"><span>Discount${t==="pct"?" ("+Math.min(100,v)+"%)":t==="free"?" (100%)":""}</span><b>${tk(off)}</b></div><i>=</i><div class="n"><span>Net monthly tuition</span><b>${tk(net)}</b></div>${off?`<div class="y"><span>Discount per year</span><b>${tk(off*12)}</b></div>`:""}`}
+const tuitAmt=p=>p.items?(+p.items.tuition||0):(+p.amt||0);
+const payItems=p=>p.items||(isM(p)?{tuition:+p.amt||0}:{[p.type==="Admission Fee"?"admission":p.type==="Exam Fee"?"exam":"generator"]:+p.amt||0});
 const paysOf=sid=>Object.entries(S.fees[sid+"_"+S.yr]?.pays||{}).map(([id,p])=>({...p,id,sid}));
 const allPays=()=>Object.values(S.fees).flatMap(f=>Object.entries(f.pays||{}).map(([id,p])=>({...p,id,sid:f.sid})));
 const paidM=(sid,ym)=>paysOf(sid).some(p=>isM(p)&&pMonths(p).includes(ym));
-const tuitionFor=ym=>allPays().filter(p=>isM(p)&&pMonths(p).includes(ym)).reduce((a,p)=>a+(+p.amt||0)/(pMonths(p).length||1),0);
+const tuitionFor=ym=>allPays().filter(p=>isM(p)&&pMonths(p).includes(ym)).reduce((a,p)=>a+tuitAmt(p)/(pMonths(p).length||1),0);
 const startYM=s=>{const y=S.yr+"-01",a=(s.admDate||"").slice(0,7);return a>y?a:y};
 const expectedFor=ym=>act().filter(s=>+s.fee&&startYM(s)<=ym&&startYM(s).slice(0,4)==String(S.yr)).reduce((a,s)=>a+(+s.fee),0);
 const dueM=s=>{if(!(+s.fee)||s.status==="left"||S.yr>NOWY)return[];const st=startYM(s);if(st.slice(0,4)!=String(S.yr))return[];const e=S.yr<NOWY?S.yr+"-12":curYM(),out=[];for(let m=+st.slice(5,7);m<=12;m++){const ym=S.yr+"-"+pad(m);if(ym>e)break;if(!paidM(s.id,ym))out.push(ym)}return out};
@@ -505,9 +644,12 @@ const attStatus=k=>k?tg(ST[k],{P:"ok",A:"bd",L:"wa",E:"in"}[k]):tg("Not marked",
 const ov=$("#ov"),md=$("#md");
 const closeM=()=>{ov.classList.remove("on");md.innerHTML="";md.className="md"};
 ov.addEventListener("click",e=>{if(e.target===ov)closeM()});
+document.addEventListener("keydown",e=>{const t=e.target;if(!t?.dataset?.ms||!["Enter","ArrowDown","ArrowUp"].includes(e.key))return;e.preventDefault();const col=$$(`input[data-mp="${t.dataset.mp}"]`),up=e.key==="ArrowUp";let n=col[col.indexOf(t)+(up?-1:1)];
+  if(!n&&e.key==="Enter"){const cols=[...new Set($$("input[data-mp]").map(x=>x.dataset.mp))],nk=cols[cols.indexOf(t.dataset.mp)+1];if(nk)n=$(`input[data-mp="${nk}"]`)}if(n){n.focus();n.select()}});
+window.addEventListener("beforeunload",e=>{if(mkDirtyN()||U.rtDirty){e.preventDefault();e.returnValue=""}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#pv").classList.contains("on"))closePV();else closeM()}});
 function modal(html,wide){md.className="md"+(wide?" wide":"");md.innerHTML=html;ov.classList.add("on");ov.scrollTop=0;const f=md.querySelector("input:not([type=file]),select,textarea");f&&f.focus()}
-function field(f,v){if(f.t==="checks"){const cur=Array.isArray(v)?v:[];return `<div class="w"><label>${esc(f.l)}</label><div class="mchk" id="f_${f.k}" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">${f.opts.map(o=>`<label><input type="checkbox" value="${esc(o)}"${cur.includes(o)?" checked":""}>${esc(o)}</label>`).join("")}</div></div>`}
+function field(f,v){if(f.t==="html")return `<div class="w">${f.html}</div>`;if(f.t==="checks"){const cur=Array.isArray(v)?v:[];return `<div class="w"><label>${esc(f.l)}</label><div class="mchk" id="f_${f.k}" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">${f.opts.map(o=>`<label><input type="checkbox" value="${esc(o)}"${cur.includes(o)?" checked":""}>${esc(o)}</label>`).join("")}</div></div>`}
   if(f.t==="photo"){const cur=S.photos[f.pid];return `<div class="phu"><div class="phv" id="pv_${f.k}">${isImg(cur)?`<img src="${cur}" alt="">`:ic("user",26)}</div><div style="flex:1"><label for="f_${f.k}">${esc(f.l)}</label><input type="file" id="f_${f.k}" data-ph="${f.k}" accept="image/*"></div></div>`}const val=v??(typeof f.def==="function"?f.def():f.def)??"",id="f_"+f.k;let inp;
   if(f.t==="select")inp=`<select id="${id}">${opt(f.opts,val)}</select>`;
   else if(f.t==="textarea")inp=`<textarea id="${id}">${esc(val)}</textarea>`;
@@ -528,7 +670,7 @@ const R={};
 R.dashboard=()=>{
   const st=act(),d=today(),ym=curYM(),c=cfg(),sa=dayStu(d),ta=daySt(d);
   const tst=S.staff.filter(t=>t.status!=="left"),exp=expectedFor(ym),col=tuitionFor(ym);
-  const dl=st.map(s=>({s,m:dueM(s)})).filter(x=>x.m.length),dueAmt=dl.reduce((a,x)=>a+x.m.length*(+x.s.fee||0),0);
+  const dl=st.map(s=>({s,m:dueM(s)})).filter(x=>x.m.length),dueAmt=dl.reduce((a,x)=>a+x.m.length*mfee(x.s),0);
   const inc=income(ym),out=expense(ym),res=st.filter(s=>s.resid==="Residential").length;
   const months=yrMonths().map(([k])=>k),mx=Math.max(1,...months.map(k=>Math.max(expectedFor(k),tuitionFor(k))));
   const feeChart=`<div class="cc" style="--n:12">${months.map(k=>{const v=tuitionFor(k);return `<div title="${ymL(k)}: ${tk(v)} of ${tk(expectedFor(k))}"><b>${v?(v>=1000?Math.round(v/1000)+"k":Math.round(v)):""}</b><div class="tr"><i style="height:${v/mx*100}%"></i></div><span>${ymS(k)}</span></div>`}).join("")}</div>`;
@@ -580,13 +722,13 @@ function appTest(id){const a=app(id);if(!a)return;
   form({title:"Admission test — "+a.name,fields:[{k:"date",l:"Test date",t:"date",def:today},{k:"examiner",l:"Examiner"},{k:"total",l:"Total marks",t:"number",def:100},{k:"obtained",l:"Marks obtained",t:"number",req:1},{k:"eligible",l:"Eligible for class",t:"select",opts:cfg().classes,def:a.cls},{k:"remarks",l:"Result & remarks",w:1}],vals:a.test,
   onSave:async o=>{if(!(o.total>0))throw {msg:"Enter the total marks"};if(o.obtained>o.total)throw {msg:"Marks obtained can't be more than the total"};await S.db.doc("applications/"+id).update({test:o,status:a.status==="applied"?"tested":a.status})}})}
 function enrollApp(id){const a=app(id);if(!a)return;
-  form({title:"Enroll "+a.name+" as a student",fields:[{k:"cls",l:"Class",t:"select",opts:cfg().classes,def:a.test?.eligible||a.cls},{k:"roll",l:"Roll no.",t:"number"},{k:"sidNo",l:"Student ID",def:()=>nextSid()},{k:"admDate",l:"Admission date",t:"date",def:today},{k:"fee",l:"Monthly tuition (৳)",t:"number"},{k:"feeNote",l:"Fee note (e.g. scholarship)"}],
-  onSave:async o=>{const sid=uid(),st={};["name","nameBn","gender","dob","birthReg","blood","nationality","resid","prevInst","prevClass","prevYear","prevResult","father","fatherOcc","fatherNid","fatherPhone","mother","motherOcc","motherNid","motherPhone","phone","lgName","lgRel","lgOcc","lgPhone","preVill","prePO","preThana","preDist","perVill","perPO","perThana","perDist","docs","notes","formNo"].forEach(k=>{if(a[k]!=null&&a[k]!=="")st[k]=a[k]});
+  form({title:"Enroll "+a.name+" as a student",fields:[{k:"cls",l:"Class",t:"select",opts:cfg().classes,def:a.test?.eligible||a.cls},{k:"roll",l:"Roll no.",t:"number"},{k:"sidNo",l:"Student ID",def:()=>nextSid()},{k:"admDate",l:"Admission date",t:"date",def:today},...discFields(()=>a.resid==="Residential"?cfg().feeRes:cfg().feeDay)],
+  onSave:async o=>{o.fee=netFee(o.feeStd,o.discType,o.discVal);const sid=uid(),st={};["name","nameBn","gender","dob","birthReg","blood","nationality","resid","prevInst","prevClass","prevYear","prevResult","father","fatherOcc","fatherNid","fatherPhone","mother","motherOcc","motherNid","motherPhone","phone","lgName","lgRel","lgOcc","lgPhone","preVill","prePO","preThana","preDist","perVill","perPO","perThana","perDist","docs","notes","formNo"].forEach(k=>{if(a[k]!=null&&a[k]!=="")st[k]=a[k]});
     Object.assign(st,o,{status:"active",address:joinAddr(a.preVill,a.prePO,a.preThana,a.preDist),permAddr:joinAddr(a.perVill,a.perPO,a.perThana,a.perDist),appId:id,paraDone:0,curPara:1,created:Date.now()});if(!st.sidNo)st.sidNo=nextSid(st.admDate);
     await S.db.doc("students/"+sid).set(st);
     for(const x of ["","_f","_m"]){await loadPhoto(id+x);const v=S.photos[id+x];if(isImg(v)){await S.db.doc("photos/"+sid+x).set({img:v,kind:x?(x==="_f"?"father":"mother"):"student"});S.photos[sid+x]=v}}
     await S.db.doc("applications/"+id).update({status:"enrolled",enrolledSid:sid,decidedAt:Date.now()});toast(a.name+" is now a student");
-    setTimeout(()=>{if(stu(sid))collect(sid,"","Admission Fee")},300)}})}
+    setTimeout(()=>{if(stu(sid))collect(sid,"","admission")},300)}});updNet()}
 async function viewApp(id){const a=app(id);if(!a)return;await Promise.all([loadPhoto(id),loadPhoto(id+"_f"),loadPhoto(id+"_m")]);const ph=S.photos[id],st=APPST[a.status]||["—","mu"],t=a.test,X=` data-id="${esc(id)}"`;
   const kv=rows=>`<div class="kvl">${rows.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1]||"—")}</b></div>`).join("")}</div>`;
   const pp=k=>`<div style="text-align:center"><div class="phv" style="width:64px;height:76px">${isImg(S.photos[id+k])?`<img src="${S.photos[id+k]}" alt="">`:ic("user",22)}</div><small class="mute">${k==="_f"?"Father":"Mother"}</small></div>`;
@@ -616,13 +758,13 @@ const stuF=(id="_new")=>[{s:"Student information"},{k:"name",l:"Full name",req:1
 {k:"photoF",l:"Father's photo (passport size)",t:"photo",pid:id+"_f",sfx:"f"},{k:"photoM",l:"Mother's photo (passport size)",t:"photo",pid:id+"_m",sfx:"m"},
 {k:"lgName",l:"Local guardian (if any)"},{k:"lgRel",l:"Relation to student"},{k:"lgPhone",l:"Local guardian phone",t:"tel"},
 {s:"Address"},{k:"address",l:"Present address",w:1},{k:"permAddr",l:"Permanent address",w:1},
-{s:"Fees & notes"},{k:"fee",l:"Monthly tuition (৳)",t:"number"},{k:"feeNote",l:"Fee note (e.g. scholarship, sibling discount)"},{k:"notes",l:"Notes",t:"textarea",w:1}];
+{s:"Tuition & discount · বেতন ও ছাড়"},...discFields(()=>cfg().feeDay),{s:"Notes"},{k:"notes",l:"Notes",t:"textarea",w:1}];
 async function editStudent(id){const s=id?stu(id):null;if(id)await Promise.all([loadPhoto(id),loadPhoto(id+"_f"),loadPhoto(id+"_m")]);
-  form({title:s?"Edit student":"New admission",fields:stuF(s?.id),vals:s,wide:true,photo:{id:s?.id||"_new",name:s?.name},onSave:async(o,ph,phs)=>{
-    const sid=s?.id||uid();if(!o.sidNo)o.sidNo=nextSid(o.admDate);
+  form({title:s?"Edit student":"New admission",fields:stuF(s?.id),vals:s?{...s,feeStd:s.feeStd??s.fee,discType:s.discType||"none"}:null,wide:true,photo:{id:s?.id||"_new",name:s?.name},onSave:async(o,ph,phs)=>{
+    const sid=s?.id||uid();if(!o.sidNo)o.sidNo=nextSid(o.admDate);o.fee=netFee(o.feeStd,o.discType,o.discVal);if(o.discType==="none"){o.discVal=0;o.discReason=""}
     await S.db.doc("students/"+sid).set({...(s?strip(s):{paraDone:0,curPara:1,created:Date.now()}),...o});
     if(ph){await S.db.doc("photos/"+sid).set({img:ph,kind:"student"});S.photos[sid]=ph}
-    for(const f of stuF().filter(x=>x.t==="photo")){const v=phs?.[f.k];if(v){const key=sid+"_"+f.sfx;await S.db.doc("photos/"+key).set({img:v,kind:f.sfx==="f"?"father":"mother"});S.photos[key]=v}}}})}
+    for(const f of stuF().filter(x=>x.t==="photo")){const v=phs?.[f.k];if(v){const key=sid+"_"+f.sfx;await S.db.doc("photos/"+key).set({img:v,kind:f.sfx==="f"?"father":"mother"});S.photos[key]=v}}}});updNet()}
 R.students=()=>{
   const q=U.q.toLowerCase(),all=act(),ym=curYM();
   const list=S.students.filter(s=>(U.stat==="all"||(U.stat==="left"?s.status==="left":s.status!=="left"))&&(!U.cls||s.cls===U.cls)&&(!U.res||s.resid===U.res)&&(!q||[s.name,s.sidNo,s.phone,s.father,s.mother,String(s.roll)].some(x=>String(x||"").toLowerCase().includes(q)))).sort(byRoll);
@@ -630,7 +772,7 @@ R.students=()=>{
   return banner("cap","People","Students",`${all.length} active students across ${new Set(all.map(s=>s.cls)).size} classes`,P("students","Print list")+P("profile","Print profiles","w",` data-cls="${esc(U.cls)}"`)+B("add-student","New admission","plus","gold"))+
   `<div class="kg">${kpi("Active students",nf(all.length),"Currently enrolled","cap","#0f7a4f")}${kpi("Residential",nf(res),"Boarding students","home","#7c3aed")}${kpi("Day scholars",nf(all.length-res),"Non-residential","user","#2563eb")}${kpi("New this month",nf(newM),MON[+ym.slice(5)-1]+" admissions","plus","#d97706")}</div>`+
   panel("Student directory",`${list.length} shown`,`<div class="fb"><input class="grow" id="q" placeholder="Search name, ID, phone, father…" value="${esc(U.q)}">${clsSel("scls",U.cls)}<select id="sres">${opt([["","All students"],["Residential","Residential"],["Day scholar","Day scholars"]],U.res)}</select><select id="sst">${opt([["active","Active"],["left","Left / alumni"],["all","Everyone"]],U.stat)}</select></div><div id="list">${
-  table([["Student"],["Class · Roll"],["Guardian"],["Admitted"],["Tuition",1],[MS[+ym.slice(5)-1]],[""]],list.map(s=>`<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}<div class="mute small">Roll ${esc(s.roll||"—")}</div></td><td>${esc(s.father||"—")}<div class="mute small">${esc(s.phone)}</div></td><td>${fd(s.admDate)}</td><td class="r">${tk(s.fee)}</td><td>${s.status==="left"?tg("Left","mu"):!(+s.fee)?tg("Free","in"):paidM(s.id,ym)&&S.yr===NOWY?tg("Paid"):tg("Due","wa")}</td><td><div class="acts"><button class="btn ghost sm" data-a="view-student" data-id="${esc(s.id)}">${ic("eye",16)}View</button><button class="btn ghost sm" data-a="edit-student" data-id="${esc(s.id)}">${ic("edit",16)}</button></div></td></tr>`),S.students.length?"No students match these filters":"No students yet — press “New admission” to add the first one")}</div>`,"","",false);
+  table([["Student"],["Class · Roll"],["Guardian"],["Admitted"],["Tuition",1],[MS[+ym.slice(5)-1]],[""]],list.map(s=>`<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}<div class="mute small">Roll ${esc(s.roll||"—")}</div></td><td>${esc(s.father||"—")}<div class="mute small">${esc(s.phone)}</div></td><td>${fd(s.admDate)}</td><td class="r">${discAmt(s)?`<s class="mute small">${tk(stdFee(s))}</s> `:""}${tk(s.fee)}${discAmt(s)?`<div><span class="tg in">−${discPct(s)}%</span></div>`:""}</td><td>${s.status==="left"?tg("Left","mu"):!(+s.fee)?tg("Free","in"):paidM(s.id,ym)&&S.yr===NOWY?tg("Paid"):tg("Due","wa")}</td><td><div class="acts"><button class="btn ghost sm" data-a="view-student" data-id="${esc(s.id)}">${ic("eye",16)}View</button><button class="btn ghost sm" data-a="edit-student" data-id="${esc(s.id)}">${ic("edit",16)}</button></div></td></tr>`),S.students.length?"No students match these filters":"No students yet — press “New admission” to add the first one")}</div>`,"","",false);
 };
 async function viewStudent(id){const s=stu(id);if(!s)return;await Promise.all([loadPhoto(id),loadPhoto(id+"_f"),loadPhoto(id+"_m")]);
   const ym=curYM(),c={P:0,A:0,L:0,E:0};Object.values(S.att).forEach(a=>{const v=a.rec?.[id];if(v&&a.date.startsWith(ym))c[v]++});const tot=c.P+c.A+c.L+c.E;
@@ -639,9 +781,10 @@ async function viewStudent(id){const s=stu(id);if(!s)return;await Promise.all([l
   modal(`<div class="prof"><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(s.name))}</div><div style="flex:1 1 240px"><div class="eb" style="opacity:.8">${esc(s.sidNo||"")}</div><h3>${esc(s.name)}</h3><div class="row" style="margin-top:10px;gap:6px">${tg(s.cls)}${tg("Roll "+(s.roll||"—"))}${tg(s.resid||"Day scholar")}${tg(s.status==="left"?"Left":"Active")}</div></div><button class="x" data-a="close" aria-label="Close">${ic("x",20)}</button></div>
   <div class="pgrid"><section><h4>Student details</h4>${kv([["Gender",s.gender],["Date of birth",fd(s.dob)],["Birth reg. no.",s.birthReg],["Blood group",s.blood],["Admission date",fd(s.admDate)],["Previous institution",s.prevInst]])}</section>
   <section><h4>Guardian details</h4><div class="row" style="gap:14px;margin-bottom:6px">${[["Father",id+"_f"],["Mother",id+"_m"]].map(([l,k])=>`<div style="text-align:center"><div class="phv" style="width:64px;height:76px">${isImg(S.photos[k])?`<img src="${S.photos[k]}" alt="">`:ic("user",22)}</div><small class="mute">${l}</small></div>`).join("")}</div>${kv([["Father",s.father],["Father's phone",s.fatherPhone],["Father's occupation",s.fatherOcc],["Mother",s.mother],["Mother's phone",s.motherPhone],["Primary contact",s.phone],["Local guardian",s.lgName?`${s.lgName} (${s.lgRel||"—"}) ${s.lgPhone||""}`:""]])}</section>
-  <section><h4>Fees — ${S.yr}</h4><div class="mc">${yrMonths().map(([k],i)=>`<div class="${paidM(id,k)?"p":due.includes(k)?"d":""}">${MS[i]}</div>`).join("")}</div><div class="kvl" style="margin-top:8px">${[["Monthly tuition",tk(s.fee)],["Unpaid months",due.length],["Amount due",tk(due.length*(+s.fee||0))],["Fee note",s.feeNote]].map(r=>`<div><span>${r[0]}</span><b>${esc(r[1]||"—")}</b></div>`).join("")}</div></section>
+  <section><h4>Fees — ${S.yr}</h4><div class="mc">${yrMonths().map(([k],i)=>`<div class="${paidM(id,k)?"p":due.includes(k)?"d":""}">${MS[i]}</div>`).join("")}</div><div class="kvl" style="margin-top:8px">${[["Standard tuition",tk(stdFee(s))],["Discount",discAmt(s)?discLabel(s):"None"],["Net monthly tuition",tk(s.fee)],["Unpaid months",due.length],["Amount due",tk(due.length*mfee(s))],["Fee note",s.feeNote]].map(r=>`<div><span>${r[0]}</span><b>${esc(r[1]||"—")}</b></div>`).join("")}</div></section>
   <section><h4>Attendance — ${ymL(ym)}</h4><div class="chips">${tg("Present "+c.P)}${tg("Absent "+c.A,"bd")}${tg("Late "+c.L,"wa")}${tg("Leave "+c.E,"in")}</div><div class="bar" style="height:12px"><i style="width:${tot?(c.P+c.L)/tot*100:0}%"></i></div><p class="mute small">${tot?Math.round((c.P+c.L)/tot*100)+"% attendance this month":"No attendance recorded this month"}</p>
   ${isHifz(s)?`<h4 style="margin-top:12px">Hifz</h4><p class="small" style="margin:0">${+s.paraDone||0} of 30 paras completed · now on para ${+s.curPara||1}</p>`:""}</section>
+  ${(()=>{const xs=exList().filter(e=>(e.classes||[]).includes(s.cls)).slice(0,6).map(e=>{const r=exRes(e,s.cls).rows.find(x=>x.s.id===id);return r&&r.n?{e,r}:null}).filter(Boolean);return xs.length?`<section style="grid-column:1/-1"><h4>Exam results</h4><div class="tw"><table class="tb"><thead><tr><th>Exam</th><th>Total</th><th>Average</th><th>Grade</th><th>Position</th><th></th></tr></thead><tbody>${xs.map(({e,r})=>`<tr><td><b>${esc(exEn(e))}</b></td><td>${r.num?nf(r.tot):"—"}</td><td>${r.num?avgS(r.avg):"—"}</td><td>${r.grade?tg(r.grade,r.grade==="F"?"bd":"ok"):tg("Incomplete","mu")}</td><td>${r.pos?ord(r.pos):"—"}</td><td class="r"><button class="btn ghost sm" data-a="print" data-doc="resCards" data-exam="${esc(e.id)}" data-cls="${esc(s.cls)}" data-sid="${esc(id)}">${ic("printer",16)}Result card</button></td></tr>`).join("")}</tbody></table></div></section>`:""})()}
   <section style="grid-column:1/-1"><h4>Address & notes</h4>${kv([["Present address",s.address],["Permanent address",s.permAddr],["Notes",s.notes]])}</section></div>
   <div class="mf"><button class="btn red sm" data-a="del-student" data-id="${esc(id)}">${ic("trash",16)}Delete</button><span class="sp"></span><button class="btn ghost" data-a="print" data-doc="profile" data-sid="${esc(id)}">${ic("printer",18)}Print profile</button><button class="btn ghost" data-a="print" data-doc="admForm" data-sid="${esc(id)}">${ic("file",18)}Admission form</button><button class="btn ghost" data-a="edit-student" data-id="${esc(id)}">${ic("edit",18)}Edit</button><button class="btn gold" data-a="pay" data-id="${esc(id)}">${ic("wallet",18)}Collect fee</button></div>`,true)}
 
@@ -650,7 +793,7 @@ const gKey=s=>{const p=String(s.phone||s.fatherPhone||"").replace(/\D/g,"").slic
 const GF=["father","fatherPhone","fatherOcc","fatherNid","mother","motherPhone","motherOcc","motherNid","phone","lgName","lgRel","lgOcc","lgPhone","address","permAddr"];
 const guardians=cls=>{const m=new Map();act().sort(byRoll).forEach(s=>{const k=gKey(s);if(!m.has(k)){const g={k,kids:[]};GF.forEach(f=>g[f]=s[f]);g.occ=s.fatherOcc;m.set(k,g)}const g=m.get(k);GF.forEach(f=>{if(!g[f]&&s[f])g[f]=s[f]});g.kids.push(s)});return [...m.values()].filter(g=>!cls||g.kids.some(s=>s.cls===cls)).sort((a,b)=>(a.father||"").localeCompare(b.father||""))};
 const famPh=(g,x)=>{const k=g.kids.find(c=>isImg(S.photos[c.id+x]));return k?k.id+x:g.k+x};
-const famDue=g=>g.kids.reduce((a,c)=>a+dueM(c).length*(+c.fee||0),0);
+const famDue=g=>g.kids.reduce((a,c)=>a+dueM(c).length*mfee(c),0);
 const attPct=id=>{const ym=curYM();let p=0,t=0;Object.values(S.att).forEach(a=>{const v=a.rec?.[id];if(v&&a.date.startsWith(ym)){t++;if(v!=="A"&&v!=="E")p++}});return t?Math.round(p/t*100):null};
 const telA=(n,cls="btn ghost sm")=>n?`<a class="${cls}" href="tel:${esc(String(n).replace(/[^\d+]/g,""))}">${ic("phone",16)}<span>Call</span></a>`:"";
 let G_PH=false;
@@ -674,7 +817,7 @@ function viewGuardian(k){const g=guardians().find(x=>x.k===k);if(!g)return;const
   <section><h4>Mother</h4>${kv([["Name",g.mother],["Phone",g.motherPhone],["Occupation",g.motherOcc],["NID no.",g.motherNid]])}</section>
   <section><h4>Contact & local guardian</h4>${kv([["Primary contact",g.phone],["Local guardian",g.lgName],["Relation",g.lgRel],["Guardian's phone",g.lgPhone]])}</section>
   <section><h4>Address</h4>${kv([["Present",g.address],["Permanent",g.permAddr]])}</section>
-  <section style="grid-column:1/-1"><h4>Children</h4>${table([["Student"],["Class · Roll"],["Attendance"],["Tuition",1],["Dues",1],[""]],g.kids.map(c=>{const m=dueM(c),a=attPct(c.id);return `<tr><td>${pc(c.name,c.sidNo,c.id)}</td><td>${esc(c.cls)} · ${esc(c.roll||"—")}</td><td>${a==null?"—":a+"%"}</td><td class="r">${tk(c.fee)}</td><td class="r">${m.length?`<b style="color:#d97706">${tk(m.length*(+c.fee||0))}</b><div class="mute small">${m.map(ymS).join(", ")}</div>`:tg("Clear")}</td><td><button class="btn ghost sm" data-a="view-student" data-id="${esc(c.id)}">${ic("eye",16)}Open</button></td></tr>`}))}</section></div>
+  <section style="grid-column:1/-1"><h4>Children</h4>${table([["Student"],["Class · Roll"],["Attendance"],["Tuition",1],["Dues",1],[""]],g.kids.map(c=>{const m=dueM(c),a=attPct(c.id);return `<tr><td>${pc(c.name,c.sidNo,c.id)}</td><td>${esc(c.cls)} · ${esc(c.roll||"—")}</td><td>${a==null?"—":a+"%"}</td><td class="r">${tk(c.fee)}</td><td class="r">${m.length?`<b style="color:#d97706">${tk(m.length*mfee(c))}</b><div class="mute small">${m.map(ymS).join(", ")}</div>`:tg("Clear")}</td><td><button class="btn ghost sm" data-a="view-student" data-id="${esc(c.id)}">${ic("eye",16)}Open</button></td></tr>`}))}</section></div>
   <div class="mf">${telA(g.phone,"btn ghost")}${due?`<button class="btn ghost" data-a="remind-g" data-k="${esc(k)}">${ic("copy",18)}Copy reminder</button>`:""}<span class="sp"></span>${P("family","Print family sheet","ghost",` data-k="${esc(k)}"`)}<button class="btn gold" data-a="edit-guardian" data-k="${esc(k)}">${ic("edit",18)}Edit guardian info</button></div>`,true)}
 async function editGuardian(k){const g=guardians().find(x=>x.k===k);if(!g)return;const first=g.kids.find(c=>isImg(S.photos[c.id+"_f"])||isImg(S.photos[c.id+"_m"]))||g.kids[0];
   const fields=[{s:"Father · পিতা"},{k:"father",l:"Father's name",req:1},{k:"fatherPhone",l:"Father's phone",t:"tel"},{k:"fatherOcc",l:"Father's occupation"},{k:"fatherNid",l:"Father's NID no."},
@@ -687,7 +830,7 @@ async function editGuardian(k){const g=guardians().find(x=>x.k===k);if(!g)return
 async function printFamily(p){const g=guardians().find(x=>x.k===p.k);if(!g)return null;await loadPhotos(g.kids.flatMap(c=>[c.id+"_f",c.id+"_m"]));const pf=S.photos[famPh(g,"_f")],pm=S.photos[famPh(g,"_m")],tot=famDue(g);
   const box=(v,l)=>`<div style="text-align:center"><div class="pph" style="width:80px;height:96px;font-size:11px">${isImg(v)?`<img src="${v}" alt="">`:"Photo"}</div><div style="font-size:9.5px;color:#5b6b63;margin-top:3px">${l}</div></div>`;
   return {title:"Family Sheet",file:"Family-"+(g.father||g.phone),meta:`${esc(g.father||"")} · ${g.kids.length} ${g.kids.length>1?"children":"child"} · ${stamp()}`,blocks:[H(`<div style="display:flex;gap:14px;align-items:flex-start"><div style="flex:1"><div class="psec" style="margin-top:0">Parents & guardian</div>${pkv([["Father",g.father],["Father's phone",g.fatherPhone],["Father's occupation",g.fatherOcc],["Father's NID",g.fatherNid],["Mother",g.mother],["Mother's phone",g.motherPhone],["Primary contact",g.phone],["Local guardian",[g.lgName,g.lgRel].filter(Boolean).join(" · ")]])}</div>${box(pf,"Father")}${box(pm,"Mother")}</div><div class="psec">Address</div>${pkv([["Present",g.address],["Permanent",g.permAddr]],true)}<div class="psec">Children</div>`),
-  T([["#","5%","center"],["Student","24%"],["Student ID","14%"],["Class · Roll","13%"],["Attendance","10%","center"],["Tuition","10%","right"],["Unpaid months","13%"],["Dues","11%","right"]],g.kids.map((c,i)=>{const m=dueM(c),a=attPct(c.id);return [i+1,`<b>${esc(c.name)}</b>`,esc(c.sidNo),`${esc(c.cls)} · ${esc(c.roll||"—")}`,a==null?"—":a+"%",tk(c.fee),m.map(ymS).join(", ")||"—",tk(m.length*(+c.fee||0))]}),["","","","","","","Total",tk(tot)])],sign:["Guardian","Accountant","Principal"]}}
+  T([["#","5%","center"],["Student","24%"],["Student ID","14%"],["Class · Roll","13%"],["Attendance","10%","center"],["Tuition","10%","right"],["Unpaid months","13%"],["Dues","11%","right"]],g.kids.map((c,i)=>{const m=dueM(c),a=attPct(c.id);return [i+1,`<b>${esc(c.name)}</b>`,esc(c.sidNo),`${esc(c.cls)} · ${esc(c.roll||"—")}`,a==null?"—":a+"%",tk(c.fee),m.map(ymS).join(", ")||"—",tk(m.length*mfee(c))]}),["","","","","","","Total",tk(tot)])],sign:["Guardian","Accountant","Principal"]}}
 
 
 /* --- staff --- */
@@ -776,73 +919,186 @@ R.hifz=()=>{
 };
 
 /* --- exams --- */
-const GR=[[80,"A+",5],[70,"A",4],[60,"A-",3.5],[50,"B",3],[40,"C",2],[33,"D",1],[0,"F",0]];
-const gOf=(m,full)=>GR.find(g=>m/full*100>=g[0]);
-const gpaL=g=>g>=5?"A+":g>=4?"A":g>=3.5?"A-":g>=3?"B":g>=2?"C":g>=1?"D":"F";
-function results(ex,marks){
-  const list=act().filter(s=>s.cls===ex.cls).sort(byRoll),subs=ex.subjects||[];
-  const rows=list.map(s=>{const mk=marks?.[s.id]||{};let tot=0,full=0,fail=false,n=0;const gp=subs.map((sb,i)=>{full+=+sb.full||100;const v=mk[i];if(v===""||v==null||isNaN(+v))return null;n++;tot+=+v;const g=gOf(+v,+sb.full||100);if(g[1]==="F")fail=true;return g});
-    const gpa=n<subs.length||!subs.length?null:fail?0:gp.reduce((a,g)=>a+g[2],0)/subs.length;return {s,mk,gp,tot,full,n,fail,gpa,pct:full?tot/full*100:0}});
-  const ranked=rows.filter(r=>r.n).sort((a,b)=>(a.fail-b.fail)||b.tot-a.tot);let last=null,pos=0;ranked.forEach((r,i)=>{if(!last||r.tot!==last.tot||r.fail!==last.fail)pos=i+1;r.pos=pos;last=r});
-  return rows}
-function examForm(ex){form({title:ex?"Edit exam":"New exam",fields:[{k:"name",l:"Exam name",req:1,def:"Half-Yearly Examination "+S.yr},{k:"cls",l:"Class",t:"select",opts:cfg().classes},{k:"date",l:"Start date",t:"date",def:today},{k:"subjects",l:"Subjects — one per line as Name:Full marks",t:"textarea",w:1,def:cfg().subjects}],
-  vals:ex?{...ex,subjects:(ex.subjects||[]).map(s=>s.n+":"+s.full).join("\n")}:null,
-  onSave:async o=>{const subjects=o.subjects.split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.lastIndexOf(":");return i>0?{n:l.slice(0,i).trim(),full:+l.slice(i+1)||100}:{n:l,full:100}});if(!subjects.length)throw {msg:"Add at least one subject"};
-    const id=ex?.id||uid();await S.db.doc("exams/"+id).set({...(ex?strip(ex):{marks:{},created:Date.now()}),name:o.name,cls:o.cls,date:o.date,yr:+o.date.slice(0,4)||S.yr,subjects})}})}
-R.exams=()=>{
-  const ex=U.exam&&S.exams.find(e=>e.id===U.exam);if(ex)return examDetail(ex);U.exam=null;
-  const list=[...S.exams].sort((a,b)=>(b.date||"").localeCompare(a.date||""));
-  return banner("award","Academics","Exams & Results","Create exams, enter marks and print tabulation sheets and report cards",B("exam-new","New exam","plus","gold"))+
-  (list.length?`<div class="cards">${list.map(e=>{const r=results(e,e.marks),done=r.filter(x=>x.n===(e.subjects||[]).length).length;return `<div class="cd" style="--c:#7c3aed"><div class="row"><span class="ci">${ic("award",22)}</span><div style="flex:1"><h4>${esc(e.name)}</h4><p>${esc(e.cls)} · ${fd(e.date)}</p></div></div><p>${(e.subjects||[]).length} subjects · marks complete for ${done} of ${r.length} students</p><div class="bar"><i style="width:${r.length?done/r.length*100:0}%"></i></div><div class="row"><button class="btn sm" data-a="exam-open" data-id="${esc(e.id)}">Enter marks</button><button class="btn ghost sm" data-a="print" data-doc="tabulation" data-exam="${esc(e.id)}">${ic("printer",16)}Tabulation</button><button class="btn ghost sm" data-a="print" data-doc="cards" data-exam="${esc(e.id)}">${ic("printer",16)}Report cards</button></div></div>`}).join("")}</div>`:`<div class="pn"><div class="empty">No exams yet — press “New exam” to create the first one.</div></div>`);
-};
-function examDetail(ex){
-  if(U.mkFor!==ex.id||!U.mk){U.mk=structuredClone(ex.marks||{});U.mkFor=ex.id;U.mkDirty=false}
-  const subs=ex.subjects||[],rows=results(ex,U.mk);
-  return banner("award","Exams & Results",esc(ex.name),`${esc(ex.cls)} · ${fd(ex.date)} · ${subs.length} subjects · pass mark 33%`,B("exam-back","All exams","back","w")+B("exam-edit","Edit exam","edit","w",` data-id="${esc(ex.id)}"`)+P("tabulation","Tabulation sheet","w",` data-exam="${esc(ex.id)}"`)+P("cards","Report cards","gold",` data-exam="${esc(ex.id)}"`))+
-  panel("Marks entry",`${rows.length} students in ${esc(ex.cls)} — type marks, then save`,rows.length?`<div class="tw"><table class="tb"><thead><tr><th>Roll</th><th>Student</th>${subs.map(s=>`<th style="text-align:center">${esc(s.n)}<div style="font-weight:500;text-transform:none;letter-spacing:0">/${s.full}</div></th>`).join("")}<th>Total</th><th>GPA</th><th>Grade</th><th>Position</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.s.roll||"—")}</td><td style="white-space:nowrap"><b>${esc(r.s.name)}</b></td>${subs.map((sb,i)=>`<td style="text-align:center"><input class="mk" type="text" inputmode="decimal" id="m_${esc(r.s.id)}_${i}" data-ms="${esc(r.s.id)}" data-mi="${i}" data-full="${sb.full}" value="${esc(r.mk[i]??"")}" aria-label="${esc(sb.n)} marks for ${esc(r.s.name)}"></td>`).join("")}<td id="tot_${esc(r.s.id)}"><b>${r.n?nf(r.tot):"—"}</b></td><td id="gpa_${esc(r.s.id)}">${r.gpa==null?"—":r.gpa.toFixed(2)}</td><td id="gr_${esc(r.s.id)}">${r.gpa==null?"—":tg(gpaL(r.gpa),r.fail?"bd":"ok")}</td><td id="pos_${esc(r.s.id)}">${r.pos||"—"}</td></tr>`).join("")}</tbody></table></div><div class="row" style="padding:16px 22px"><span class="mute small">Grades: A+ 80+, A 70+, A- 60+, B 50+, C 40+, D 33+, F below 33. Failing any subject gives GPA 0.00.</span><span class="sp"></span><button class="btn" data-a="marks-save">${ic("check",18)}Save marks</button></div>`:`<div class="empty">No active students in ${esc(ex.cls)}</div>`,"","",true)+
-  `<div class="row"><span class="sp"></span><button class="btn red sm" data-a="exam-del" data-id="${esc(ex.id)}">${ic("trash",16)}Delete exam</button></div>`;
-}
-function refreshMarks(){const ex=S.exams.find(e=>e.id===U.exam);if(!ex)return;results(ex,U.mk).forEach(r=>{const id=r.s.id,set=(p,h)=>{const e=document.getElementById(p+id);if(e)e.innerHTML=h};set("tot_",`<b>${r.n?nf(r.tot):"—"}</b>`);set("gpa_",r.gpa==null?"—":r.gpa.toFixed(2));set("gr_",r.gpa==null?"—":tg(gpaL(r.gpa),r.fail?"bd":"ok"));set("pos_",r.pos||"—")})}
-
+const BND="০১২৩৪৫৬৭৮৯",bnN=v=>String(v??"").replace(/\d/g,d=>BND[d]),enN=v=>String(v??"").replace(/[০-৯]/g,d=>BND.indexOf(d));
+const BNW="এক দুই তিন চার পাঁচ ছয় সাত আট নয় দশ এগারো বারো তেরো চৌদ্দ পনেরো ষোলো সতেরো আঠারো উনিশ বিশ একুশ বাইশ তেইশ চব্বিশ পঁচিশ ছাব্বিশ সাতাশ আটাশ ঊনত্রিশ ত্রিশ একত্রিশ বত্রিশ তেত্রিশ চৌত্রিশ পঁয়ত্রিশ ছত্রিশ সাঁইত্রিশ আটত্রিশ ঊনচল্লিশ চল্লিশ একচল্লিশ বিয়াল্লিশ তেতাল্লিশ চুয়াল্লিশ পঁয়তাল্লিশ ছেচল্লিশ সাতচল্লিশ আটচল্লিশ ঊনপঞ্চাশ পঞ্চাশ একান্ন বায়ান্ন তিপ্পান্ন চুয়ান্ন পঞ্চান্ন ছাপ্পান্ন সাতান্ন আটান্ন ঊনষাট ষাট একষট্টি বাষট্টি তেষট্টি চৌষট্টি পঁয়ষট্টি ছেষট্টি সাতষট্টি আটষট্টি ঊনসত্তর সত্তর একাত্তর বাহাত্তর তিয়াত্তর চুয়াত্তর পঁচাত্তর ছিয়াত্তর সাতাত্তর আটাত্তর ঊনআশি আশি একাশি বিরাশি তিরাশি চুরাশি পঁচাশি ছিয়াশি সাতাশি আটাশি ঊননব্বই নব্বই একানব্বই বিরানব্বই তিরানব্বই চুরানব্বই পঁচানব্বই ছিয়ানব্বই সাতানব্বই আটানব্বই নিরানব্বই একশো".split(" ");
+const bnRoll=r=>{const t=String(r??"").trim(),n=+t;return !t?"":bnN(t)+(Number.isInteger(n)&&n>0&&n<=100?` (${BNW[n-1]})`:"")};
+const bnOrd=n=>n?(["১ম","২য়","৩য়","৪র্থ","৫ম","৬ষ্ঠ","৭ম","৮ম","৯ম","১০ম"][n-1]||bnN(n)+"তম"):"";
+const ord=n=>{const s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const BNDAY=["রবিবার","সোমবার","মঙ্গলবার","বুধবার","বৃহস্পতিবার","শুক্রবার","শনিবার"];
+const wday=d=>new Date(d+"T00:00:00").getDay();
+const bnDate=d=>d?bnN(d.slice(8,10)+"/"+d.slice(5,7)+"/"+d.slice(0,4))+" ইং":"";
+const clsBn=c=>{let o=c;String(cfg().clsBn||"").split("\n").forEach(l=>{const i=l.indexOf("=");if(i>0&&l.slice(0,i).trim()===c)o=l.slice(i+1).trim()||c});return o};
+const ck=c=>"c_"+String(c).replace(/[^A-Za-z0-9]+/g,"_");
+const TERMS={t1:["First Term Exam","১ম সাময়িক পরীক্ষা"],t2:["Second Term Exam","২য় সাময়িক পরীক্ষা"],annual:["Annual Exam","বার্ষিক পরীক্ষা"],other:["Exam","পরীক্ষা"]};
+const exEn=e=>((e.term==="other"&&e.nameEn)||TERMS[e.term]?.[0]||"Exam")+" "+e.yr;
+const exB=e=>(e.term==="other"&&e.nameBn)||TERMS[e.term]?.[1]||"পরীক্ষা";
+const bnOf=x=>/[া-ৌ]$/.test(x)?x+"র":x+"-এর";
+const exBn=e=>exB(e)+"-"+bnN(e.yr)+" ইং";
+const exList=()=>S.exams.filter(e=>e.term).sort((a,b)=>(b.start||"").localeCompare(a.start||"")||(b.created||0)-(a.created||0));
+const curExam=()=>{const d=today(),L=exList().filter(e=>+e.yr===S.yr);return L.filter(e=>(e.end||e.start||"9")>=d).sort((a,b)=>(a.start||"").localeCompare(b.start||""))[0]||L[0]||null};
+const curEx=()=>S.exams.find(x=>x.id===U.exam&&x.term);
+const exStat=e=>{const d=today();return !e.start?["Dates not set","mu"]:d<e.start?["Upcoming","in"]:d<=(e.end||e.start)?["Ongoing","wa"]:["Finished","ok"]};
+const exDates=e=>e.start?fd(e.start)+(e.end&&e.end!==e.start?" – "+fd(e.end):""):"dates not set";
+const nextTerm=()=>["t1","t2","annual"].find(t=>!S.exams.some(x=>x.term===t&&+x.yr===S.yr))||"other";
+/* subjects: "[Group] Class, Class" then "key | English | বাংলা | full | paper group" */
+const subjGroups=()=>{const out=[];let g=null;String(cfg().subjTpl||"").split("\n").forEach(l=>{l=l.trim();if(!l||l[0]==="#")return;const m=l.match(/^\[([^\]]+)\]\s*(.*)$/);if(m){g={name:m[1].trim(),cls:m[2].split(",").map(x=>x.trim()).filter(Boolean),subs:[]};out.push(g);return}if(!g)return;
+  const p=l.split("|").map(x=>x.trim()),k=(p[0]||"").replace(/[^A-Za-z0-9_]+/g,"_");if(!k)return;g.subs.push({k,en:p[1]||k,bn:p[2]||p[1]||k,full:+enN(p[3])||100,g:(p[4]||k).replace(/[^A-Za-z0-9_]+/g,"_")})});return out};
+const subjFor=c=>(subjGroups().find(g=>g.cls.includes(c))||{subs:[]}).subs;
+const exSubs=(e,c)=>e.subs?.[ck(c)]||subjFor(c);
+const gBn=b=>b.bn.replace(/\s*(১ম|২য়)(\s*পত্র)?\s*$/,"").trim()||b.bn;
+const pBn=b=>(b.bn.match(/(১ম|২য়)(\s*পত্র)?\s*$/)||[b.bn])[0].trim();
+const nIn=c=>act().filter(s=>s.cls===c).length;
+/* exam fee */
+const exRate=(e,c)=>{const v=e.fees?.[ck(c)];return v!=null&&v!==""?+v:(examRates()[c]||0)};
+const exPayMap=e=>{const m={};allPays().forEach(p=>{if(p.examId===e.id)m[p.sid]=(m[p.sid]||0)+(+payItems(p).exam||0)});return m};
+const exPays=(e,sid)=>allPays().filter(p=>p.examId===e.id&&p.sid===sid).sort((a,b)=>(b.ts||0)-(a.ts||0));
+const feeSt=(rate,paid)=>!rate?["No fee","mu"]:paid>=rate?["Paid","ok"]:paid>0?["Part paid","wa"]:["Due","bd"];
+const exRateGroups=e=>{const out=[];(e.classes||[]).forEach(c=>{const r=exRate(e,c);if(!r)return;const l=out[out.length-1];if(l&&l.rate===r)l.names.push(clsBn(c));else out.push({rate:r,names:[clsBn(c)]})});return out};
+const seatNo=(e,s)=>((e.classes||[]).indexOf(s.cls)+1)*100+(+s.roll||0);
+/* results — average = total ÷ subjects (two papers of one subject count once), 33% pass in every paper, position by total */
+const GR=[[80,"A+"],[70,"A"],[60,"A-"],[50,"B"],[40,"C"],[33,"D"],[0,"F"]];
+const tr2=a=>Math.floor(a*100+1e-6)/100;
+const avgS=a=>{const t=tr2(a);return Number.isInteger(t)?String(t):t.toFixed(2)};
+const grOf=a=>GR.find(g=>tr2(a)>=g[0])[1];
+const blank=v=>v===""||v==null;
+function exRes(e,c,src){const subs=exSubs(e,c),gs=[...new Set(subs.map(b=>b.g))],nu=gs.length||1,pp=(+cfg().passPct||33)/100,byG=cfg().passRule==="subject",m=src||e.marks?.[ck(c)]||{};
+  const rows=act().filter(s=>s.cls===c).sort(byRoll).map(s=>{const mk=m[s.id]||{},pf={};let tot=0,n=0,num=0;
+    subs.forEach(b=>{const v=mk[b.k];if(blank(v))return;n++;if(v==="x"){pf[b.k]=1;return}num++;tot+=+v;if(!byG&&+v<b.full*pp)pf[b.k]=1});
+    if(byG)gs.forEach(g=>{const ps=subs.filter(b=>b.g===g);if(ps.some(b=>blank(mk[b.k])||mk[b.k]==="x"))return;if(ps.reduce((a,b)=>a+(+mk[b.k]),0)<ps.reduce((a,b)=>a+b.full,0)*pp)ps.forEach(b=>pf[b.k]=1)});
+    const done=!!subs.length&&n===subs.length,fail=Object.keys(pf).length>0,avg=tot/nu;
+    return {s,mk,pf,tot,n,num,done,fail,avg,grade:num?(fail?"F":done?grOf(avg):null):(done?"F":null)}});
+  const rk=rows.filter(r=>r.num).sort((a,b)=>b.tot-a.tot);rk.forEach((r,i)=>r.pos=i&&r.tot===rk[i-1].tot?rk[i-1].pos:i+1);
+  return {subs,gs,nu,rows,full:subs.reduce((a,b)=>a+b.full,0)}}
+const exResFor=(e,c)=>exRes(e,c,U.mkFor===e.id?U.mk?.[ck(c)]:null);
+const exStats=e=>{const pm=exPayMap(e);let st=0,done=0,exp=0,got=0,paidN=0,feeN=0;(e.classes||[]).forEach(c=>{const r=exResFor(e,c),rate=exRate(e,c);r.rows.forEach(x=>{st++;if(x.done)done++;if(rate){feeN++;exp+=rate;const pd=pm[x.s.id]||0;got+=pd;if(pd>=rate)paidN++}})});return {st,done,exp,got,paidN,feeN}};
+const cleanMk=o=>{const r={};Object.entries(o||{}).forEach(([sid,m])=>{r[sid]={};Object.entries(m||{}).forEach(([k,v])=>r[sid][k]=v==="x"||v===""||v==null?(v??""):isNaN(+v)?"":+v)});return r};
+function exNoticeText(e){if(e.notice)return e.notice;const d1=e.start?`${bnDate(e.start)} (${BNDAY[wday(e.start)]})`:"……",d2=e.end&&e.end!==e.start?` থেকে ${bnDate(e.end)} (${BNDAY[wday(e.end)]}) পর্যন্ত`:" তারিখে";
+  return [`এতদ্বারা মাদরাসার সকল ছাত্র-ছাত্রী ও অভিভাবকগণের অবগতির জন্য জানানো যাচ্ছে যে, আগামী ${d1}${d2} ${exB(e)}-${bnN(e.yr)} ইং অনুষ্ঠিত হবে।${e.time?` পরীক্ষা প্রতিদিন ${e.time} পর্যন্ত চলবে।`:""}`,
+  `আগামী ${e.feeDue?bnDate(e.feeDue):"……"} তারিখের মধ্যে নির্ধারিত পরীক্ষার ফি পরিশোধ করে অফিস থেকে প্রবেশপত্র (Admit card) সংগ্রহ করতে হবে। প্রবেশপত্র ছাড়া কাউকে পরীক্ষায় অংশগ্রহণ করতে দেওয়া হবে না।`,
+  `পরীক্ষার রুটিন মাদরাসার নোটিশ বোর্ডে দেওয়া হয়েছে। সকল ছাত্র-ছাত্রীকে নির্ধারিত সময়ের পূর্বেই উপস্থিত হয়ে পরীক্ষায় অংশগ্রহণ করার জন্য বলা হলো।`].join("\n\n")}
+function exForm(e){const c=cfg(),has=c.classes.filter(nIn);
+  form({title:e?"Edit exam":"New exam",wide:1,fields:[{k:"term",l:"Exam",t:"select",opts:[["t1","First term — ১ম সাময়িক"],["t2","Second term — ২য় সাময়িক"],["annual","Annual — বার্ষিক"],["other","Other (type its name below)"]]},{k:"yr",l:"Year",t:"number",def:S.yr},
+    {k:"start",l:"First exam day",t:"date",req:1},{k:"end",l:"Last exam day",t:"date"},{k:"feeDue",l:"Last date to pay the exam fee",t:"date"},{k:"time",l:"Exam time (printed in Bangla)",def:c.examTime},
+    {k:"nameEn",l:"Other exam only — name in English"},{k:"nameBn",l:"Other exam only — name in Bangla"},{k:"classes",l:"Classes sitting this exam",t:"checks",opts:c.classes}],
+    vals:e?{...e}:{term:nextTerm(),classes:has.length?has:c.classes},
+    onSave:async o=>{const yr=+o.yr||S.yr;if(!o.start)throw {msg:"Choose the first exam day"};if(o.end&&o.end<o.start)throw {msg:"The last exam day is before the first day"};if(!o.classes.length)throw {msg:"Tick at least one class"};
+      if(o.term==="other"&&!o.nameEn&&!o.nameBn)throw {msg:"Type a name for this exam"};if(o.term!=="other"&&S.exams.some(x=>x.term===o.term&&+x.yr===yr&&x.id!==e?.id))throw {msg:`${TERMS[o.term][0]} ${yr} already exists — open it from the list`};
+      const cl=c.classes.filter(x=>o.classes.includes(x)),subs={},fees={},xr=examRates();cl.forEach(x=>{if(!e?.subs?.[ck(x)])subs[ck(x)]=subjFor(x);if(e?.fees?.[ck(x)]==null&&xr[x]!=null)fees[ck(x)]=xr[x]});
+      const base={term:o.term,yr,start:o.start,end:o.end||o.start,feeDue:o.feeDue,time:o.time,nameEn:o.nameEn,nameBn:o.nameBn,classes:cl};
+      if(e)await S.db.doc("exams/"+e.id).update({...base,subs,fees});else{const id=uid();await S.db.doc("exams/"+id).set({...base,subs,fees,marks:{},routine:[],created:Date.now()});U.exam=id;U.exTab="overview"}}})}
+function exFeesForm(e){const cl=e.classes||[];form({title:"Exam fees — "+exEn(e),fields:[{s:"Exam fee for each class (৳) — collected through the normal money receipt"},...cl.map(c=>({k:ck(c),l:c,t:"number",def:exRate(e,c)}))],
+  onSave:async o=>{const fees={};cl.forEach(c=>fees[ck(c)]=+o[ck(c)]||0);await S.db.doc("exams/"+e.id).update({fees})}})}
+R.exams=()=>{const e=U.exam&&curEx();if(e)return exDetail(e);U.exam=null;const L=exList();
+  return banner("award","Academics","Exams & Results","Notice, routine, exam fee, admit cards, marks and results — every exam in one place",B("ex-new","New exam","plus","gold"))+
+  `<div class="xflow">${[["Notice","note"],["Routine","calc"],["Exam fee","wallet"],["Admit cards","id"],["Marks","edit"],["Results","award"]].map(([l,i],n)=>`<div><b>${n+1}</b>${ic(i,18)}<span>${l}</span></div>`).join("")}</div>`+
+  (L.length?`<div class="cards">${L.map(e=>{const s=exStats(e),[sl,sk]=exStat(e);return `<div class="cd" style="--c:#7c3aed"><div class="row"><span class="ci">${ic("award",22)}</span><div><h4>${esc(exEn(e))}</h4><p>${esc(exBn(e))}</p></div></div><div>${tg(sl,sk)}</div><p>${exDates(e)} · ${(e.classes||[]).length} classes · ${s.st} students</p>
+  <div class="xbar"><span>Exam fee</span><div class="bar"><i style="width:${s.exp?Math.min(100,s.got/s.exp*100):0}%"></i></div><b>${s.paidN}/${s.feeN} paid</b></div><div class="xbar"><span>Marks</span><div class="bar"><i style="width:${s.st?s.done/s.st*100:0}%"></i></div><b>${s.done}/${s.st} done</b></div>
+  <div class="row"><button class="btn sm" data-a="ex-open" data-id="${esc(e.id)}">${ic("eye",16)}Open exam</button></div></div>`}).join("")}</div>`
+  :panel("No exams yet","",`<div class="empty">Press <b>New exam</b> to set up the first term exam. The notice, routine, exam fee, admit cards, marks and results all come from it.</div>`))};
+function exDetail(e){if(U.mkFor!==e.id){U.mkFor=e.id;U.mk={};U.mkDirty={};U.rt=null;U.exCls="";U.exAC=""}
+  const tab=U.exTab||"overview",TB=[["overview","Overview","grid"],["routine","Routine","calc"],["fee","Exam fee","wallet"],["admit","Admit cards","id"],["marks","Marks entry","edit"],["results","Results","award"]];
+  return banner("award","Exams & Results",esc(exEn(e)),`${esc(exBn(e))} · ${exDates(e)} · ${(e.classes||[]).length} classes · ${exStat(e)[0]}`,B("ex-back","All exams","back","w")+B("ex-edit","Edit exam","edit","w",` data-id="${esc(e.id)}"`))+
+  `<div class="xtabs" role="tablist">${TB.map(([k,l,i])=>`<button type="button" role="tab" aria-selected="${k===tab}" class="${k===tab?"on":""}" data-a="ex-tab" data-t="${k}">${ic(i,17)}<span>${l}</span></button>`).join("")}</div>`+
+  ({overview:exOverview,routine:exRoutine,fee:exFee,admit:exAdmit,marks:exMarks,results:exResults}[tab]||exOverview)(e)}
+const exCl=e=>{const cl=e.classes||[];if(!cl.includes(U.exCls))U.exCls=cl.find(nIn)||cl[0]||"";return U.exCls};
+const exChips=(e,sub)=>`<div class="xcc" role="group" aria-label="Class">${(e.classes||[]).map(c=>`<button type="button" class="${c===U.exCls?"on":""}" data-a="ex-cls" data-c="${esc(c)}">${esc(c)}<small>${sub(c)}</small></button>`).join("")}</div>`;
+const xd=(e,c)=>` data-exam="${esc(e.id)}"${c!=null?` data-cls="${esc(c)}"`:""}`;
+function exOverview(e){const st=exStats(e),pm=exPayMap(e);
+  const rows=(e.classes||[]).map(c=>{const r=exResFor(e,c),rate=exRate(e,c),paid=r.rows.filter(x=>rate&&(pm[x.s.id]||0)>=rate).length,done=r.rows.filter(x=>x.done).length,pass=r.rows.filter(x=>x.done&&!x.fail).length;
+    return `<tr><td><b>${esc(c)}</b><div class="mute small">${esc(clsBn(c))}</div></td><td>${r.rows.length}</td><td>${r.subs.length?r.subs.length+" papers":tg("No subjects","bd")}</td><td>${rate?tk(rate):"—"}</td><td>${rate?`${paid}/${r.rows.length}`:"—"}</td><td>${done}/${r.rows.length}</td><td>${done?`${pass} passed`:"—"}</td><td><div class="acts"><button class="btn ghost sm" data-a="ex-go" data-t="marks" data-c="${esc(c)}">${ic("edit",16)}Marks</button><button class="btn ghost sm" data-a="ex-go" data-t="results" data-c="${esc(c)}">${ic("award",16)}Results</button></div></td></tr>`});
+  return `<div class="kg">${kpi("Students",nf(st.st),`${(e.classes||[]).length} classes in this exam`,"users","#2563eb")}${kpi("Exam fee collected",tk(st.got),`${st.paidN} of ${st.feeN} paid · ${tk(Math.max(0,st.exp-st.got))} due`,"wallet","#0f7a4f")}${kpi("Marks complete",`${st.done}/${st.st}`,`${st.st?Math.round(st.done/st.st*100):0}% of students`,"edit","#7c3aed")}${kpi("Routine",`${(e.routine||[]).length} days`,e.time||"Time not set","calc","#d97706")}</div>`+
+  panel("Classes in this exam","Exam fee, marks and results of each class",table([["Class"],["Students"],["Subjects"],["Exam fee"],["Fee paid"],["Marks done"],["Result"],[""]],rows,"No classes — press Edit exam and tick the classes"))+
+  `<div class="g2">${panel("Exam notice · নোটিশ","Printed in Bangla for the notice board",`<textarea id="exNotice" style="min-height:230px" aria-label="Notice text">${esc(exNoticeText(e))}</textarea><div class="row" style="margin-top:10px"><button class="btn sm" data-a="ex-notice-save">${ic("check",16)}Save notice</button>${e.notice?`<button class="btn ghost sm" data-a="ex-notice-reset">Use automatic text</button>`:`<span class="mute small">Automatic text — follows the exam dates</span>`}<span class="sp"></span>${P("exNotice","Print notice","ghost sm",xd(e))}</div>`)}
+  ${panel("Print","Every paper is A4, in Bangla like your current papers",`<div class="xpr">${[["exNotice","Exam notice","note"],["exRoutine","Exam routine","calc"],["admit","Admit cards","id"],["exFeeDue","Exam fee due list","wallet"],["tabSheet","Result sheet","table"],["resCards","Result cards","award"],["exMerit","Merit list","award"]].map(([d,l,i])=>`<button class="btn ghost" data-a="print" data-doc="${d}"${xd(e)}>${ic(i,18)}<span>${l}</span></button>`).join("")}</div>
+  <div class="row" style="margin-top:18px"><span class="sp"></span><button class="btn red sm" data-a="ex-del" data-id="${esc(e.id)}">${ic("trash",16)}Delete exam</button></div>`)}</div>`}
+const rtRow=e=>{const last=U.rt[U.rt.length-1]?.d;let d=last?addDays(last,1):(e.start||"");if(d&&wday(d)===5)d=addDays(d,1);U.rt.push({d,s:{}})};
+function exRoutine(e){const cl=e.classes||[];if(!U.rt||U.rtFor!==e.id){U.rt=structuredClone(e.routine||[]);U.rtFor=e.id;U.rtDirty=false}const rows=U.rt;
+  const dl=cl.map(c=>`<datalist id="dl_${ck(c)}">${exSubs(e,c).map(b=>`<option value="${esc(b.bn)}">`).join("")}</datalist>`).join("");
+  const body=rows.length?`<div class="tw"><table class="tb rtt"><thead><tr><th>Date</th><th>Day</th>${cl.map(c=>`<th>${esc(c)}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td><input type="date" id="rt_${i}_d" data-rt="${i}" data-rk="d" value="${esc(r.d||"")}" aria-label="Date"></td><td style="white-space:nowrap">${r.d?WD[wday(r.d)]+(wday(r.d)===5?" "+tg("Friday","wa"):""):"—"}</td>${cl.map(c=>`<td><input id="rt_${i}_${ck(c)}" data-rt="${i}" data-rk="${ck(c)}" list="dl_${ck(c)}" value="${esc(r.s?.[ck(c)]||"")}" placeholder="—" aria-label="${esc(c)} subject"></td>`).join("")}<td><button class="btn ghost sm" data-a="rt-del" data-i="${i}" aria-label="Remove this day">${ic("trash",16)}</button></td></tr>`).join("")}</tbody></table></div>`
+    :`<div class="empty">No exam days yet. Press <b>Make days from exam dates</b> (Fridays are skipped), then <b>Fill subjects in order</b>.</div>`;
+  return panel("Exam routine · পরীক্ষার রুটিন",`${rows.length} exam days · ${esc(e.time||"time not set")} · type or pick the subject of each class`,`<div class="row" style="margin-bottom:14px"><button class="btn ghost sm" data-a="rt-dates">${ic("calc",16)}Make days from exam dates</button><button class="btn ghost sm" data-a="rt-auto">${ic("check",16)}Fill subjects in order</button><button class="btn ghost sm" data-a="rt-add">${ic("plus",16)}Add a day</button><span class="sp"></span><button class="btn sm${U.rtDirty?" gold":""}" data-a="rt-save" id="rtsave">${ic("check",16)}Save routine</button>${P("exRoutine","Print routine","ghost sm",xd(e))}</div>${dl}${body}
+  <p class="mute small" style="margin:12px 0 0">Each paper has its own day — বাংলা ১ম পত্র and বাংলা ২য় পত্র go on two days. Leave a box empty when a class has no exam that day.</p>`)}
+function exFee(e){const c=exCl(e),pm=exPayMap(e),rate=exRate(e,c),list=act().filter(s=>s.cls===c).sort(byRoll),paid=list.filter(s=>rate&&(pm[s.id]||0)>=rate),got=list.reduce((a,s)=>a+(pm[s.id]||0),0);
+  return (+e.yr!==S.yr?`<div class="note">Exam fees of this exam are saved in session ${e.yr} — switch the session to ${e.yr} in the sidebar to collect or see them.</div>`:"")+
+  exChips(e,x=>{const r=exRate(e,x),n=act().filter(s=>s.cls===x);return r?`${n.filter(s=>(pm[s.id]||0)>=r).length}/${n.length} paid`:"no fee set"})+
+  `<div class="kg">${kpi("Exam fee",rate?tk(rate):"Not set",esc(c),"wallet","#2563eb")}${kpi("Paid",`${paid.length}/${list.length}`,"students in "+esc(c),"check","#0f7a4f")}${kpi("Collected",tk(got),"in "+esc(c),"rcpt","#7c3aed")}${kpi("Still due",tk(Math.max(0,list.length*rate-got)),`${list.length-paid.length} students`,"alert","#d97706")}</div>`+
+  panel("Exam fee — "+esc(c),rate?`${tk(rate)} per student · Collect prints the usual money receipt with the exam fee line`:"No exam fee set for this class — press Edit exam fees",
+    table([["Roll"],["Student"],["Guardian contact"],["Paid",1],["Status"],[""]],list.map(s=>{const pd=pm[s.id]||0,[l,k]=feeSt(rate,pd),last=exPays(e,s.id)[0];return `<tr><td>${esc(s.roll||"—")}</td><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.phone||"—")}</td><td class="r">${pd?tk(pd):"—"}</td><td>${tg(l,k)}</td><td><div class="acts">${rate&&pd<rate?`<button class="btn sm" data-a="ex-collect" data-id="${esc(s.id)}">${ic("wallet",16)}Collect</button>`:""}${last?`<button class="btn ghost sm" data-a="receipt" data-id="${esc(s.id)}" data-p="${esc(last.id)}">${ic("rcpt",16)}Receipt</button>`:""}</div></td></tr>`}),"No students in this class"),
+    B("ex-fees","Edit exam fees","edit","ghost sm")+P("exFeeDue","Print due list","ghost sm",xd(e,c)))}
+function exAdmit(e){const pm=exPayMap(e),cl=e.classes||[],ac=cl.includes(U.exAC)?U.exAC:"",ok=s=>{const r=exRate(e,s.cls);return !r||(pm[s.id]||0)>=r};
+  const show=act().filter(s=>cl.includes(s.cls)&&(!ac||s.cls===ac)&&(!U.exPaid||ok(s))).sort(byRoll);
+  return panel("Admit cards · প্রবেশপত্র",`${show.length} cards · 3 on each A4 page · photo, roll and seat number`,`<div class="fb"><select id="exAC" aria-label="Class" style="max-width:260px">${opt(cl,ac,"All classes")}</select><label class="tgl"><input type="checkbox" id="exPaid"${U.exPaid?" checked":""}>Only students who have paid the exam fee</label></div>`+
+    table([["Seat no."],["Roll"],["Student"],["Class"],["Exam fee"]],show.map(s=>{const [l,k]=feeSt(exRate(e,s.cls),pm[s.id]||0);return `<tr><td><b>${seatNo(e,s)}</b></td><td>${esc(s.roll||"—")}</td><td>${pc(s.name,s.nameBn||s.sidNo,s.id)}</td><td>${esc(s.cls)}</td><td>${tg(l,k)}</td></tr>`}),U.exPaid?"Nobody here has paid the exam fee yet":"No students"),
+    P("admit","Print admit cards","gold sm",`${xd(e,ac)} data-paid="${U.exPaid?1:""}"`))+
+  panel("Rules printed on the card · পরীক্ষার নিয়মাবলী","One rule on each line",`<textarea id="exRules" style="min-height:120px" aria-label="Rules">${esc(e.rules??cfg().admitRules??"")}</textarea><div class="row" style="margin-top:10px"><button class="btn sm" data-a="ex-rules-save">${ic("check",16)}Save rules</button><span class="mute small">Seat no. = class number × 100 + roll, so no two students share a seat number.</span></div>`)}
+const mkC=r=>({t:r.num?`<b>${nf(r.tot)}</b>`:"—",a:r.num?avgS(r.avg):"—",g:r.grade?tg(r.grade,r.grade==="F"?"bd":"ok"):"—",p:r.pos?ord(r.pos):"—"});
+const mkDirtyN=()=>Object.values(U.mkDirty||{}).filter(Boolean).length;
+function exMarks(e){const c=exCl(e),k=ck(c);if(!c)return panel("No classes","",`<div class="empty">Press Edit exam and tick the classes</div>`);if(!U.mk[k])U.mk[k]=structuredClone(e.marks?.[k]||{});
+  const R=exRes(e,c,U.mk[k]),subs=R.subs,changed=JSON.stringify(e.subs?.[k]||[])!==JSON.stringify(subjFor(c))&&subjFor(c).length,dn=mkDirtyN(),byG=cfg().passRule==="subject";
+  const head=`<tr><th>Roll</th><th style="text-align:start">Student</th>${subs.map(b=>`<th>${esc(b.en)}<small>${esc(b.bn)} · /${b.full}</small></th>`).join("")}<th>Total<small>/${R.full}</small></th><th>Avg.<small>÷ ${R.nu}</small></th><th>Grade</th><th>Pos.</th></tr>`;
+  const body=R.rows.map(r=>{const m=mkC(r),id=esc(r.s.id);return `<tr><td class="c">${esc(r.s.roll||"—")}</td><td style="white-space:nowrap"><b>${esc(r.s.name)}</b></td>${subs.map(b=>{const v=r.mk[b.k];return `<td class="c"><input class="mk${r.pf[b.k]?" bad":""}" id="m_${id}_${b.k}" data-ms="${id}" data-mp="${b.k}" data-full="${b.full}" inputmode="decimal" autocomplete="off" value="${esc(blank(v)?"":v)}" aria-label="${esc(b.en)} — ${esc(r.s.name)}"></td>`}).join("")}<td class="c" id="xt_${id}">${m.t}</td><td class="c" id="xa_${id}">${m.a}</td><td class="c" id="xg_${id}">${m.g}</td><td class="c" id="xp_${id}">${m.p}</td></tr>`}).join("");
+  return exChips(e,x=>{const rr=exRes(e,x,U.mk[ck(x)]);return `${rr.rows.filter(y=>y.done).length}/${rr.rows.length} done${U.mkDirty[ck(x)]?" · not saved":""}`})+
+  (changed?`<div class="note">The subjects of ${esc(c)} in Settings are different from this exam's subjects. <button class="btn ghost sm" data-a="ex-subs" style="margin-left:8px">Use the subjects from Settings</button></div>`:"")+
+  (subs.length?panel("Marks — "+esc(c),`${R.rows.length} students · ${subs.length} papers · average = total ÷ ${R.nu} subjects · pass mark ${+cfg().passPct||33}% ${byG?"in each subject":"in every paper"}`,
+    `<p class="mute small" style="margin:0 0 12px">Type the marks — <b>x</b> means absent. <b>Enter</b> goes down to the next student. A red box is below the pass mark. Bangla digits work too.</p><div class="tw"><table class="tb mkt"><thead>${head}</thead><tbody>${body||`<tr><td colspan="${subs.length+6}" class="empty">No students in this class</td></tr>`}</tbody></table></div>`,
+    `<div class="row"><button class="btn sm${dn?" gold":""}" data-a="mk-save" id="mksave">${ic("check",16)}<span>${dn?`Save marks (${dn} class${dn>1?"es":""})`:"Save marks"}</span></button>${P("tabSheet","Result sheet","ghost sm",xd(e,c))}${P("resCards","Result cards","ghost sm",xd(e,c))}</div>`)
+  :panel("No subjects for "+esc(c),"",`<div class="empty">Add ${esc(c)} to a subject group in <b>Settings → Exams & results</b>, then come back and press “Use the subjects from Settings”.</div>`))}
+function exRefresh(){const e=curEx();if(!e)return;const k=ck(U.exCls),R=exRes(e,U.exCls,U.mk[k]);
+  R.rows.forEach(r=>{const id=r.s.id,m=mkC(r),set=(p,h)=>{const el=document.getElementById(p+id);if(el)el.innerHTML=h};set("xt_",m.t);set("xa_",m.a);set("xg_",m.g);set("xp_",m.p);R.subs.forEach(b=>document.getElementById(`m_${id}_${b.k}`)?.classList.toggle("bad",!!r.pf[b.k]))});
+  const n=mkDirtyN(),sv=$("#mksave");if(sv){sv.classList.toggle("gold",!!n);sv.querySelector("span").textContent=n?`Save marks (${n} class${n>1?"es":""})`:"Save marks"}}
+function exResults(e){const c=exCl(e);if(!c)return "";const R=exRes(e,c,U.mk[ck(c)]),ap=R.rows.filter(r=>r.num),done=R.rows.filter(r=>r.done),pass=done.filter(r=>!r.fail),fl=R.rows.filter(r=>r.grade==="F");
+  const sa=R.subs.map(b=>{const v=ap.map(r=>r.mk[b.k]).filter(x=>!blank(x)&&x!=="x").map(Number),f=ap.filter(r=>r.pf[b.k]).length;return `<tr><td><b>${esc(b.en)}</b><div class="mute small">${esc(b.bn)}</div></td><td>${b.full}</td><td>${v.length?avgS(v.reduce((a,x)=>a+x,0)/v.length):"—"}</td><td>${v.length?Math.max(...v):"—"}</td><td>${v.length?Math.min(...v):"—"}</td><td>${!v.length?"—":f?tg(f+" below pass","bd"):tg("All passed")}</td></tr>`});
+  const rk=[...ap].sort((a,b)=>(a.pos||999)-(b.pos||999)),dist=GR.map(g=>[g[1],done.filter(r=>r.grade===g[1]).length]);
+  return exChips(e,x=>{const d=exRes(e,x,U.mk[ck(x)]).rows.filter(y=>y.done);return d.length?`${d.filter(y=>!y.fail).length}/${d.length} passed`:"no results yet"})+
+  (mkDirtyN()?`<div class="note">Some marks are not saved yet — go to Marks entry and press Save marks.</div>`:"")+
+  `<div class="kg">${kpi("Appeared",`${ap.length}/${R.rows.length}`,"students in "+esc(c),"users","#2563eb")}${kpi("Passed",nf(pass.length),done.length?Math.round(pass.length/done.length*100)+"% pass rate":"marks not complete yet","check","#0f7a4f")}${kpi("Failed",nf(fl.length),"below pass mark or absent","alert","#dc2626")}${kpi("Class average",ap.length?avgS(ap.reduce((a,r)=>a+r.avg,0)/ap.length):"—",ap.length?"highest total "+nf(Math.max(...ap.map(r=>r.tot))):"no marks yet","award","#7c3aed")}</div>`+
+  panel("Merit order · মেধা তালিকা",esc(c)+" · position by total marks",(done.length?`<div class="chips">${dist.map(([g,n])=>tg(`${g} · ${n}`,g==="F"?(n?"bd":"mu"):n?"ok":"mu")).join("")}</div>`:"")+table([["Position"],["Student"],["Roll"],["Total",1],["Average",1],["Grade"],[""]],rk.map(r=>`<tr><td><b>${r.pos?ord(r.pos):"—"}</b></td><td><b>${esc(r.s.name)}</b>${r.s.nameBn?`<div class="mute small">${esc(r.s.nameBn)}</div>`:""}</td><td>${esc(r.s.roll||"—")}</td><td class="r">${nf(r.tot)}</td><td class="r">${avgS(r.avg)}</td><td>${r.grade?tg(r.grade,r.grade==="F"?"bd":"ok"):tg("Incomplete","mu")}</td><td><button class="btn ghost sm" data-a="print" data-doc="resCards"${xd(e,c)} data-sid="${esc(r.s.id)}">${ic("printer",16)}Result card</button></td></tr>`),"No marks entered yet"),P("tabSheet","Result sheet","ghost sm",xd(e,c))+P("resCards","All result cards","ghost sm",xd(e,c))+P("exMerit","Merit list","ghost sm",xd(e,c)))+
+  panel("Subject analysis","Average, highest and lowest marks of each paper",table([["Paper"],["Full marks"],["Average"],["Highest"],["Lowest"],["Pass"]],sa,"No subjects"))}
 /* --- fees --- */
-function collect(sid,pre,ptype){const s=stu(sid);if(!s)return;const c=cfg(),due=dueM(s);
-  const types=[MONTHLY,...c.feeTypes];
+function collect(sid,pre,preHead,examId){const s=stu(sid);if(!s)return;const due=dueM(s),gf=+s.fee?genFee(s):0,xe=(examId&&S.exams.find(x=>x.id===examId))||curExam(),xin=!!xe&&(xe.classes||[]).includes(s.cls),er=xin?exRate(xe,s.cls):(examRates()[s.cls]||0),xpd=xe?exPayMap(xe)[sid]||0:0;
   modal(`<form id="pf"><div class="mh"><h3>Collect fee</h3><button type="button" class="btn ghost sm" data-a="close" aria-label="Close">${ic("x",18)}</button></div><div class="mb">
-  <div class="pc" style="margin-bottom:16px">${av(s.name,s.id)}<div><b>${esc(s.name)}</b><small>${esc(s.sidNo||"")} · ${esc(s.cls)} · Monthly tuition ${tk(s.fee)}</small></div></div>
-  ${due.length?`<div class="note">Unpaid: ${due.map(ymL).join(", ")} — ${tk(due.length*(+s.fee||0))}</div>`:""}
-  <div class="fg"><div><label for="p_type">Fee type</label><select id="p_type">${opt(types,ptype&&types.includes(ptype)?ptype:MONTHLY)}</select></div><div><label for="p_date">Payment date</label><input type="date" id="p_date" value="${today()}"></div>
-  <div class="w" id="p_mw"><label>Months (${S.yr})</label><div class="mchk">${yrMonths().map(([k],i)=>{const paid=paidM(sid,k);return `<label class="${paid?"paid":""}"><input type="checkbox" value="${k}" ${paid?"disabled":""} ${!paid&&(pre?k===pre:due[0]===k)?"checked":""}>${MS[i]}</label>`}).join("")}</div></div>
-  <div class="w" id="p_ow" hidden><label for="p_month">For month (optional)</label><select id="p_month">${opt(yrMonths(),"",'—')}</select></div>
-  <div><label for="p_amt">Amount received (৳) *</label><input id="p_amt" type="text" inputmode="decimal" required></div><div><label for="p_meth">Payment method</label><select id="p_meth">${opt(["Cash","bKash","Nagad","Rocket","Bank"],"Cash")}</select></div><div class="w"><label for="p_note">Note</label><input id="p_note"></div></div></div>
+  <div class="pc" style="margin-bottom:14px">${av(s.name,s.id)}<div><b>${esc(s.name)}</b><small>${esc(s.sidNo||"")} · ${esc(s.cls)} · Roll ${esc(s.roll||"—")} · ${esc(s.resid||"Day scholar")}</small></div></div>
+  ${due.length?`<div class="note">Unpaid: ${due.map(ymL).join(", ")} — ${tk(due.length*mfee(s))}</div>`:""}
+  <label>Months (${S.yr}) — tuition ${tk(s.fee)}${discAmt(s)?` (${tk(stdFee(s))} ${discLabel(s)})`:""}${gf?" + generator "+tk(gf):""} per month</label><div class="mchk" id="p_mw">${yrMonths().map(([k],i)=>{const paid=paidM(sid,k);return `<label class="${paid?"paid":""}"><input type="checkbox" value="${k}" ${paid?"disabled":""} ${!paid&&preHead!=="admission"&&preHead!=="exam"&&(pre?k===pre:due[0]===k)?"checked":""}>${MS[i]}</label>`}).join("")}</div>
+  <div class="tw" style="margin-top:14px;border:1px solid var(--line);border-radius:14px"><table class="tb"><thead><tr><th>#</th><th>Fee head · পরিশোধের খাত</th><th class="r">Amount (৳)</th></tr></thead><tbody>${HEADS.map(([k,en,bn],i)=>`<tr><td>${String(i+1).padStart(2,"0")}</td><td><b>${en}</b><div class="mute small">${bn}</div>${k==="exam"?`${xe&&xin?`<div class="mute small" style="margin-top:3px">For ${esc(exEn(xe))}${xpd?` · already paid ${tk(xpd)}`:""}</div>`:""}${er?`<button type="button" class="btn ghost sm" style="margin-top:6px" data-a="p-exam" data-v="${Math.max(0,er-xpd)||er}">${ic("plus",14)}${esc(s.cls)} exam fee ${tk(er)}</button>`:""}`:""}</td><td class="r"><input class="mk" style="width:110px" id="h_${k}" data-h="${k}" inputmode="decimal" aria-label="${en}"></td></tr>`).join("")}</tbody><tfoot><tr><td></td><td class="r"><b>Total · মোট</b></td><td class="r"><b id="p_tot" style="font-size:20px;color:var(--em)">৳0</b></td></tr></tfoot></table></div>
+  <input type="hidden" id="p_exid" value="${xin?esc(xe.id):""}"><div class="fg" style="margin-top:14px"><div><label for="p_date">Payment date</label><input type="date" id="p_date" value="${today()}"></div><div><label for="p_meth">Payment method</label><select id="p_meth">${opt(["Cash","bKash","Nagad","Rocket","Bank"],"Cash")}</select></div><div class="w"><label for="p_note">Note</label><input id="p_note"></div></div></div>
   <div class="mf"><button type="button" class="btn ghost" data-a="close">Cancel</button><button class="btn" type="submit">${ic("check",18)}<span>Save & print receipt</span></button></div></form>`);
-  const upd=()=>{const m=$("#p_type").value===MONTHLY;$("#p_mw").hidden=!m;$("#p_ow").hidden=m;if(m){const n=$$("#p_mw input:checked").length;$("#p_amt").value=n*(+s.fee||0)||""}};
-  $("#p_type").onchange=()=>{upd();if($("#p_type").value!==MONTHLY)$("#p_amt").value=""};$$("#p_mw input").forEach(x=>x.onchange=upd);upd();
-  $("#pf").onsubmit=async e=>{e.preventDefault();if(!need())return;const type=$("#p_type").value,m=type===MONTHLY,months=m?$$("#p_mw input:checked").map(x=>x.value):[],amt=+$("#p_amt").value;
-    if(m&&!months.length)return toast("Tick at least one month");if(!(amt>0))return toast("Enter the amount received");
-    const p={kind:m?"monthly":"other",type,amt,date:$("#p_date").value||today(),method:$("#p_meth").value,note:$("#p_note").value.trim(),rcpt:"R"+Date.now().toString(36).toUpperCase().slice(-6),ts:Date.now()};
-    if(m)p.months=months;else if($("#p_month").value)p.month=$("#p_month").value;
+  const tot=()=>{let t=0;HEADS.forEach(([k])=>t+=+($("#h_"+k).value||0));$("#p_tot").textContent=tk(t);return t};
+  const fromMonths=()=>{const n=$$("#p_mw input:checked").length;$("#h_tuition").value=n*(+s.fee||0)||"";$("#h_generator").value=n*gf||"";tot()};
+  $$("#p_mw input").forEach(x=>x.onchange=fromMonths);$$("#pf [data-h]").forEach(x=>x.oninput=()=>{x.value=x.value.replace(/[^\d.]/g,"");tot()});fromMonths();if(preHead==="exam"&&er){$("#h_exam").value=Math.max(0,er-xpd)||er;tot()}
+  if(preHead&&$("#h_"+preHead))setTimeout(()=>$("#h_"+preHead).focus(),60);
+  $("#pf").onsubmit=async e=>{e.preventDefault();if(!need())return;const items={};HEADS.forEach(([k])=>{const v=+($("#h_"+k).value||0);if(v>0)items[k]=v});
+    const amt=Object.values(items).reduce((a,b)=>a+b,0),months=$$("#p_mw input:checked").map(x=>x.value);
+    if(!(amt>0))return toast("Enter at least one amount");if(items.tuition&&!months.length)return toast("Tick the months this tuition is for");
+    const p={kind:items.tuition?"monthly":"other",type:Object.keys(items).map(HN).join(" + "),items,amt,date:$("#p_date").value||today(),method:$("#p_meth").value,note:$("#p_note").value.trim(),rcpt:"R"+Date.now().toString(36).toUpperCase().slice(-6),ts:Date.now()};
+    if(months.length&&(items.tuition||items.generator))p.months=months;if(items.exam&&$("#p_exid").value)p.examId=$("#p_exid").value;
     const b=e.submitter;b.disabled=true;const pid=uid();
     try{await mergeDoc("fees/"+sid+"_"+S.yr,{sid,yr:S.yr},{pays:{[pid]:p}});closeM();toast("Payment saved");preview(PRINT.receipt({sid,p:{...p,id:pid}}))}catch(err){fail(err);b.disabled=false}}}
+function discPanel(){const dl=act().filter(s=>discAmt(s)>0).sort(byRoll),m=dl.reduce((a,s)=>a+discAmt(s),0),by={};dl.forEach(s=>{const r=s.discReason||"Other";by[r]=(by[r]||0)+1});
+  return panel("Discounts & scholarships · বেতন ছাড়",dl.length?`${dl.length} students pay less than the standard tuition`:"No discounts given yet",dl.length?`<div class="dstats"><div><span>Students with a discount</span><b>${dl.length}</b></div><div><span>Discount per month</span><b>${tk(m)}</b></div><div><span>Discount per year</span><b>${tk(m*12)}</b></div><div><span>Full free</span><b>${dl.filter(s=>!(+s.fee)).length}</b></div></div>
+  <div class="g2" style="margin:18px 0 4px"><div>${hbars(Object.entries(by).sort((a,b)=>b[1]-a[1]),"#2563eb",v=>v+(v>1?" students":" student"))}</div><div class="mute small" style="align-self:center">Set a discount from the student's <b>Edit</b> form, under “Tuition & discount”. Dues, collection and receipts all use the net tuition automatically.</div></div>`+
+  table([["Student"],["Class"],["Standard",1],["Discount",1],["Net tuition",1],["Reason"],[""]],dl.map(s=>`<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}</td><td class="r">${tk(stdFee(s))}</td><td class="r"><b style="color:#d97706">−${tk(discAmt(s))}</b><div class="mute small">${discPct(s)}%</div></td><td class="r"><b>${+s.fee?tk(s.fee):tg("Free","in")}</b></td><td>${esc(s.discReason||"—")}${s.feeNote?`<div class="mute small">${esc(s.feeNote)}</div>`:""}</td><td><button class="btn ghost sm" data-a="edit-student" data-id="${esc(s.id)}">${ic("edit",16)}Edit</button></td></tr>`)):`<div class="empty" style="padding:18px">To give a discount, open a student → Edit → “Tuition & discount”.</div>`,P("discounts","Print list","ghost"))}
 R.fees=()=>{
   const ym=U.feeMo.startsWith(S.yr+"-")?U.feeMo:S.yr+"-"+curYM().slice(5);U.feeMo=ym;const q=U.feeQ.toLowerCase();
   const st=act().filter(s=>(!U.feeC||s.cls===U.feeC)&&(!q||[s.name,s.sidNo,s.phone].some(x=>String(x||"").toLowerCase().includes(q)))).sort(byRoll);
   const paying=st.filter(s=>+s.fee&&startYM(s)<=ym),paid=paying.filter(s=>paidM(s.id,ym)),exp=paying.reduce((a,s)=>a+ +s.fee,0);
-  const got=allPays().filter(p=>isM(p)&&pMonths(p).includes(ym)&&(!U.feeC||stu(p.sid)?.cls===U.feeC)).reduce((a,p)=>a+(+p.amt||0)/(pMonths(p).length||1),0);
+  const got=allPays().filter(p=>isM(p)&&pMonths(p).includes(ym)&&(!U.feeC||stu(p.sid)?.cls===U.feeC)).reduce((a,p)=>a+tuitAmt(p)/(pMonths(p).length||1),0);
   const recv=allPays().filter(p=>(p.date||"").startsWith(ym)).sort((a,b)=>(b.ts||0)-(a.ts||0));
   const lastPay=sid=>paysOf(sid).filter(p=>isM(p)&&pMonths(p).includes(ym))[0];
   return banner("wallet","Finance","Fee Collection",`${ymL(ym)} · tuition and other fees`,P("feeMonth","Print monthly report")+B("go","View dues","alert","gold",' data-to="dues"'))+
   `<div class="kg">${kpi("Tuition expected",tk(exp),`${paying.length} fee-paying students`,"wallet","#2563eb")}${kpi("Tuition collected",tk(got),`${exp?Math.round(got/exp*100):0}% of expected`,"check","#0f7a4f")}${kpi("Students paid",`${paid.length}/${paying.length}`,`${paying.length-paid.length} still to pay`,"users","#7c3aed")}${kpi("Received this month",tk(recv.reduce((a,p)=>a+(+p.amt||0),0)),`${recv.length} receipts, all fee types`,"rcpt","#d97706")}</div>`+
   panel("Tuition status — "+ymL(ym),"Tap Collect to take a payment and print the receipt",`<div class="fb"><select id="feeMo" aria-label="Month">${opt(yrMonths(),ym)}</select>${clsSel("feeC",U.feeC)}<input class="grow" id="feeQ" placeholder="Search student…" value="${esc(U.feeQ)}"></div><div id="list">${
-  table([["Student"],["Class"],["Tuition",1],["Status"],["Receipt"],[""]],st.map(s=>{const pd=paidM(s.id,ym),lp=lastPay(s.id),pre=startYM(s)>ym;return `<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}<div class="mute small">Roll ${esc(s.roll||"—")}</div></td><td class="r">${tk(s.fee)}</td><td>${!(+s.fee)?tg("Free","in"):pre?tg("Not enrolled","mu"):pd?tg("Paid"):tg("Due","wa")}</td><td>${lp?`<button class="btn ghost sm" data-a="receipt" data-id="${esc(s.id)}" data-p="${esc(lp.id)}">${ic("rcpt",16)}${esc(lp.rcpt)}</button>`:"—"}</td><td><button class="btn ${pd||!(+s.fee)||pre?"ghost":"gold"} sm" data-a="pay" data-id="${esc(s.id)}" data-m="${pd?"":ym}">${ic("wallet",16)}Collect</button></td></tr>`}),"No students match")}</div>`,"","",false)+
+  table([["Student"],["Class"],["Tuition",1],["Status"],["Receipt"],[""]],st.map(s=>{const pd=paidM(s.id,ym),lp=lastPay(s.id),pre=startYM(s)>ym;return `<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}<div class="mute small">Roll ${esc(s.roll||"—")}</div></td><td class="r">${discAmt(s)?`<s class="mute small">${tk(stdFee(s))}</s> `:""}${tk(s.fee)}${discAmt(s)?`<div><span class="tg in">−${discPct(s)}%</span></div>`:""}</td><td>${!(+s.fee)?tg("Free","in"):pre?tg("Not enrolled","mu"):pd?tg("Paid"):tg("Due","wa")}</td><td>${lp?`<button class="btn ghost sm" data-a="receipt" data-id="${esc(s.id)}" data-p="${esc(lp.id)}">${ic("rcpt",16)}${esc(lp.rcpt)}</button>`:"—"}</td><td><button class="btn ${pd||!(+s.fee)||pre?"ghost":"gold"} sm" data-a="pay" data-id="${esc(s.id)}" data-m="${pd?"":ym}">${ic("wallet",16)}Collect</button></td></tr>`}),"No students match")}</div>`,"","",false)+
+  discPanel()+
   panel("Payments received in "+ymL(ym),`${recv.length} receipts`,table([["Receipt"],["Date"],["Student"],["For"],["Method"],["Amount",1],[""]],recv.map(p=>`<tr><td><b>${esc(p.rcpt)}</b></td><td>${fd(p.date)}</td><td>${esc(stu(p.sid)?.name||"—")}</td><td>${esc(p.type)}${isM(p)?`<div class="mute small">${pMonths(p).map(ymS).join(", ")}</div>`:""}</td><td>${esc(p.method||"Cash")}</td><td class="r"><b>${tk(p.amt)}</b></td><td><div class="acts"><button class="btn ghost sm" data-a="receipt" data-id="${esc(p.sid)}" data-p="${esc(p.id)}">${ic("printer",16)}Receipt</button><button class="btn red sm" data-a="del-pay" data-id="${esc(p.sid)}" data-p="${esc(p.id)}" aria-label="Delete payment">${ic("trash",16)}</button></div></td></tr>`),"No payments received this month"),"","",true);
 };
 const remindText=(name,cls,m,fee)=>`Assalamu Alaikum. This is a reminder from ${cfg().name}: tuition for ${name} (${cls}) is unpaid for ${m.map(ymL).join(", ")} — total ${tk(m.length*(+fee||0))}. Kindly pay at your earliest convenience. JazakAllahu khairan.`;
 R.dues=()=>{
   const d=act().filter(s=>!U.dueC||s.cls===U.dueC).map(s=>({s,m:dueM(s)})).filter(x=>x.m.length).sort((a,b)=>b.m.length-a.m.length||byRoll(a.s,b.s));
-  const tot=d.reduce((a,x)=>a+x.m.length*(+x.s.fee||0),0),months=d.reduce((a,x)=>a+x.m.length,0);
-  return banner("alert","Finance","Dues",`Unpaid tuition for session ${S.yr}, up to ${S.yr<NOWY?"December":MON[new Date().getMonth()]}`,P("dues","Print dues report"))+
+  const tot=d.reduce((a,x)=>a+x.m.length*mfee(x.s),0),months=d.reduce((a,x)=>a+x.m.length,0);
+  return banner("alert","Finance","Dues",`Unpaid tuition + generator bill for session ${S.yr}, up to ${S.yr<NOWY?"December":MON[new Date().getMonth()]}`,P("dues","Print dues report"))+
   `<div class="kg">${kpi("Total outstanding",tk(tot),"Unpaid tuition","alert","#d97706")}${kpi("Students with dues",nf(d.length),`of ${act().filter(s=>+s.fee).length} fee-paying`,"users","#dc2626")}${kpi("Unpaid months",nf(months),"Across all students","calc","#7c3aed")}</div>`+
-  panel("Dues list","Copy a reminder to send by SMS or WhatsApp",`<div class="fb">${clsSel("dueC",U.dueC)}</div><div id="list">${table([["Student"],["Class"],["Guardian"],["Unpaid months"],["Amount",1],[""]],d.map(({s,m})=>`<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}</td><td>${esc(s.father||"—")}<div class="mute small">${esc(s.phone)}</div></td><td>${m.map(x=>tg(ymS(x),"wa")).join(" ")}</td><td class="r"><b style="color:#d97706">${tk(m.length*(+s.fee||0))}</b></td><td><div class="acts"><button class="btn ghost sm" data-a="remind" data-id="${esc(s.id)}">${ic("copy",16)}Reminder</button><button class="btn gold sm" data-a="pay" data-id="${esc(s.id)}">${ic("wallet",16)}Collect</button></div></td></tr>`),"Alhamdulillah — no outstanding dues")}</div>`);
+  panel("Dues list","Copy a reminder to send by SMS or WhatsApp",`<div class="fb">${clsSel("dueC",U.dueC)}</div><div id="list">${table([["Student"],["Class"],["Guardian"],["Unpaid months"],["Amount",1],[""]],d.map(({s,m})=>`<tr><td>${pc(s.name,s.sidNo,s.id)}</td><td>${esc(s.cls)}</td><td>${esc(s.father||"—")}<div class="mute small">${esc(s.phone)}</div></td><td>${m.map(x=>tg(ymS(x),"wa")).join(" ")}</td><td class="r"><b style="color:#d97706">${tk(m.length*mfee(s))}</b></td><td><div class="acts"><button class="btn ghost sm" data-a="remind" data-id="${esc(s.id)}">${ic("copy",16)}Reminder</button><button class="btn gold sm" data-a="pay" data-id="${esc(s.id)}">${ic("wallet",16)}Collect</button></div></td></tr>`),"Alhamdulillah — no outstanding dues")}</div>`);
 };
 
 /* --- salaries --- */
@@ -879,7 +1135,7 @@ R.accounts=()=>{
 
 /* --- reports (print center) --- */
 R.reports=()=>{
-  const c=cfg(),stOpts=act().sort(byRoll).map(s=>[s.id,`${s.name} — ${s.cls}`]),hz=act().filter(isHifz).sort(byRoll).map(s=>[s.id,s.name]),exs=[...S.exams].sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(e=>[e.id,`${e.name} — ${e.cls}`]);
+  const c=cfg(),stOpts=act().sort(byRoll).map(s=>[s.id,`${s.name} — ${s.cls}`]),hz=act().filter(isHifz).sort(byRoll).map(s=>[s.id,s.name]),exs=exList().map(e=>[e.id,exEn(e)]),xs=`<select data-p="exam" aria-label="Exam">${opt(exs,curExam()?.id||"",exs.length?"":"No exams yet")}</select>`;
   const card=(doc,icon,color,title,desc,ctrl="")=>`<div class="cd rc" style="--c:${color}"><span class="ci">${ic(icon,22)}</span><h4>${title}</h4><p>${desc}</p>${ctrl?`<div class="row">${ctrl}</div>`:""}<button class="btn" data-a="print" data-doc="${doc}" style="margin-top:auto">${ic("printer",18)}Preview & print</button></div>`;
   const cs=(p,all="All classes")=>`<select data-p="${p}" aria-label="Class">${opt(c.classes,"",all)}</select>`,mo=p=>`<input type="month" data-p="${p}" value="${curYM()}" aria-label="Month">`;
   return banner("printer","Records","Print Center","Every document is laid out for A4 paper and downloads as a PDF ready to print")+
@@ -895,10 +1151,18 @@ R.reports=()=>{
   ${card("daily","calc","#2563eb","Daily attendance sheet","Students of one class, or all staff, for one day",`<input type="date" data-p="date" value="${today()}" aria-label="Date"><select data-p="cls" aria-label="Group">${opt([...c.classes,["__staff","Teachers & staff"]],c.classes[0])}</select>`)}
   ${card("register","table","#0f7a4f","Monthly attendance register","A4 landscape register for a class or the staff",mo("mo")+`<select data-p="cls" aria-label="Group">${opt([...c.classes,["__staff","Teachers & staff"]],c.classes[0])}</select>`)}
   ${card("hifz","book","#d97706","Hifz progress report","Para progress and lesson record",`<select data-p="sid" aria-label="Student">${opt(hz,"",hz.length?"":"No hifz students")}</select>`)}
-  ${card("tabulation","award","#7c3aed","Exam tabulation sheet","Marks, GPA and positions for a class",`<select data-p="exam" aria-label="Exam">${opt(exs,"",exs.length?"":"No exams yet")}</select>`)}
-  ${card("cards","award","#db2777","Report cards","One report card per student",`<select data-p="exam" aria-label="Exam">${opt(exs,"",exs.length?"":"No exams yet")}</select>`)}</div>
+</div>
+  <div class="st"><h2>Exams & results</h2></div><div class="cards" style="margin-bottom:26px">
+  ${card("exNotice","note","#0d9488","Exam notice","Bangla notice with the dates and exam fees",xs)}
+  ${card("exRoutine","calc","#2563eb","Exam routine","Date-wise routine of every class",xs)}
+  ${card("admit","id","#7c3aed","Admit cards","3 on each A4 page, with photo, roll and seat number",xs+cs("cls"))}
+  ${card("exFeeDue","wallet","#dc2626","Exam fee due list","Students who still owe the exam fee",xs+cs("cls"))}
+  ${card("tabSheet","table","#0f7a4f","Result sheet","Marks, total, average, grade and position of a class",xs+cs("cls"))}
+  ${card("resCards","award","#db2777","Result cards","2 on each A4 landscape page, one for every student",xs+cs("cls"))}
+  ${card("exMerit","award","#d97706","Merit list","Best results of each class",xs+cs("cls")+`<select data-p="top" aria-label="How many">${opt([["3","Top 3"],["5","Top 5"],["10","Top 10"],["all","Everyone who passed"]],"3")}</select>`)}</div>
   <div class="st"><h2>Finance</h2></div><div class="cards">
   ${card("feeMonth","wallet","#0f7a4f","Monthly fee report","Paid and unpaid tuition by student",mo("mo")+cs("cls"))}
+  ${card("discounts","award","#2563eb","Discount & scholarship list","Students paying less than the standard tuition")}
   ${card("dues","alert","#d97706","Dues report","Outstanding tuition with guardian contacts",cs("cls"))}
   ${card("salary","note","#2563eb","Salary sheet","Payroll with signature column",mo("mo"))}
   ${card("statement","chart","#0d9488","Income & expense statement","Monthly statement of accounts",mo("mo"))}
@@ -908,8 +1172,12 @@ R.reports=()=>{
 /* --- settings --- */
 R.settings=()=>{const c=cfg(),inp=(k,l)=>`<div><label for="c_${k}">${l}</label><input id="c_${k}" value="${esc(c[k])}"></div>`,ta=(k,l,v)=>`<div><label for="c_${k}">${l}</label><textarea id="c_${k}" style="min-height:170px">${esc(v)}</textarea></div>`;
   return banner("gear","System","Settings","Institution details used on every printed document, and the lists used across the system")+
-  `<form id="cfgf">${panel("Institution profile","Shown on letterheads, receipts and ID cards",`<div class="fg">${inp("name","Institution name")}${inp("tagline","Tagline")}${inp("estd","Established")}${inp("principal","Principal's name (Muhtamim)")}${inp("nameBn","নাম (বাংলায়) · Name in Bangla")}<div class="w"><label for="c_addressBn">ঠিকানা (বাংলায়) · Address in Bangla</label><input id="c_addressBn" value="${esc(c.addressBn||"")}"></div>${inp("phone","Phone")}${inp("email","Email")}<div class="w"><label for="c_address">Address</label><input id="c_address" value="${esc(c.address)}"></div>${inp("idPrefix","ID prefix (e.g. DQ)")}</div>`)}
-  ${panel("Lists","One item per line",`<div class="fg">${ta("classes","Classes / departments",c.classes.join("\n"))}${ta("hifzClasses","Which classes are hifz",c.hifzClasses.join("\n"))}${ta("feeTypes","Other fee types (monthly tuition is built in)",c.feeTypes.join("\n"))}${ta("inCats","Income categories",c.inCats.join("\n"))}${ta("outCats","Expense categories",c.outCats.join("\n"))}${ta("subjects","Default exam subjects (Name:Full marks)",c.subjects)}<div class="w"><label for="c_undertaking">Admission form undertaking — one rule per line, as বাংলা | English</label><textarea id="c_undertaking" style="min-height:190px">${esc(c.undertaking||"")}</textarea></div></div>`)}
+  `<form id="cfgf">${panel("Institution profile","Shown on letterheads, receipts and ID cards",`<div class="fg">${inp("name","Institution name")}${inp("tagline","Tagline")}${inp("estd","Established")}${inp("principal","Principal's name (Muhtamim)")}${inp("principalBn","মোহতামিমের নাম (বাংলায়)")}${inp("nameBn","নাম (বাংলায়) · Name in Bangla")}<div class="w"><label for="c_addressBn">ঠিকানা (বাংলায়) · Address in Bangla</label><input id="c_addressBn" value="${esc(c.addressBn||"")}"></div>${inp("phone","Phone")}${inp("email","Email")}<div class="w"><label for="c_address">Address</label><input id="c_address" value="${esc(c.address)}"></div>${inp("idPrefix","ID prefix (e.g. DQ)")}</div>`)}
+  ${panel("Fees","Used when collecting fees, on receipts and for dues",`<div class="fg">${inp("feeDay","Monthly tuition — day scholar (৳)")}${inp("feeRes","Monthly tuition — residential (৳)")}${inp("gen","Generator bill per month (৳)")}<div><label for="c_genScope">Generator bill applies to</label><select id="c_genScope">${opt([["all","All fee-paying students"],["day","Day scholars only"],["res","Residential only"]],c.genScope||"all")}</select></div>${ta("examFees","Default exam fee by class — one per line as Class:amount (each new exam starts with these)",c.examFees||"")}<div class="w"><label for="c_receiptNote">Note printed on receipts</label><input id="c_receiptNote" value="${esc(c.receiptNote||"")}"></div></div>`)}
+  ${panel("Lists","One item per line",`<div class="fg">${ta("classes","Classes / departments",c.classes.join("\n"))}${ta("hifzClasses","Which classes are hifz",c.hifzClasses.join("\n"))}${ta("inCats","Income categories",c.inCats.join("\n"))}${ta("outCats","Expense categories",c.outCats.join("\n"))}<div class="w"><label for="c_undertaking">Admission form undertaking — one rule per line, as বাংলা | English</label><textarea id="c_undertaking" style="min-height:190px">${esc(c.undertaking||"")}</textarea></div></div>`)}
+  ${panel("Exams & results","Subjects, pass mark and Bangla class names used by every exam",`<div class="fg"><div class="w"><label for="c_subjTpl">Subjects of each group of classes</label><textarea id="c_subjTpl" spellcheck="false" style="min-height:430px;font-family:ui-monospace,Consolas,monospace;font-size:13.5px;line-height:1.5">${esc(c.subjTpl||"")}</textarea><p class="mute small" style="margin:6px 0 0">A line in brackets starts a group: <b>[Group name] Class, Class</b>. Each subject line is <b>key | English | বাংলা | full marks | paper group</b>. Two papers with the same paper group (like bangla) count as one subject in the average. Don't change a key after marks are entered.</p></div>
+  ${ta("clsBn","Class names in Bangla — one per line as Class = বাংলা",c.clsBn||"")}${ta("admitRules","Admit card rules — one per line",c.admitRules||"")}
+  ${inp("examTime","Exam time (Bangla)")}<div><label for="c_passPct">Pass mark (%)</label><input id="c_passPct" type="number" inputmode="decimal" min="1" max="100" value="${esc(c.passPct)}"></div><div class="w"><label for="c_passRule">A student passes when they get the pass mark in</label><select id="c_passRule">${opt([["paper","Every paper (1st and 2nd paper checked one by one)"],["subject","Every subject (1st + 2nd paper added together)"]],c.passRule||"paper")}</select></div></div>`)}
   <div class="row" style="margin-bottom:18px"><span class="sp"></span><button class="btn">${ic("check",18)}Save settings</button></div></form>`+
   panel("Access for teachers","",`<p style="margin:0" class="mute">Share this page with teachers as <b>Contributor</b> so they can take attendance, record hifz lessons and collect fees. People with <b>Viewer</b> access can't see student records — guardian phone numbers stay private.</p>`)};
 
@@ -923,20 +1191,21 @@ const H=h=>({h});
 let BUILT=null;
 function build(doc){
   const land=!!doc.land,W=land?1123:794,Ht=land?794:1123,pz=$("#pz");pz.innerHTML="";const pages=[];
-  const mk=inner=>{const pg=document.createElement("div");pg.className="pg";pg.style.width=W+"px";pg.style.height=Ht+"px";pg.innerHTML=`<img class="wm" src="${LOGO}" alt="">`+inner;pz.append(pg);pages.push(pg);return pg};
+  const mk=inner=>{const pg=document.createElement("div");pg.className="pg"+(doc.bnp?" bnp":"");pg.style.width=W+"px";pg.style.height=Ht+"px";pg.innerHTML=`<img class="wm" src="${LOGO}" alt="">`+inner;pz.append(pg);pages.push(pg);return pg};
   if(doc.raw)doc.raw.forEach(mk);
-  else{let body;const np=()=>{const first=!pages.length;body=mk((first?LH()+PT(doc.title,doc.meta):`<div class="mhd"><img src="${LOGO}" alt=""><b>${esc(cfg().name)}</b><span>${esc(doc.title)} — continued</span></div>`)+`<div class="pb"></div>`+PF()).querySelector(".pb")};
+  else{let body;const np=bare=>{const first=!pages.length;body=mk((first?(doc.head??(LH()+PT(doc.title,doc.meta))):bare?"":(doc.mhd||`<div class="mhd"><img src="${LOGO}" alt=""><b>${esc(cfg().name)}</b><span>${esc(doc.title)} — continued</span></div>`))+`<div class="pb"></div>`+(doc.foot||PF())).querySelector(".pb")};
     const fits=()=>body.scrollHeight<=body.clientHeight+1;np();
     for(const b of doc.blocks||[]){
+      if(b.pb){if(body.children.length)np(true);continue}
       if(b.h!=null){const el=document.createElement("div");el.innerHTML=b.h;body.append(el);if(!fits()&&body.children.length>1){el.remove();np();body.append(el)}}
       else if(b.t){const t=b.t;let tbl,tb;const al=i=>t.cols[i]?.a?` style="text-align:${t.cols[i].a}"`:"";
-        const nt=()=>{tbl=document.createElement("table");if(t.cls)tbl.className=t.cls;tbl.innerHTML=`<colgroup>${t.cols.map(c=>`<col${c.w?` style="width:${c.w}"`:""}>`).join("")}</colgroup><thead><tr>${t.cols.map((c,i)=>`<th${c.a?` style="text-align:${c.a}"`:""}${(t.thc||[])[i]?` class="${t.thc[i]}"`:""}>${c.h}</th>`).join("")}</tr></thead><tbody></tbody>`;tb=tbl.tBodies[0];body.append(tbl)};
+        const nt=()=>{tbl=document.createElement("table");if(t.cls)tbl.className=t.cls;tbl.innerHTML=`<colgroup>${t.cols.map(c=>`<col${c.w?` style="width:${c.w}"`:""}>`).join("")}</colgroup>${t.thead||`<thead><tr>${t.cols.map((c,i)=>`<th${c.a?` style="text-align:${c.a}"`:""}${(t.thc||[])[i]?` class="${t.thc[i]}"`:""}>${c.h}</th>`).join("")}</tr></thead>`}<tbody></tbody>`;tb=tbl.tBodies[0];body.append(tbl)};
         nt();const rows=t.rows.length?t.rows:null;
         if(!rows){const tr=document.createElement("tr");tr.innerHTML=`<td colspan="${t.cols.length}" style="text-align:center;color:#6b7a73;padding:14px">No records</td>`;tb.append(tr)}
         else for(const r of rows){const tr=document.createElement("tr");tr.innerHTML=(Array.isArray(r)?r:r.c).map((c,i)=>`<td${al(i)}${r.k&&r.k[i]?` class="${r.k[i]}"`:""}>${c}</td>`).join("");tb.append(tr);if(!fits()&&(tb.rows.length>1||body.children.length>1)){tr.remove();if(!tb.rows.length)tbl.remove();np();nt();tb.append(tr)}}
         if(t.foot){const tf=document.createElement("tfoot");tf.innerHTML=`<tr>${t.foot.map((c,i)=>`<td${al(i)}>${c}</td>`).join("")}</tr>`;tbl.append(tf);if(!fits()){tf.remove();np();nt();tbl.append(tf)}}}}
     if(doc.sign){const el=document.createElement("div");el.className="sig";el.innerHTML=doc.sign.map(s=>`<div>${s==="Principal"?PSIG():esc(s)}</div>`).join("");body.append(el);if(!fits()){el.remove();np();body.append(el)}}}
-  pages.forEach((p,i)=>{const n=p.querySelector(".pn");if(n)n.textContent=`Page ${i+1} of ${pages.length}`});
+  pages.forEach((p,i)=>{const n=p.querySelector(".pn");if(n)n.textContent=doc.bnp?`পৃষ্ঠা ${bnN(i+1)} / ${bnN(pages.length)}`:`Page ${i+1} of ${pages.length}`});
   return {pages,W,H:Ht,land}}
 const pv=$("#pv");
 function closePV(){pv.classList.remove("on");$("#pvb").innerHTML=""}
@@ -978,7 +1247,7 @@ const profilePage=s=>{const due=dueM(s),ph=S.photos[s.id],ym=curYM(),c={P:0,A:0,
   return LH()+PT("Student Profile",`${esc(s.sidNo||"")} · ${stamp()}`)+`<div style="display:flex;gap:20px;align-items:flex-start"><div style="flex:1"><div class="psec" style="margin-top:0">Student information</div>${pkv([["Full name",s.name],["Student ID",s.sidNo],["Class",s.cls],["Roll no.",s.roll],["Gender",s.gender],["Date of birth",fd(s.dob)],["Birth reg. no.",s.birthReg],["Blood group",s.blood],["Admission date",fd(s.admDate)],["Residential",s.resid],["Previous institution",s.prevInst],["Status",s.status==="left"?"Left":"Active"]])}</div><div class="pph">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(s.name))}</div></div>
   <div class="psec">Guardian information</div><div style="display:flex;gap:14px;align-items:flex-start"><div style="flex:1">${pkv([["Father's name",s.father],["Father's phone",s.fatherPhone],["Father's occupation",s.fatherOcc],["Father's NID",s.fatherNid],["Mother's name",s.mother],["Mother's phone",s.motherPhone],["Mother's occupation",s.motherOcc],["Primary contact",s.phone],["Local guardian",s.lgName],["Relation / phone",[s.lgRel,s.lgPhone].filter(Boolean).join(" · ")]])}</div>${[["Father",s.id+"_f"],["Mother",s.id+"_m"]].map(([l,k])=>`<div style="text-align:center"><div class="pph" style="width:74px;height:89px;font-size:11px">${isImg(S.photos[k])?`<img src="${S.photos[k]}" alt="">`:"Photo"}</div><div style="font-size:9.5px;color:#5b6b63;margin-top:3px">${l}</div></div>`).join("")}</div>
   <div class="psec">Address</div>${pkv([["Present address",s.address],["Permanent address",s.permAddr]],true)}
-  <div class="psec">Tuition — ${S.yr} (monthly ${tk(s.fee)}${s.feeNote?" · "+esc(s.feeNote):""})</div><div class="pmc">${yrMonths().map(([k],i)=>`<div class="${paidM(s.id,k)?"p":due.includes(k)?"d":""}">${MS[i]}<br>${paidM(s.id,k)?"Paid":due.includes(k)?"Due":"–"}</div>`).join("")}</div>
+  <div class="psec">Tuition — ${S.yr} (monthly ${tk(s.fee)}${discAmt(s)?" after "+tk(discAmt(s))+" discount"+(s.discReason?" · "+esc(s.discReason):""):""}${s.feeNote?" · "+esc(s.feeNote):""})</div><div class="pmc">${yrMonths().map(([k],i)=>`<div class="${paidM(s.id,k)?"p":due.includes(k)?"d":""}">${MS[i]}<br>${paidM(s.id,k)?"Paid":due.includes(k)?"Due":"–"}</div>`).join("")}</div>
   <div class="psec">Attendance — ${ymL(ym)}</div><div class="pbox" style="--n:5"><div><span>Present</span><b>${c.P}</b></div><div><span>Absent</span><b>${c.A}</b></div><div><span>Late</span><b>${c.L}</b></div><div><span>Leave</span><b>${c.E}</b></div><div><span>Attendance</span><b>${t?Math.round((c.P+c.L)/t*100)+"%":"—"}</b></div></div>
   ${s.notes?`<div class="psec">Notes</div><div>${esc(s.notes)}</div>`:""}<div class="sig" style="margin-top:auto"><div>Guardian's signature</div><div>Class teacher</div><div>${PSIG()}</div></div>`+PF()};
 PRINT.profile=async p=>{const list=p.sid?[stu(p.sid)].filter(Boolean):act().filter(s=>!(p.cls??"")||s.cls===p.cls).sort(byRoll);if(!list.length)throw {msg:"No students to print."};await loadPhotos(list.flatMap(s=>[s.id,s.id+"_f",s.id+"_m"]));
@@ -1004,18 +1273,24 @@ PRINT.register=async p=>{const mo=p.mo||U.regMo;await ensureMonth(mo);const staf
   const t=T(cols,rows.map((r,i)=>({c:[i+1,esc(r.p.name),...r.cells.map(v=>v?`<span class="c${v}">${v}</span>`:""),r.P,r.A,r.L,r.E,r.pct==null?"—":r.pct+"%"],k:[0,0,...fri.map(f=>f?"fr":""),0,0,0,0,0]})),null,"reg");t.t.thc=[0,0,...fri.map(f=>f?"fr":"")];
   return {land:true,title:"Monthly Attendance Register",file:`Register-${staff?"Staff":cls}-${mo}`,meta:`${staff?"Teachers & staff":esc(cls)} · ${ymL(mo)} · P Present · A Absent · L Late · E Leave · Fridays shaded`,blocks:[t],sign:[staff?"Prepared by":"Class teacher","Principal"]}};
 PRINT.feeMonth=p=>{const mo=p.mo||U.feeMo;if(mo.slice(0,4)!=String(S.yr))throw {msg:`Switch the session to ${mo.slice(0,4)} in the sidebar first, then print.`};const cls=p.cls??U.feeC,list=act().filter(s=>(!cls||s.cls===cls)&&startYM(s)<=mo).sort(byRoll);let exp=0,got=0;
-  const rows=list.map((s,i)=>{const pd=paidM(s.id,mo),lp=paysOf(s.id).find(x=>isM(x)&&pMonths(x).includes(mo));if(+s.fee){exp+=+s.fee;if(lp)got+=(+lp.amt||0)/(pMonths(lp).length||1)}return [i+1,esc(s.sidNo),`<b>${esc(s.name)}</b>`,esc(s.cls),esc(s.roll||""),tk(s.fee),!(+s.fee)?"Free":pd?'<span class="cP">Paid</span>':'<span class="cA">Due</span>',lp?esc(lp.rcpt):"",lp?fd(lp.date):""]});
+  const rows=list.map((s,i)=>{const pd=paidM(s.id,mo),lp=paysOf(s.id).find(x=>isM(x)&&pMonths(x).includes(mo));if(+s.fee){exp+=+s.fee;if(lp)got+=tuitAmt(lp)/(pMonths(lp).length||1)}return [i+1,esc(s.sidNo),`<b>${esc(s.name)}</b>`,esc(s.cls),esc(s.roll||""),tk(s.fee),!(+s.fee)?"Free":pd?'<span class="cP">Paid</span>':'<span class="cA">Due</span>',lp?esc(lp.rcpt):"",lp?fd(lp.date):""]});
   return {title:"Monthly Tuition Report",file:`Fee-Report-${mo}`,meta:`${ymL(mo)} · ${esc(cls||"All classes")} · Collected ${tk(got)} of ${tk(exp)}`,blocks:[T([["#","4%","center"],["Student ID","13%"],["Name","21%"],["Class","10%"],["Roll","6%","center"],["Tuition","10%","right"],["Status","9%","center"],["Receipt","12%"],["Paid on","15%"]],rows,["","","","","Total",tk(exp),"",`Collected`,tk(got)])],sign:["Accountant","Principal"]}};
-PRINT.dues=p=>{const cls=p.cls??U.dueC,d=act().filter(s=>!cls||s.cls===cls).map(s=>({s,m:dueM(s)})).filter(x=>x.m.length).sort((a,b)=>byRoll(a.s,b.s)),tot=d.reduce((a,x)=>a+x.m.length*(+x.s.fee||0),0);
-  return {title:"Outstanding Dues Report",file:"Dues-"+(cls||"All"),meta:`${esc(cls||"All classes")} · Session ${S.yr} · ${d.length} students · Total ${tk(tot)}`,blocks:[T([["#","4%","center"],["Student","20%"],["Class","10%"],["Guardian","17%"],["Contact","13%"],["Unpaid months","24%"],["Amount","12%","right"]],d.map(({s,m},i)=>[i+1,`<b>${esc(s.name)}</b><br><span style="color:#6b7a73">${esc(s.sidNo||"")}</span>`,esc(s.cls),esc(s.father),esc(s.phone),m.map(ymS).join(", "),tk(m.length*(+s.fee||0))]),["","","","","","Total",tk(tot)])],sign:["Accountant","Principal"]}};
-const rcHalf=(copy,s,p)=>{const c=cfg(),ms=pMonths(p),lines=isM(p)?ms.map(m=>[`Monthly tuition — ${ymL(m)}`,(+p.amt||0)/ms.length]):[[esc(p.type)+(p.month?` — ${ymL(p.month)}`:""),+p.amt||0]];
-  return `<div class="rcp"><div class="rh"><img src="${LOGO}" alt=""><div><div class="n">${esc(c.name)}</div><small>${esc([c.address,c.phone&&"Phone: "+c.phone].filter(Boolean).join(" · ")||c.tagline)}</small></div><div class="cp"><b>${copy}</b><br>Receipt no. <strong>${esc(p.rcpt)}</strong><br>Date: ${fd(p.date)}</div></div>
-  <div class="rt"><h3>Money Receipt</h3><span>Session ${S.yr}</span></div>
-  <div class="rg"><div><span>Student:</span> <b>${esc(s?.name||"—")}</b></div><div><span>Student ID:</span> ${esc(s?.sidNo||"—")}</div><div><span>Class / Roll:</span> ${esc(s?.cls||"")} · ${esc(s?.roll||"—")}</div><div><span>Guardian:</span> ${esc(s?.father||"—")}</div></div>
-  <table><colgroup><col style="width:8%"><col><col style="width:24%"></colgroup><thead><tr><th style="text-align:center">#</th><th>Description</th><th style="text-align:right">Amount</th></tr></thead><tbody>${lines.map((l,i)=>`<tr><td style="text-align:center">${i+1}</td><td>${l[0]}</td><td style="text-align:right">${tk(l[1])}</td></tr>`).join("")}</tbody><tfoot><tr><td></td><td style="text-align:right">Total received</td><td style="text-align:right">${tk(p.amt)}</td></tr></tfoot></table>
-  <div class="rw"><b>In words:</b> Taka ${words(p.amt)} only.</div><div class="rw"><b>Payment method:</b> ${esc(p.method||"Cash")}${p.note?` · <b>Note:</b> ${esc(p.note)}`:""}</div>
-  <div class="rsig"><div>Guardian's signature</div><div>Received by</div></div></div>`};
-PRINT.receipt=p=>{const pay=p.p||paysOf(p.sid).find(x=>x.id===p.pid);if(!pay)return null;const s=stu(p.sid);return {title:"Money Receipt "+pay.rcpt,file:"Receipt-"+pay.rcpt,raw:[rcHalf("Office copy",s,pay)+`<div class="cut"><i></i>cut here<i></i></div>`+rcHalf("Guardian copy",s,pay)]}};
+PRINT.discounts=()=>{const dl=act().filter(s=>discAmt(s)>0).sort(byRoll),m=dl.reduce((a,s)=>a+discAmt(s),0);
+  return {title:"Discount & Scholarship List",file:"Discounts-"+S.yr,meta:`Session ${S.yr} · ${dl.length} students · ${tk(m)} per month · ${tk(m*12)} per year`,
+  blocks:[T([["#","4%","center"],["Student","22%"],["Student ID","13%"],["Class","10%"],["Standard","10%","right"],["Discount","10%","right"],["%","6%","center"],["Net","9%","right"],["Reason","16%"]],dl.map((s,i)=>[i+1,`<b>${esc(s.name)}</b>`,esc(s.sidNo),esc(s.cls),tk(stdFee(s)),tk(discAmt(s)),discPct(s)+"%",+s.fee?tk(s.fee):"Free",esc(s.discReason||"")+(s.feeNote?`<br><span style="color:#6b7a73">${esc(s.feeNote)}</span>`:"")]),["","","","Total",tk(dl.reduce((a,s)=>a+stdFee(s),0)),tk(m),"",tk(dl.reduce((a,s)=>a+(+s.fee||0),0)),""])],sign:["Accountant","Principal"]}};
+PRINT.dues=p=>{const cls=p.cls??U.dueC,d=act().filter(s=>!cls||s.cls===cls).map(s=>({s,m:dueM(s)})).filter(x=>x.m.length).sort((a,b)=>byRoll(a.s,b.s)),tot=d.reduce((a,x)=>a+x.m.length*mfee(x.s),0);
+  return {title:"Outstanding Dues Report",file:"Dues-"+(cls||"All"),meta:`${esc(cls||"All classes")} · Session ${S.yr} · ${d.length} students · Total ${tk(tot)}`,blocks:[T([["#","4%","center"],["Student","20%"],["Class","10%"],["Guardian","17%"],["Contact","13%"],["Unpaid months","24%"],["Amount","12%","right"]],d.map(({s,m},i)=>[i+1,`<b>${esc(s.name)}</b><br><span style="color:#6b7a73">${esc(s.sidNo||"")}</span>`,esc(s.cls),esc(s.father),esc(s.phone),m.map(ymS).join(", "),tk(m.length*mfee(s))]),["","","","","","Total",tk(tot)])],sign:["Accountant","Principal"]}};
+const exRcpt=id=>{const e=S.exams.find(x=>x.id===id);return e?` <span class="e">(${esc(exB(e))} ${bnN(e.yr)})</span>`:""};
+const rcHalf=(copy,s,p)=>{const c=cfg(),it=payItems(p),ms=pMonths(p);
+  return `<div class="rcp rc2"><div class="rh"><img src="${LOGO}" alt=""><div style="flex:1"><div class="bism2">বিসমিল্লাহির রাহমানির রাহিম</div><div class="n">${esc(c.name)}</div><div class="nb">${esc(c.nameBn||"")}</div><small>${esc(c.address)}${c.addressBn?" · "+esc(c.addressBn):""}${c.phone?" · "+esc(c.phone):""}</small></div><div class="cp"><b>${copy}</b><div class="mr">Money receipt<br>টাকা প্রাপ্তির রসিদ</div></div></div>
+  <div class="rgrid"><div><span>Serial no. · ক্রমিক নং</span><b>${esc(p.rcpt)}</b></div><div><span>Date · তারিখ</span><b>${fd(p.date)}</b></div><div><span>Student ID</span><b>${esc(s?.sidNo||"—")}</b></div>
+  <div class="w2"><span>Student's name · ছাত্রের নাম</span><b>${esc(s?.name||"—")}${s?.nameBn?" · "+esc(s.nameBn):""}</b></div><div><span>Roll · রোল</span><b>${esc(s?.roll||"—")}</b></div>
+  <div><span>Class · শ্রেণি</span><b>${esc(s?.cls||"—")}</b></div><div><span>Section · শাখা</span><b>${s?.resid==="Residential"?"Residential · আবাসিক":"Day · অনাবাসিক"}</b></div><div><span>Month · মাস</span><b>${ms.length?ms.map(ymS).join(", ")+" "+String(S.yr):"—"}</b></div></div>
+  <table class="rct"><colgroup><col style="width:9%"><col><col style="width:22%"></colgroup><thead><tr><th style="text-align:center">No.</th><th>Fee head · পরিশোধের খাত</th><th style="text-align:right">Taka · টাকা</th></tr></thead><tbody>${HEADS.map(([k,en,bn],i)=>`<tr${it[k]?' class="on"':""}><td style="text-align:center">${String(i+1).padStart(2,"0")}</td><td>${bn} <span class="e">· ${en}</span>${k==="exam"&&p.examId?exRcpt(p.examId):""}</td><td style="text-align:right">${it[k]?tk(it[k]):""}</td></tr>`).join("")}</tbody><tfoot><tr><td></td><td style="text-align:right">Total · মোট</td><td style="text-align:right">${tk(p.amt)}</td></tr></tfoot></table>
+  <div class="rw"><b>In words · টাকা কথায়:</b> Taka ${words(p.amt)} only.${s&&discAmt(s)&&it.tuition?` · Tuition after ${tk(discAmt(s))}/month discount${s.discReason?" ("+esc(s.discReason)+")":""}`:""}${p.method&&p.method!=="Cash"?` · Paid by ${esc(p.method)}`:""}${p.note?` · ${esc(p.note)}`:""}</div>
+  ${c.receiptNote?`<div class="rnote">${esc(c.receiptNote)}</div>`:""}
+  <div class="rsig"><div>Collector's signature<br>আদায়কারীর স্বাক্ষর</div><div>${esc(c.principal||"Muhtamim")}<br>মোহতামিমের স্বাক্ষর</div></div></div>`};
+PRINT.receipt=p=>{const pay=p.p||paysOf(p.sid).find(x=>x.id===p.pid);if(!pay)return null;const s=stu(p.sid);return {title:"Money Receipt "+pay.rcpt,file:"Receipt-"+pay.rcpt,raw:[rcHalf("Office copy · অফিস কপি",s,pay)+`<div class="cut"><i></i>cut here<i></i></div>`+rcHalf("Student copy · ছাত্রের কপি",s,pay)]}};
 const vHalf=(copy,t,it)=>{const c=cfg();return `<div class="rcp"><div class="rh"><img src="${LOGO}" alt=""><div><div class="n">${esc(c.name)}</div><small>${esc([c.address,c.phone&&"Phone: "+c.phone].filter(Boolean).join(" · ")||c.tagline)}</small></div><div class="cp"><b>${copy}</b><br>Voucher no. <strong>${esc(it.vno||"—")}</strong><br>Date: ${fd(it.date)}</div></div>
   <div class="rt"><h3>Salary Payment Voucher</h3><span>${ymL(it.forMonth)}</span></div>
   <div class="rg"><div><span>Paid to:</span> <b>${esc(t?.name||"—")}</b></div><div><span>Staff ID:</span> ${esc(t?.staffNo||"—")}</div><div><span>Designation:</span> ${esc(t?.role||"—")}</div><div><span>Monthly salary:</span> ${tk(t?.salary)}</div></div>
@@ -1033,21 +1308,69 @@ PRINT.hifz=async p=>{const s=stu(p.sid||U.hz);if(!s)throw {msg:"Choose a hifz st
   const pd=+s.paraDone||0,cp=+s.curPara||1;
   return {title:"Hifz Progress Report",file:"Hifz-Report-"+s.name,meta:`${esc(s.name)} · ${esc(s.sidNo||"")} · ${esc(s.cls)} · Printed ${fd(today())}`,blocks:[H(`<div class="pbox" style="--n:4"><div><span>Paras completed</span><b>${pd} / 30</b></div><div><span>Current para</span><b>${cp}</b></div><div><span>Lessons recorded</span><b>${logs.length}</b></div><div><span>Progress</span><b>${Math.round(pd/30*100)}%</b></div></div><div class="pgr">${Array.from({length:30},(_,i)=>`<div class="${i<pd?"d":i+1===cp?"c":""}">${i+1}</div>`).join("")}</div><div class="psec">Lesson record</div>`),
   T([["Date","12%"],["Para","6%","center"],["Sabak","17%"],["Sabqi","17%"],["Manzil","17%"],["Performance","11%"],["Remarks","20%"]],logs.map(l=>[fd(l.date),esc(l.para)+(l.done?" ✓":""),esc(l.sabak),esc(l.sabqi),esc(l.manzil),esc(l.grade),esc(l.note)]))],sign:["Hifz teacher","Guardian","Principal"]}};
-PRINT.tabulation=p=>{const ex=S.exams.find(e=>e.id===(p.exam||U.exam));if(!ex)throw {msg:"Choose an exam first."};const subs=ex.subjects||[],rows=results(ex,U.mkFor===ex.id&&U.mk?U.mk:ex.marks);const sw=Math.max(5,Math.floor(51/Math.max(1,subs.length)));
-  return {land:true,title:"Tabulation Sheet",file:`Tabulation-${ex.name}-${ex.cls}`,meta:`${esc(ex.name)} · ${esc(ex.cls)} · ${fd(ex.date)}`,blocks:[T([["Roll","5%","center"],["Student","17%"],...subs.map(s=>[`${esc(s.n)} (${s.full})`,sw+"%","center"]),["Total","6%","center"],["%","5%","center"],["GPA","5%","center"],["Grade","5%","center"],["Position","6%","center"]],rows.map(r=>[esc(r.s.roll||""),`<b>${esc(r.s.name)}</b>`,...subs.map((sb,i)=>{const v=r.mk[i];if(v===""||v==null)return"—";const g=gOf(+v,+sb.full||100);return g[1]==="F"?`<span class="cA">${esc(v)}</span>`:esc(v)}),r.n?nf(r.tot):"—",r.n?r.pct.toFixed(1):"—",r.gpa==null?"—":r.gpa.toFixed(2),r.gpa==null?"—":r.fail?'<span class="cA">F</span>':gpaL(r.gpa),r.pos||"—"]))],sign:["Class teacher","Exam controller","Principal"]}};
-PRINT.cards=async p=>{const ex=S.exams.find(e=>e.id===(p.exam||U.exam));if(!ex)throw {msg:"Choose an exam first."};const subs=ex.subjects||[],rows=results(ex,U.mkFor===ex.id&&U.mk?U.mk:ex.marks).filter(r=>!p.sid||r.s.id===p.sid);if(!rows.length)throw {msg:"No students in this class."};await loadPhotos(rows.map(r=>r.s.id));
-  return {title:"Report Cards — "+ex.name,file:`Report-Cards-${ex.name}-${ex.cls}`,raw:rows.map(r=>{const ph=S.photos[r.s.id];return LH()+PT("Academic Report Card",`${esc(ex.name)} · ${fd(ex.date)}`)+
-  `<div style="display:flex;gap:18px;align-items:flex-start;margin-bottom:6px"><div style="flex:1">${pkv([["Student",r.s.name],["Student ID",r.s.sidNo],["Class",r.s.cls],["Roll no.",r.s.roll],["Father's name",r.s.father],["Session",String(S.yr)]])}</div><div class="pph" style="width:96px;height:115px">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(r.s.name))}</div></div>
-  <table style="margin-top:8px"><colgroup><col style="width:6%"><col><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:13%"></colgroup><thead><tr><th style="text-align:center">#</th><th>Subject</th><th style="text-align:center">Full marks</th><th style="text-align:center">Obtained</th><th style="text-align:center">Grade</th><th style="text-align:center">Grade point</th></tr></thead><tbody>${subs.map((sb,i)=>{const v=r.mk[i],g=r.gp[i];return `<tr><td style="text-align:center">${i+1}</td><td>${esc(sb.n)}</td><td style="text-align:center">${sb.full}</td><td style="text-align:center">${v===""||v==null?"—":esc(v)}</td><td style="text-align:center">${g?(g[1]==="F"?'<span class="cA">F</span>':g[1]):"—"}</td><td style="text-align:center">${g?g[2].toFixed(2):"—"}</td></tr>`}).join("")}</tbody><tfoot><tr><td></td><td>Total</td><td style="text-align:center">${r.full}</td><td style="text-align:center">${r.n?nf(r.tot):"—"}</td><td></td><td></td></tr></tfoot></table>
-  <div class="pbox" style="--n:5"><div><span>Percentage</span><b>${r.n?r.pct.toFixed(1)+"%":"—"}</b></div><div><span>GPA</span><b>${r.gpa==null?"—":r.gpa.toFixed(2)}</b></div><div><span>Letter grade</span><b>${r.gpa==null?"—":gpaL(r.gpa)}</b></div><div><span>Result</span><b>${r.gpa==null?"Incomplete":r.fail?"Failed":"Passed"}</b></div><div><span>Position in class</span><b>${r.pos||"—"}</b></div></div>
-  <div class="gs2"><div><div class="psec" style="margin-top:4px">Grading scale</div><table><thead><tr><th>Marks</th><th>Grade</th><th>Point</th></tr></thead><tbody>${GR.map((g,i)=>`<tr><td>${g[0]}${i?"–"+(GR[i-1][0]-1):"–100"}%</td><td>${g[1]}</td><td>${g[2].toFixed(2)}</td></tr>`).join("")}</tbody></table></div><div><div class="psec" style="margin-top:4px">Teacher's remarks</div><div style="border:1px solid #d6dfda;border-radius:8px;height:150px"></div></div></div>
-  <div class="sig" style="margin-top:auto"><div>Class teacher</div><div>Guardian</div><div>${PSIG()}</div></div>`+PF()})}};
 PRINT.summary=()=>{const d=today(),c=cfg(),sa=dayStu(d),ta=daySt(d),ym=curYM(),st=act();
   const cl=c.classes.map(x=>{const n=st.filter(s=>s.cls===x).length;if(!n)return null;const a=S.att[attId(d,x)],v=Object.values(a?.rec||{}),k=y=>v.filter(z=>z===y).length;return [esc(x),n,a?k("P"):"—",a?k("A"):"—",a?k("L"):"—",a?k("E"):"—",a?Math.round((k("P")+k("L"))/v.length*100)+"%":"Not marked"]}).filter(Boolean);
   const abs=[];Object.values(S.att).forEach(a=>{if(a.date!==d)return;Object.entries(a.rec||{}).forEach(([id,v])=>{const s=stu(id);if(s&&(v==="A"||v==="E"))abs.push([`<b>${esc(s.name)}</b>`,esc(s.cls),ST[v],esc(s.phone)])})});
   Object.entries(S.satt[d]?.rec||{}).forEach(([id,v])=>{const t=stf(id);if(t&&(v.s==="A"||v.s==="E"))abs.push([`<b>${esc(t.name)}</b>`,"Staff — "+esc(t.role),ST[v.s],esc(t.phone)])});
   return {title:"Daily Summary",file:"Daily-Summary-"+d,meta:fd(d),blocks:[H(`<div class="pbox" style="--n:4"><div><span>Active students</span><b>${st.length}</b></div><div><span>Students present</span><b>${sa.T?sa.P+sa.L+" / "+sa.T:"—"}</b></div><div><span>Staff present</span><b>${ta.T?ta.P+ta.L+" / "+ta.T:"—"}</b></div><div><span>Received today</span><b>${tk(allPays().filter(p=>p.date===d).reduce((a,p)=>a+(+p.amt||0),0))}</b></div></div><div class="pbox" style="--n:3"><div><span>Tuition collected (${MON[+ym.slice(5)-1]})</span><b>${tk(tuitionFor(ym))}</b></div><div><span>Income this month</span><b>${tk(income(ym))}</b></div><div><span>Expenses this month</span><b>${tk(expense(ym))}</b></div></div><div class="psec">Class-wise attendance</div>`),
   T([["Class","22%"],["Students","13%","center"],["Present","13%","center"],["Absent","13%","center"],["Late","13%","center"],["Leave","12%","center"],["Rate","14%","center"]],cl),H(`<div class="psec">Absent or on leave today</div>`),T([["Name","30%"],["Class / role","26%"],["Status","16%"],["Contact","28%"]],abs)],sign:["Prepared by","Principal"]}};
+
+/* ===== EXAM PRINTS (Bangla) ===== */
+const BLH=(title,sub)=>{const c=cfg();return `<div class="blh"><img src="${LOGO}" alt=""><div class="t"><div class="n">${esc(c.nameBn||c.name)}</div><div class="a">${esc(c.addressBn||c.address)}</div>${c.estd?`<div class="a">স্থাপিতঃ ${bnN(c.estd)} ইং</div>`:""}</div><div class="r"></div></div>${title?`<div class="bpt"><span>${title}</span></div>`:""}${sub?`<div class="bsub">${sub}</div>`:""}`};
+const BPF=()=>`<div class="pf"><span>${esc(cfg().nameBn||cfg().name)} · মুদ্রণ ${bnDate(today())}</span><span class="pn"></span></div>`;
+const BMH=t=>`<div class="mhd"><img src="${LOGO}" alt=""><b>${esc(cfg().nameBn||cfg().name)}</b><span>${t} — পরবর্তী পৃষ্ঠা</span></div>`;
+const bsig=a=>`<div class="sig bsg${a.length===1?" one":""}">${a.map(x=>`<div>${x}</div>`).join("")}</div>`;
+const mohSig=()=>{const c=cfg();return `${c.principalBn?esc(c.principalBn)+"<br>":""}মোহতামিম`};
+const exArgs=p=>{const e=(p.exam&&S.exams.find(x=>x.id===p.exam&&x.term))||curEx()||curExam();if(!e)throw {msg:"Create an exam first — Exams & Results → New exam."};return e};
+const exClsList=(e,cls)=>(e.classes||[]).filter(c=>!cls||c===cls);
+PRINT.exNotice=p=>{const e=exArgs(p),c=cfg(),rg=exRateGroups(e),live=$("#exNotice"),txt=live&&U.exam===e.id?live.value:exNoticeText(e);
+  return {bnp:true,title:"Exam Notice — "+exEn(e),file:"Exam-Notice-"+exEn(e),raw:[BLH()+`<div class="nrow"><span>স্মারক নংঃ ……………</span><span>তারিখঃ ${bnDate(today())}</span></div><div class="bpt big"><span>নোটিশ</span></div><div class="nsub">বিষয়ঃ ${esc(exBn(e))} প্রসঙ্গে।</div>
+  <div class="nbody">${txt.split(/\n+/).filter(x=>x.trim()).map(x=>`<p>${esc(x.trim())}</p>`).join("")}</div>
+  ${rg.length?`<div class="psec bn">পরীক্ষার ফি</div><table class="bt"><colgroup><col style="width:12%"><col><col style="width:26%"></colgroup><thead><tr><th style="text-align:center">ক্রমিক</th><th>শ্রেণি</th><th style="text-align:right">ফি (টাকা)</th></tr></thead><tbody>${rg.map((g,i)=>`<tr><td style="text-align:center">${bnN(i+1)}</td><td>${g.names.map(esc).join(", ")}</td><td style="text-align:right">${bnN(g.rate)}/-</td></tr>`).join("")}</tbody></table>`:""}
+  <div class="nsig"><div>${mohSig()}<br>${esc(c.nameBn||c.name)}</div></div><div style="flex:1"></div>`+BPF()]}};
+PRINT.exRoutine=p=>{const e=exArgs(p),cl=e.classes||[],rows=(U.rtFor===e.id&&U.rt?U.rt:e.routine||[]).filter(r=>r.d).sort((a,b)=>a.d.localeCompare(b.d));if(!rows.length)throw {msg:"The routine is empty — open the exam → Routine and add the exam days."};
+  const used=cl.filter(c=>rows.some(r=>r.s?.[ck(c)])),per=used.length>8?7:Math.max(1,used.length),land=used.length>4,rg=exRateGroups(e),bl=[H(BLH(esc(bnOf(exB(e)))+" রুটিন – "+bnN(e.yr)+" ইং",e.time?"সময়ঃ "+esc(e.time):""))];
+  if(!used.length)throw {msg:"No subjects in the routine yet — fill them in the Routine tab."};
+  for(let i=0;i<used.length;i+=per){const ch=used.slice(i,i+per),w=((land?78:72)/ch.length).toFixed(2);
+    bl.push(T([["তারিখ",(land?13:16)+"%","center"],["বার",(land?9:12)+"%","center"],...ch.map(c=>[esc(clsBn(c)),w+"%","center"])],rows.filter(r=>ch.some(c=>r.s?.[ck(c)])).map(r=>[bnN(r.d.slice(8,10)+"/"+r.d.slice(5,7)+"/"+r.d.slice(0,4)),BNDAY[wday(r.d)],...ch.map(c=>esc(r.s?.[ck(c)]||"—"))]),null,"bt rtb"))}
+  bl.push(H(`<div class="rnotes">${rg.length?`<p><b>পরীক্ষার ফিঃ</b> ${rg.map(g=>`${g.names.map(esc).join(", ")} — ${bnN(g.rate)}/- টাকা`).join("; ")}।${e.feeDue?` পরীক্ষার ফি ${bnDate(e.feeDue)} তারিখের মধ্যে পরিশোধ করতে হবে।`:""}</p>`:""}<p><b>বিঃদ্রঃ</b> পরীক্ষার সুবিধার্থে পরীক্ষার সময়সূচী পরিবর্তন করা যেতে পারে।</p></div>`+bsig([mohSig()])));
+  return {bnp:true,land,head:"",mhd:BMH("পরীক্ষার রুটিন"),foot:BPF(),title:"Exam Routine — "+exEn(e),file:"Exam-Routine-"+exEn(e),blocks:bl}};
+PRINT.admit=async p=>{const e=exArgs(p),pm=exPayMap(e),cl=e.classes||[],c=cfg();let list=act().filter(s=>cl.includes(s.cls)&&(!p.cls||s.cls===p.cls)&&(!p.sid||s.id===p.sid)).sort(byRoll);
+  if(p.paid)list=list.filter(s=>{const r=exRate(e,s.cls);return !r||(pm[s.id]||0)>=r});if(!list.length)throw {msg:p.paid?"Nobody in this selection has paid the exam fee yet.":"No students to print."};await loadPhotos(list.map(s=>s.id));
+  const rules=String(e.rules??c.admitRules??"").split("\n").map(x=>x.trim().replace(/^[০-৯\d]+\s*[।.)]\s*/,"")).filter(Boolean);
+  const card=s=>{const ph=S.photos[s.id];return `<div class="adm"><div class="adh"><img class="lg" src="${LOGO}" alt=""><div class="t"><div class="n">${esc(c.nameBn||c.name)}</div><div class="e">${esc(exBn(e))}</div><div class="ac">প্রবেশপত্র · Admit Card</div></div><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:"ছবি"}</div></div>
+  <table class="adt"><colgroup><col><col style="width:34%"></colgroup><tr><td><span>শিক্ষার্থীর নামঃ</span> <b>${esc(s.nameBn||s.name)}</b></td><td><span>রোলঃ</span> <b>${bnRoll(s.roll)||"—"}</b></td></tr><tr><td><span>শ্রেণিঃ</span> <b>${esc(clsBn(s.cls))}</b></td><td><span>সীট নংঃ</span> <b>${bnN(seatNo(e,s))}</b></td></tr></table>
+  ${rules.length?`<div class="adr"><b>পরীক্ষার নিয়মাবলীঃ</b>${rules.map((r,i)=>`<div>${bnN(i+1)}। ${esc(r)}</div>`).join("")}</div>`:""}<div class="ads"><span>মোহতামিমের স্বাক্ষর</span></div></div>`};
+  const pages=[];for(let i=0;i<list.length;i+=3)pages.push(`<div class="admg">${list.slice(i,i+3).map(card).join(`<div class="cut"><i></i>✂<i></i></div>`)}</div>`);
+  return {bnp:true,title:"Admit Cards — "+exEn(e),file:"Admit-Cards-"+(p.cls||"All")+"-"+exEn(e),raw:pages}};
+PRINT.tabSheet=p=>{const e=exArgs(p),cls=exClsList(e,p.cls).filter(nIn);if(!cls.length)throw {msg:"No students to print."};const bl=[];
+  cls.forEach((c,ci)=>{const R=exResFor(e,c),subs=R.subs;if(!subs.length)return;if(bl.length)bl.push({pb:true});bl.push(H(BLH(esc(bnOf(exB(e)))+" ফলাফল সীট – "+bnN(e.yr)+" ইং",esc(clsBn(c)))));
+    const top=[`<th rowspan="2">রোল</th>`,`<th rowspan="2" style="text-align:left">ছাত্র-ছাত্রীর নাম</th>`],bot=[];
+    R.gs.forEach(g=>{const ps=subs.filter(b=>b.g===g);if(ps.length===1)top.push(`<th rowspan="2">${esc(ps[0].bn)}${ps[0].full!==100?`<br>(${bnN(ps[0].full)})`:""}</th>`);else{top.push(`<th colspan="${ps.length}">${esc(gBn(ps[0]))}</th>`);ps.forEach(b=>bot.push(`<th>${esc(pBn(b))}<br>(${bnN(b.full)})</th>`))}});
+    ["মোট নম্বর","গড় নম্বর","গ্রেড","মেধা স্থান"].forEach(h=>top.push(`<th rowspan="2">${h}</th>`));
+    const sw=Math.max(4.5,Math.min(9,56/Math.max(1,subs.length))).toFixed(2),cols=[["","4%","center"],["","16%"],...subs.map(()=>["",sw+"%","center"]),["","6.5%","center"],["","6.5%","center"],["","5%","center"],["","6%","center"]];
+    const t=T(cols,R.rows.map(r=>[bnN(r.s.roll||""),`<b>${esc(r.s.nameBn||r.s.name)}</b>`,...subs.map(b=>{const v=r.mk[b.k];return blank(v)?"":v==="x"?'<span class="cA">×</span>':r.pf[b.k]?`<span class="cA">${bnN(v)}</span>`:bnN(v)}),r.num?`<b>${bnN(r.tot)}</b>`:"",r.num?bnN(avgS(r.avg)):"",r.grade?(r.grade==="F"?'<span class="cA">F</span>':r.grade):"",r.pos?`<b>${bnOrd(r.pos)}</b>`:""]),null,"bt tbs");
+    t.t.thead=`<thead><tr>${top.join("")}</tr>${bot.length?`<tr>${bot.join("")}</tr>`:""}</thead>`;bl.push(t);
+    bl.push(H(bsig(["অভিভাবকদের স্বাক্ষর","শ্রেণি শিক্ষকের স্বাক্ষর","মোহতামিমের স্বাক্ষর"])))});
+  if(!bl.length)throw {msg:"No subjects set for this class — see Settings → Exams & results."};
+  return {bnp:true,land:true,head:"",mhd:BMH("ফলাফল সীট"),foot:BPF(),title:"Result Sheet — "+exEn(e),file:"Result-Sheet-"+(p.cls||"All")+"-"+exEn(e),blocks:bl}};
+PRINT.resCards=async p=>{const e=exArgs(p),items=[];exClsList(e,p.cls).forEach(c=>{const R=exResFor(e,c);if(R.subs.length)R.rows.filter(r=>!p.sid||r.s.id===p.sid).forEach(r=>items.push({r,R,c}))});if(!items.length)throw {msg:"No students to print."};await loadPhotos(items.map(x=>x.r.s.id));const cf=cfg();
+  const card=({r,R,c})=>{const s=r.s,ph=S.photos[s.id],n=R.subs.length;return `<div class="rcd"><div class="rch"><img src="${LOGO}" alt=""><div class="t"><div class="n">${esc(cf.nameBn||cf.name)}</div><div class="a">${esc(cf.addressBn||cf.address)}</div></div><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:""}</div></div>
+  <div class="bpt"><span>${esc(bnOf(exB(e)))} ফলাফল – ${bnN(e.yr)} ইং</span></div>
+  <div class="rcf"><div class="w"><span>ছাত্র-ছাত্রীর নামঃ</span><b>${esc(s.nameBn||s.name)}</b></div><div><span>শ্রেণিঃ</span><b>${esc(clsBn(c))}</b></div><div><span>রোলঃ</span><b>${bnN(s.roll||"—")}</b></div><div class="w"><span>পিতা/মাতার নামঃ</span><b>${esc(s.father||s.mother||"")}</b></div></div>
+  <table class="rtab"><colgroup><col style="width:33%"><col style="width:11%"><col style="width:14%"><col style="width:11%"><col style="width:11%"><col style="width:9%"><col style="width:11%"></colgroup><thead><tr><th style="text-align:left">বিষয়</th><th>পূর্ণমান</th><th>প্রাপ্ত নম্বর</th><th>মোট নম্বর</th><th>গড় নম্বর</th><th>গ্রেড</th><th>মেধা স্থান</th></tr></thead><tbody>${R.subs.map((b,i)=>{const v=r.mk[b.k];return `<tr><td>${esc(b.bn)}</td><td class="c">${bnN(b.full)}</td><td class="c">${blank(v)?"":v==="x"?'<span class="cA">অনুপস্থিত</span>':r.pf[b.k]?`<span class="cA">${bnN(v)}</span>`:bnN(v)}</td>${i?"":`<td class="m" rowspan="${n}">${r.num?bnN(r.tot):""}</td><td class="m" rowspan="${n}">${r.num?bnN(avgS(r.avg)):""}</td><td class="m" rowspan="${n}">${r.grade||""}</td><td class="m" rowspan="${n}">${r.pos?bnOrd(r.pos):""}</td>`}</tr>`}).join("")}</tbody></table>
+  <div class="rres"><div>ফলাফলঃ <b class="${r.grade==="F"?"cA":"cP"}">${r.grade?(r.grade==="F"?"অকৃতকার্য":"উত্তীর্ণ"):"—"}</b></div><span>গ্রেডঃ A+ ৮০–১০০ · A ৭০–৭৯ · A- ৬০–৬৯ · B ৫০–৫৯ · C ৪০–৪৯ · D ৩৩–৩৯ · F ০–৩২</span></div>
+  <div class="rsg3"><div>অভিভাবকের স্বাক্ষর</div><div>শ্রেণি শিক্ষকের স্বাক্ষর</div><div>মোহতামিমের স্বাক্ষর</div></div></div>`};
+  const pages=[];for(let i=0;i<items.length;i+=2)pages.push(`<div class="rcg">${items.slice(i,i+2).map(card).join("")}${items.length-i<2?`<div class="rcd ghost"></div>`:""}</div>`);
+  return {bnp:true,land:true,title:"Result Cards — "+exEn(e),file:"Result-Cards-"+(items.length===1?items[0].r.s.name:(p.cls||"All"))+"-"+exEn(e),raw:pages}};
+PRINT.exMerit=p=>{const e=exArgs(p),top=p.top==="all"?999:+(p.top||(p.cls?999:3)),cls=exClsList(e,p.cls).filter(nIn),bl=[H(BLH(esc(bnOf(exB(e)))+" মেধা তালিকা – "+bnN(e.yr)+" ইং",p.cls?esc(clsBn(p.cls)):""))];
+  cls.forEach(c=>{const rk=exResFor(e,c).rows.filter(r=>r.pos&&r.pos<=top&&r.grade&&r.grade!=="F").sort((a,b)=>a.pos-b.pos);if(!rk.length)return;if(!p.cls)bl.push(H(`<div class="psec bn">${esc(clsBn(c))}</div>`));
+    bl.push(T([["মেধা স্থান","13%","center"],["রোল","9%","center"],["শিক্ষার্থীর নাম","38%"],["মোট নম্বর","14%","center"],["গড় নম্বর","14%","center"],["গ্রেড","12%","center"]],rk.map(r=>[`<b>${bnOrd(r.pos)}</b>`,bnN(r.s.roll||""),`<b>${esc(r.s.nameBn||r.s.name)}</b>`,bnN(r.tot),bnN(avgS(r.avg)),r.grade]),null,"bt"))});
+  if(bl.length<2)throw {msg:"No complete results yet — enter all marks of a class first."};bl.push(H(bsig([mohSig()])));
+  return {bnp:true,head:"",mhd:BMH("মেধা তালিকা"),foot:BPF(),title:"Merit List — "+exEn(e),file:"Merit-List-"+(p.cls||"All")+"-"+exEn(e),blocks:bl}};
+PRINT.exFeeDue=p=>{const e=exArgs(p),pm=exPayMap(e),cl=exClsList(e,p.cls),list=act().filter(s=>cl.includes(s.cls)).sort(byRoll).map(s=>({s,rate:exRate(e,s.cls),pd:pm[s.id]||0})).filter(x=>x.rate&&x.pd<x.rate),tot=list.reduce((a,x)=>a+x.rate-x.pd,0);
+  return {title:"Exam Fee Due List",file:"Exam-Fee-Due-"+(p.cls||"All")+"-"+exEn(e),meta:`${esc(exEn(e))} · ${esc(p.cls||"All classes")} · ${list.length} students · ${tk(tot)} due${e.feeDue?" · deadline "+fd(e.feeDue):""}`,
+  blocks:[T([["#","5%","center"],["Student","24%"],["Class","11%"],["Roll","7%","center"],["Guardian","19%"],["Contact","14%"],["Fee","10%","right"],["Due","10%","right"]],list.map((x,i)=>[i+1,`<b>${esc(x.s.name)}</b><br><span style="color:#6b7a73">${esc(x.s.sidNo||"")}</span>`,esc(x.s.cls),esc(x.s.roll||""),esc(x.s.father||""),esc(x.s.phone||""),tk(x.rate),tk(x.rate-x.pd)]),["","","","","","","Total",tk(tot)])],sign:["Accountant","Principal"]}};
 
 /* ===== ADMISSION FORM (bilingual, 2 pages) ===== */
 const ageOf=d=>{if(!d)return"";const b=new Date(d+"T00:00:00"),n=new Date();let y=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),b.getMonth(),b.getDate()))y--;return y>=0?y+" years":""};
@@ -1061,7 +1384,7 @@ function admPages(r,kind){const c=cfg(),id=r?.id,PH=k=>id&&isImg(S.photos[id+k])
     return v.some(Boolean)||!full?v.map(x=>`<td>${esc(x||"")}</td>`).join(""):`<td colspan="4">${esc(full)}</td>`};
   const head=`<div class="afh"><img class="lg" src="${LOGO}" alt=""><div class="t"><div class="bism">বিসমিল্লাহির রাহমানির রাহিম</div><div class="afn">${esc(c.name)}</div><div class="afb">${esc(c.nameBn||"")}</div><div class="afa">${esc(c.address)}${c.addressBn?" · "+esc(c.addressBn):""}${c.phone?" · "+esc(c.phone):""} · Estd. ${esc(c.estd)}</div></div><div class="aph">${PH("")||"Student photo<br>ছাত্রের ছবি<br>(passport size)"}</div></div>`;
   const pcol=(en,bn,k,nm,occ,nid,ph)=>`<div class="pcol"><div class="aph sm">${PH(k)||en+"'s photo<br>"+bn+"র ছবি"}</div><div style="flex:1;display:grid;gap:4px">${F("Name","নাম",nm)}${F("Occupation","পেশা",occ)}${F("NID no.","এনআইডি নং",nid)}${F("Mobile","মোবাইল",ph)}</div></div>`;
-  const pay=stud?paysOf(stud.id).find(x=>x.type==="Admission Fee"):null,t=r?.test||{};
+  const pay=stud?paysOf(stud.id).find(x=>x.items?.admission||x.type==="Admission Fee"):null,t=r?.test||{};
   const p1=head+`<div class="aft"><h2>Admission Application Form · ভর্তি আবেদন ফরম</h2></div>
   <div class="ag" style="--c:4">${F("Form no.","ফরম নং",r?.formNo)}${F("Admission no.","ভর্তি নং",stud?.sidNo)}${F("Session","শিক্ষাবর্ষ",String(S.yr))}<div class="af"><span class="l"><b>New / Old</b>নতুন / পুরাতন</span><span class="chk" style="padding-bottom:2px">${CB(r&&(r.applType||"New")==="New","New")}${CB(r?.applType==="Old","Old")}</span></div></div>
   ${SH("Student information","ছাত্রের তথ্য")}<div class="ag">${F("Name (Bangla)","নাম (বাংলায়)",r?.nameBn,1)}${F("Name in English (CAPITAL LETTERS)","ইংরেজিতে নাম (বড় অক্ষরে)",(r?.name||"").toUpperCase(),1)}${F("Date of birth","জন্ম তারিখ",dv(r?.dob))}${F("Age","বয়স",ageOf(r?.dob))}${F("Birth registration no.","জন্ম নিবন্ধন নং",r?.birthReg)}${F("Nationality","জাতীয়তা",r?.nationality)}${F("Gender","লিঙ্গ",r?.gender)}${F("Blood group","রক্তের গ্রুপ",r?.blood)}</div>
@@ -1081,7 +1404,7 @@ function admPages(r,kind){const c=cfg(),id=r?.id,PH=k=>id&&isImg(S.photos[id+k])
   <div class="office"><div class="oh">Office use only · দাপ্তরিক কার্যক্রম</div>
   ${SH("Admission test","ভর্তি পরীক্ষা")}<div class="ag">${F("Examiner","পরীক্ষকের নাম",t.examiner)}${F("Test date","পরীক্ষার তারিখ",dv(t.date))}${F("Total marks","মোট নম্বর",t.total??"")}${F("Marks obtained","প্রাপ্ত নম্বর",t.obtained??"")}${F("Result & examiner's remarks","ফলাফল ও পরীক্ষকের মন্তব্য",t.remarks,1)}${F("Eligible for class","যে শ্রেণিতে পড়ার যোগ্য",t.eligible)}${F("Decision","সিদ্ধান্ত",r?.status==="enrolled"||r?.status==="approved"?"Approved":r?.status==="rejected"?"Rejected":"")}</div>
   ${SH("Documents received","জমাকৃত কাগজপত্র")}<div class="chk" style="margin:2px 0 4px">${DOCS.map(d=>CB((r?.docs||[]).includes(d[0]),`${d[0]} · ${d[1]}`)).join("")}</div>
-  ${SH("Admission fee","ভর্তি ফি")}<div class="ag" style="--c:3">${F("Amount","টাকার পরিমাণ",pay?tk(pay.amt):"")}${F("Receipt no.","রসিদ নং",pay?.rcpt)}${F("Date","তারিখ",pay?dv(pay.date):"")}</div>
+  ${SH("Admission fee","ভর্তি ফি")}<div class="ag" style="--c:3">${F("Amount","টাকার পরিমাণ",pay?tk(pay.items?.admission??pay.amt):"")}${F("Receipt no.","রসিদ নং",pay?.rcpt)}${F("Date","তারিখ",pay?dv(pay.date):"")}</div>
   <div class="sig5"><div>Talimi Murubbi<br>তা'লীমী মুরুব্বি</div><div>Nazeme Darul Iqama<br>নাজেমে দারুল ইকামা</div><div>Nazeme Talimat<br>নাজেমে তালিমাত</div><div>Director<br>পরিচালক</div><div>${PSIG()}<br>মুহতামিম — চূড়ান্ত অনুমোদন</div></div></div>`+PF();
   return [p1,p2]}
 PRINT.admForm=async p=>{let r=null,kind="blank";if(p.app){r=app(p.app);kind="app"}else if(p.sid){r=stu(p.sid);kind="stu"}
@@ -1134,20 +1457,34 @@ document.addEventListener("click",async e=>{
     "satt-save":async()=>{if(!need())return;b.disabled=true;const dd=U.sattD,rec={};S.staff.filter(t=>t.status!=="left").forEach(t=>rec[t.id]={s:U.sd[dd][t.id]?.s||"P",in:U.sd[dd][t.id]?.in||""});
       const doc={date:dd,mo:dd.slice(0,7),rec,ts:Date.now()};try{await S.db.doc("staffatt/"+dd).set(doc);S.satt[dd]=doc;U.sdirty[dd]=0;toast("Staff attendance saved");render()}catch(err){fail(err);b.disabled=false}},
     "hz-add":()=>hifzLog(U.hz),
-    "exam-new":()=>examForm(),"exam-edit":()=>examForm(S.exams.find(x=>x.id===d.id)),"exam-open":()=>{U.exam=d.id;U.mk=null;render();scrollTo(0,0)},"exam-back":()=>{U.exam=null;render()},
-    "exam-del":()=>confirmBox("Delete this exam and all its marks?",async()=>{await S.db.doc("exams/"+d.id).delete();U.exam=null}),
-    "marks-save":async()=>{if(!need())return;const ex=S.exams.find(x=>x.id===U.exam);if(!ex)return;b.disabled=true;const marks={};
-      Object.entries(U.mk||{}).forEach(([sid,m])=>{const o={};Object.entries(m||{}).forEach(([i,v])=>{if(v!==""&&v!=null&&!isNaN(+v))o[i]=+v});if(Object.keys(o).length)marks[sid]=o});
-      try{await S.db.doc("exams/"+ex.id).set({...strip(ex),marks});U.mkDirty=false;toast("Marks saved")}catch(err){fail(err)}b.disabled=false},
+    "ex-new":()=>exForm(),"ex-edit":()=>exForm(S.exams.find(x=>x.id===d.id)),"ex-open":()=>{U.exam=d.id;U.exTab="overview";render();scrollTo(0,0)},"ex-back":()=>{U.exam=null;render();scrollTo(0,0)},
+    "ex-tab":()=>{U.exTab=d.t;render()},"ex-cls":()=>{U.exCls=d.c;render()},"ex-go":()=>{U.exTab=d.t;U.exCls=d.c;render();scrollTo(0,0)},
+    "ex-del":()=>confirmBox("Delete this exam with its routine and all marks? Exam fee payments stay in Fee Collection.",async()=>{await S.db.doc("exams/"+d.id).delete();U.exam=null}),
+    "ex-fees":()=>{const e=curEx();if(e)exFeesForm(e)},"ex-collect":()=>{closeM();collect(d.id,"","exam",U.exam)},
+    "ex-subs":async()=>{if(!need())return;const e=curEx();if(!e)return;try{await S.db.doc("exams/"+e.id).update({subs:{[ck(U.exCls)]:subjFor(U.exCls)}});toast("Subjects updated for "+U.exCls)}catch(err){fail(err)}},
+    "ex-notice-save":async()=>{if(!need())return;const e=curEx();if(!e)return;const v=$("#exNotice").value.trim(),auto=exNoticeText({...e,notice:""});try{await S.db.doc("exams/"+e.id).update({notice:v===auto.trim()?"":v});toast("Notice saved")}catch(err){fail(err)}},
+    "ex-notice-reset":async()=>{if(!need())return;const e=curEx();if(!e)return;try{await S.db.doc("exams/"+e.id).update({notice:""});toast("Back to the automatic notice")}catch(err){fail(err)}},
+    "ex-rules-save":async()=>{if(!need())return;const e=curEx();if(!e)return;try{await S.db.doc("exams/"+e.id).update({rules:$("#exRules").value.trim()});toast("Rules saved")}catch(err){fail(err)}},
+    "rt-add":()=>{const e=curEx();if(!e)return;rtRow(e);U.rtDirty=true;render()},
+    "rt-del":()=>{U.rt.splice(+d.i,1);U.rtDirty=true;render()},
+    "rt-dates":()=>{const e=curEx();if(!e)return;if(!e.start)return toast("Set the first exam day first — press Edit exam");const want=Math.max(1,...(e.classes||[]).map(c=>exSubs(e,c).length)),end=e.end&&e.end>e.start?e.end:null,ds=[];let x=e.start;
+      while(ds.length<60&&(end?x<=end:ds.length<want)){if(wday(x)!==5)ds.push(x);x=addDays(x,1)}U.rt=ds.map((y,i)=>({d:y,s:U.rt?.[i]?.s||{}}));U.rtDirty=true;render();toast(ds.length+" exam days made — Fridays skipped")},
+    "rt-auto":()=>{const e=curEx();if(!e)return;const cl=e.classes||[],want=Math.max(0,...cl.map(c=>exSubs(e,c).length));while(U.rt.length<want)rtRow(e);
+      cl.forEach(c=>{const k=ck(c),used=new Set(U.rt.map(r=>r.s?.[k]).filter(Boolean)),q=exSubs(e,c).map(b=>b.bn).filter(x=>!used.has(x));U.rt.forEach(r=>{r.s=r.s||{};if(!r.s[k]&&q.length)r.s[k]=q.shift()})});U.rtDirty=true;render();toast("Subjects filled in order — check them, then Save routine")},
+    "rt-save":async()=>{if(!need())return;const e=curEx();if(!e)return;const R=U.rt.filter(r=>r.d||Object.values(r.s||{}).some(Boolean)).sort((a,b)=>(a.d||"9").localeCompare(b.d||"9"));b.disabled=true;
+      try{await S.db.doc("exams/"+e.id).update({routine:R});U.rt=R;U.rtDirty=false;toast("Routine saved");render()}catch(err){fail(err);b.disabled=false}},
+    "mk-save":async()=>{if(!need())return;const e=curEx();if(!e)return;const ks=Object.keys(U.mkDirty).filter(k=>U.mkDirty[k]);if(!ks.length)return toast("All marks are already saved");b.disabled=true;const marks={};ks.forEach(k=>marks[k]=cleanMk(U.mk[k]));
+      try{await S.db.doc("exams/"+e.id).update({marks});U.mkDirty={};toast("Marks saved");render()}catch(err){fail(err);b.disabled=false}},
     pay:()=>{closeM();collect(d.id,d.m)},receipt:()=>preview(PRINT.receipt({sid:d.id,pid:d.p})),
     "del-pay":()=>confirmBox("Delete this payment? The receipt will no longer be valid.",()=>removeKey("fees/"+d.id+"_"+S.yr,"pays",d.p)),
-    remind:()=>{const s=stu(d.id),m=dueM(s);navigator.clipboard.writeText(remindText(s.name,s.cls,m,s.fee)).then(()=>toast("Reminder copied — send it to "+s.phone),()=>toast("Copy was blocked by the browser"))},
+    remind:()=>{const s=stu(d.id),m=dueM(s);navigator.clipboard.writeText(remindText(s.name,s.cls,m,mfee(s))).then(()=>toast("Reminder copied — send it to "+s.phone),()=>toast("Copy was blocked by the browser"))},
+    "p-exam":()=>{const x=$("#h_exam");if(x){x.value=d.v;x.dispatchEvent(new Event("input",{bubbles:true}))}},
     "view-guardian":()=>viewGuardian(d.k),"edit-guardian":()=>editGuardian(d.k),
-    "remind-g":()=>{const g=guardians().find(x=>x.k===d.k);if(!g)return;const t=g.kids.filter(k=>dueM(k).length).map(k=>remindText(k.name,k.cls,dueM(k),k.fee)).join("\n\n");navigator.clipboard.writeText(t).then(()=>toast("Reminder copied — send it to "+g.phone),()=>toast("Copy was blocked by the browser"))},
+    "remind-g":()=>{const g=guardians().find(x=>x.k===d.k);if(!g)return;const t=g.kids.filter(k=>dueM(k).length).map(k=>remindText(k.name,k.cls,dueM(k),mfee(k))).join("\n\n");navigator.clipboard.writeText(t).then(()=>toast("Reminder copied — send it to "+g.phone),()=>toast("Copy was blocked by the browser"))},
     "pay-salary":()=>{closeM();paySalary(d.id)},voucher:()=>preview(PRINT.voucher({mo:d.mo,id:d.id})),
     "del-led":()=>confirmBox("Delete this transaction?",()=>removeKey("ledger/"+d.mo,"items",d.id)),
     "add-in":()=>ledgerForm("in"),"add-out":()=>ledgerForm("out"),
-    print:()=>{const p={...d};b.closest(".rc")?.querySelectorAll("[data-p]").forEach(x=>p[x.dataset.p]=x.value);if(PRINT[p.doc]){closeM();preview(PRINT[p.doc](p))}},
+    print:()=>{const p={...d};b.closest(".rc")?.querySelectorAll("[data-p]").forEach(x=>p[x.dataset.p]=x.value);if(PRINT[p.doc]){closeM();preview((async()=>PRINT[p.doc](p))())}},
     "pv-close":closePV,"pv-dl":downloadPDF,"pv-print":nativePrint};
   if(H2[a]){e.preventDefault();H2[a]()}
 });
@@ -1156,14 +1493,21 @@ document.addEventListener("input",e=>{const t=e.target,id=t.id;
     const ss=S.students.filter(s=>[s.name,s.sidNo,s.phone,s.father,s.mother].some(x=>String(x||"").toLowerCase().includes(q))).slice(0,6),ts=S.staff.filter(x=>[x.name,x.staffNo,x.phone].some(y=>String(y||"").toLowerCase().includes(q))).slice(0,4);
     r.innerHTML=ss.length+ts.length?ss.map(s=>`<button data-a="view-student" data-id="${esc(s.id)}">${av(s.name,s.id)}<span><b>${esc(s.name)}</b><br><small class="mute">${esc(s.sidNo||"")} · ${esc(s.cls)} · ${esc(s.father||"")}</small></span></button>`).join("")+ts.map(x=>`<button data-a="view-staff" data-id="${esc(x.id)}">${av(x.name,x.id)}<span><b>${esc(x.name)}</b><br><small class="mute">${esc(x.role||"Staff")} · ${esc(x.phone||"")}</small></span></button>`).join(""):`<div class="empty" style="padding:14px">No matches</div>`;r.classList.add("on");return}
   const L={q:"q",gq2:"gq",tq:"tq",feeQ:"feeQ",admQ:"admQ"};if(L[id]){U[L[id]]=t.value;renderList();return}
+  if(id==="f_feeStd"||id==="f_discVal"){updNet();return}
   if(t.dataset.tin){U.sd[U.sattD][t.dataset.tin].in=t.value;U.sdirty[U.sattD]=1;return}
-  if(t.dataset.ms){const sid=t.dataset.ms,i=t.dataset.mi,full=+t.dataset.full;let v=t.value.replace(/[^\d.]/g,"");if(+v>full){v=String(full);toast("Maximum is "+full)}t.value=v;U.mk[sid]=U.mk[sid]||{};U.mk[sid][i]=v;U.mkDirty=true;refreshMarks()}
+  if(t.dataset.ms){const k=ck(U.exCls),full=+t.dataset.full;let v=enN(t.value).trim().toLowerCase();if(/^[xa×]/.test(v))v="x";else{v=v.replace(/[^\d.]/g,"").replace(/^(\d*\.\d*).*$/,"$1");if(v!==""&&+v>full){v=String(full);toast("Maximum is "+full)}}
+    if(t.value!==v)t.value=v;const m=U.mk[k]=U.mk[k]||{};(m[t.dataset.ms]=m[t.dataset.ms]||{})[t.dataset.mp]=v;U.mkDirty[k]=1;exRefresh();return}
+  if(t.dataset.rt!=null){const r=U.rt?.[+t.dataset.rt];if(!r)return;if(t.dataset.rk==="d")r.d=t.value;else{r.s=r.s||{};r.s[t.dataset.rk]=t.value}U.rtDirty=true;$("#rtsave")?.classList.add("gold");return}
 });
 document.addEventListener("change",async e=>{const t=e.target,id=t.id,v=t.value;
   if(id==="yr"){S.yr=+v;const m=curYM().slice(5);U.feeMo=U.salMo=S.yr+"-"+m;subYear();render();return}
   if(t.dataset.ph&&t.files[0]&&FORM){try{const v=await toPhoto(t.files[0]);FORM.photos[t.dataset.ph]=v;$("#pv_"+t.dataset.ph).innerHTML=`<img src="${v}" alt="">`}catch(err){toast("Could not read that image")}return}
   if(id==="phf"&&t.files[0]){try{FORM.photo=await toPhoto(t.files[0]);$("#phv").innerHTML=`<img src="${FORM.photo}" alt="">`}catch(err){toast("Could not read that image")}return}
-  const M={gf:"gf",admSt:"admSt",scls:"cls",sst:"stat",sres:"res",gcls:"gcls",attC:"attC",regT:"regT",regC:"regC",hzs:"hz",feeMo:"feeMo",feeC:"feeC",dueC:"dueC",salMo:"salMo"};
+  if(id==="f_resid"&&$("#f_feeStd")){const c=cfg(),f=$("#f_feeStd"),cur=+f.value;if(!f.value||cur===+c.feeDay||cur===+c.feeRes)f.value=v==="Residential"?c.feeRes:c.feeDay;updNet();return}
+  if(id==="f_discType"){updNet();return}
+  if(id==="exPaid"){U.exPaid=t.checked;render();return}
+  if(t.dataset.rt!=null&&t.dataset.rk==="d"){render();return}
+  const M={exAC:"exAC",gf:"gf",admSt:"admSt",scls:"cls",sst:"stat",sres:"res",gcls:"gcls",attC:"attC",regT:"regT",regC:"regC",hzs:"hz",feeMo:"feeMo",feeC:"feeC",dueC:"dueC",salMo:"salMo"};
   if(M[id]){U[M[id]]=v;render();return}
   if(id==="attD"){U.attD=v||today();render();return}
   if(id==="sattD"){U.sattD=v||today();render();return}
@@ -1173,7 +1517,7 @@ document.addEventListener("change",async e=>{const t=e.target,id=t.id,v=t.value;
 document.addEventListener("submit",async e=>{const f=e.target;
   if(f.id==="mf"&&FORM){e.preventDefault();if(!need())return;const o=readForm(FORM.fields),b=e.submitter;b.disabled=true;try{await FORM.onSave(o,FORM.photo,FORM.photos);closeM();toast("Saved")}catch(err){fail(err);b.disabled=false}}
   if(f.id==="cfgf"){e.preventDefault();if(!need())return;const L=k=>$("#c_"+k).value.split("\n").map(x=>x.trim()).filter(Boolean),V=k=>$("#c_"+k).value.trim();
-    const o={name:V("name")||DEF.name,tagline:V("tagline"),estd:V("estd"),principal:V("principal"),nameBn:V("nameBn"),addressBn:V("addressBn"),undertaking:$("#c_undertaking").value.trim(),phone:V("phone"),email:V("email"),address:V("address"),idPrefix:V("idPrefix")||"DQ",classes:L("classes"),hifzClasses:L("hifzClasses"),feeTypes:L("feeTypes").filter(x=>x!==MONTHLY),inCats:L("inCats"),outCats:L("outCats"),subjects:$("#c_subjects").value.trim()};
+    const o={name:V("name")||DEF.name,tagline:V("tagline"),estd:V("estd"),principal:V("principal"),nameBn:V("nameBn"),addressBn:V("addressBn"),undertaking:$("#c_undertaking").value.trim(),phone:V("phone"),email:V("email"),address:V("address"),idPrefix:V("idPrefix")||"DQ",classes:L("classes"),hifzClasses:L("hifzClasses"),feeTypes:cfg().feeTypes,feeDay:+V("feeDay")||0,feeRes:+V("feeRes")||0,gen:+V("gen")||0,genScope:$("#c_genScope").value,examFees:$("#c_examFees").value.trim(),receiptNote:V("receiptNote"),inCats:L("inCats"),outCats:L("outCats"),principalBn:V("principalBn"),subjTpl:$("#c_subjTpl").value.trim(),clsBn:$("#c_clsBn").value.trim(),admitRules:$("#c_admitRules").value.trim(),examTime:V("examTime"),passPct:+V("passPct")||33,passRule:$("#c_passRule").value};
     if(!o.classes.length)return toast("Add at least one class");try{await S.db.doc("config/main").set(o);toast("Settings saved")}catch(err){fail(err)}}
 });
 
