@@ -69,7 +69,7 @@ h1,h2,h3,h4{line-height:1.15;margin:0}
 .sync{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--mute);white-space:nowrap}
 .sync i{width:9px;height:9px;border-radius:50%;background:var(--gold)}
 .sync.ok i{background:#16a34a}.sync.bad i{background:#dc2626}
-.me{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:5px 12px 5px 5px}
+.me{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:5px 12px 5px 5px;background:var(--card);color:inherit;font:inherit;text-align:start;cursor:pointer}.me:hover{border-color:#0f7a4f}
 .me .av{width:36px;height:36px;font-size:13px}
 .me b{display:block;font-size:14px;line-height:1.2}.me small{color:var(--mute);font-size:12px}
 .hbg{display:none;border:1px solid var(--line);background:var(--card);border-radius:12px;width:44px;height:44px;place-items:center;flex:none}
@@ -93,7 +93,7 @@ main{padding:26px clamp(14px,2.6vw,32px) 70px;max-width:1340px}
 <div class="crumb"><small>Darul Quran Hafizia Cadet Madrasah</small><b id="ptitle">Dashboard</b></div>
 <div class="gs" id="gsw"><input id="gq" placeholder="Search students, guardians, staff, IDs…" autocomplete="off" aria-label="Search"><div class="gres" id="gres"></div></div>
 <div class="sync" id="sync"><i></i><span>Connecting…</span></div>
-<div class="me"><span class="av" style="background:#0f7a4f">AD</span><div><b>Administrator</b><small>Darul Quran</small></div></div>
+<button type="button" class="me" data-a="me" title="Account"><span class="av" style="background:#0f7a4f">AD</span><div><b>Administrator</b><small>Darul Quran</small></div></button>
 </header>
 <main id="main"></main>
 </div>
@@ -198,6 +198,24 @@ textarea{min-height:84px;resize:vertical}
 .xcc button.on{border-color:#0f7a4f;background:#e8f6ee;box-shadow:inset 0 0 0 1px #0f7a4f}
 .xflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:22px}
 .xflow button{display:flex;align-items:center;gap:9px;width:100%;min-height:50px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:600;font-size:14px;color:var(--em);transition:border-color .15s,background .15s,transform .15s,box-shadow .15s}.xflow button:hover{border-color:#0f7a4f;background:#f1f9f4;transform:translateY(-1px);box-shadow:0 6px 16px rgba(11,143,77,.12)}
+.lgw{position:fixed;inset:0;z-index:9999;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:#fff;overflow:auto}
+.lgs{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:56px clamp(28px,6vw,90px);color:#fff;background:radial-gradient(120% 60% at 100% 100%,rgba(255,255,255,.18),transparent 60%),linear-gradient(160deg,#0c9150,#16b466)}
+.lgs img{width:96px;height:96px;background:#fff;border-radius:24px;padding:8px;margin-bottom:18px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.lgs b{font-family:"Hind Siliguri",sans-serif;font-size:22px;font-weight:600;opacity:.95}
+.lgs h2{font:400 clamp(30px,3.4vw,44px)/1.12 "DM Serif Display",Georgia,serif;margin:0}
+.lgs p{margin:6px 0 0;opacity:.9;font-size:15px}
+.lgs small{margin-top:26px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.8}
+.lgc{display:flex;align-items:center;justify-content:center;padding:40px 24px}
+.lgf{width:100%;max-width:380px;display:flex;flex-direction:column}
+.lgf h1{font:400 34px/1.1 "DM Serif Display",Georgia,serif;margin:0 0 8px;color:var(--ink)}
+.lgm{color:var(--mute);margin:0 0 22px;font-size:15px;line-height:1.55}
+.lgf label{font-size:14px;font-weight:600;margin:0 0 6px;color:var(--ink)}
+.lgf input{margin-bottom:16px}
+.lgp{position:relative}.lgp input{padding-right:70px}.lgp button{position:absolute;right:6px;top:6px;bottom:22px;border:0;background:var(--soft);border-radius:9px;padding:0 12px;font-weight:600;color:var(--em);font-size:13px}
+.lge{color:#c62828;font-size:14px;min-height:20px;margin:-6px 0 10px}
+.lgf .btn{justify-content:center;min-height:50px;font-size:16px}
+.lgb{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:820px){.lgw{grid-template-columns:1fr;grid-template-rows:auto 1fr}.lgs{padding:30px 24px;gap:2px}.lgs img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}.lgs h2{font-size:26px}.lgs small{display:none}.lgc{align-items:flex-start;padding:28px 22px}}
 .fhd{display:flex;align-items:center;gap:16px;padding:16px 20px;margin-bottom:22px;border:1px solid #cfe9da;border-radius:18px;background:linear-gradient(115deg,#eef9f2,#fff 72%);box-shadow:inset 4px 0 0 #0f9150}
 .fhd>img{width:72px;height:72px;flex:none}
 .fhd .t{flex:1;min-width:0}
@@ -376,15 +394,15 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .rc2 .rsig div{font-size:9px;line-height:1.3}
 .pg .cut{height:29px;display:flex;align-items:center;gap:8px;color:#8a9a92;font-size:9.5px}
 .pg .cut i{flex:1;border-top:1.5px dashed #9aa9a2}
-.pg .idg{display:grid;grid-template-columns:repeat(2,325px);grid-auto-rows:204px;gap:24px 34px;justify-content:center;margin-top:8px}
+.pg .idg{display:grid;grid-template-columns:repeat(2,325px);grid-auto-rows:204px;gap:8px 34px;justify-content:center;align-content:start;flex:1}
 .pg .idc{border:1px solid #cdd8d2;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
-.pg .idh{background:linear-gradient(110deg,#0a3627,#14895b);color:#fff;display:flex;align-items:center;gap:8px;padding:7px 10px}
+.pg .idh{background:linear-gradient(110deg,#0b8445,#1aa862);color:#fff;display:flex;align-items:center;gap:8px;padding:7px 10px}
 .pg .idh img{width:32px;height:32px;background:#fff;border-radius:50%;padding:1px}
 .pg .idh b{font-size:11.5px;line-height:1.15;display:block}.pg .idh small{font-size:8px;opacity:.85}
-.pg .idb{display:flex;gap:11px;padding:9px 11px;flex:1}
+.pg .idb{display:flex;align-items:center;gap:11px;padding:9px 11px;flex:1}
 .pg .idp{width:68px;height:82px;border-radius:8px;border:2px solid #e9a23b;overflow:hidden;background:#eef3f0;display:flex;align-items:center;justify-content:center;color:#0f6b45;font-weight:700;font-size:20px;flex:none}
 .pg .idp img{width:100%;height:100%;object-fit:cover}
-.pg .idi{font-size:9.5px;line-height:1.5}.pg .idi .nm{font-size:12.5px;font-weight:700;color:#0b3d2b;line-height:1.2;margin-bottom:3px}.pg .idi span{color:#5b6b63}
+.pg .idi{font-size:9.5px;line-height:1.5}.pg .idi .nm{font-size:12.5px;font-weight:700;color:#0b3d2b;line-height:1.2;margin-bottom:3px}.pg .idi span{color:#5b6b63}.pg .idi .nb{font:600 11px/1.3 "Hind Siliguri",sans-serif;color:#0f6b45;margin:-2px 0 3px}
 .pg .idf{background:#eaf3ee;font-size:8.5px;display:flex;justify-content:space-between;padding:4px 11px;color:#0b3d2b}
 .pg .gs2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .pg .afh{display:flex;align-items:center;gap:14px;padding-bottom:9px;border-bottom:3px solid #0f6b45}
@@ -396,16 +414,16 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .aph{width:98px;height:118px;border:1.5px dashed #0f6b45;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.5px;line-height:1.35;color:#6b7a73;flex:none;overflow:hidden;background:#fbfdfc}
 .pg .aph.sm{width:74px;height:89px}.pg .aph img{width:100%;height:100%;object-fit:cover}
 .pg .aft{text-align:center;margin:8px 0 6px}.pg .aft h2{display:inline-block;background:#0f6b45;color:#fff;font-size:13.5px;padding:5px 18px;border-radius:20px;margin:0}
-.pg .ash{display:flex;justify-content:space-between;align-items:center;background:#eaf3ee;border-left:4px solid #0f6b45;padding:4px 9px;margin:8px 0 4px;font-weight:700;color:#0b3d2b;font-size:11.5px}
+.pg .ash{display:flex;justify-content:space-between;align-items:center;background:#eaf3ee;border-left:4px solid #0f6b45;padding:4px 9px;margin:6px 0 3px;font-weight:700;color:#0b3d2b;font-size:11.5px}
 .pg .ash span{font-weight:600;color:#0f6b45;font-size:11.5px}
-.pg .ag{display:grid;grid-template-columns:repeat(var(--c,2),minmax(0,1fr));gap:5px 18px}
-.pg .af{display:flex;align-items:flex-end;gap:7px;min-height:23px}.pg .af.w{grid-column:1/-1}
+.pg .ag{display:grid;grid-template-columns:repeat(var(--c,2),minmax(0,1fr));gap:4px 18px}
+.pg .af{display:flex;align-items:flex-end;gap:7px;min-height:22px}.pg .af.w{grid-column:1/-1}
 .pg .af .l{flex:none;font-size:9.5px;color:#4b5a53;line-height:1.2}.pg .af .l b{display:block;font-size:10.3px;color:#1a201d;font-weight:600}
 .pg .af .v{flex:1;border-bottom:1px dotted #7d8c85;min-height:17px;font-size:11.5px;font-weight:600;padding:0 3px 1px;color:#0b3d2b}
 .pg .chk{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:10.3px;flex:1}
 .pg .cb{display:inline-block;width:11px;height:11px;border:1.4px solid #0f6b45;border-radius:2px;vertical-align:-1px;margin-right:4px}.pg .cb.on{background:#0f6b45}
 .pg .pcol{display:flex;gap:10px;align-items:flex-start}
-.pg table.adr td{height:27px;font-weight:600;color:#0b3d2b}.pg table.adr th{font-size:9.5px;line-height:1.25}.pg table.adr td:first-child{font-weight:400;color:#4b5a53;font-size:9.5px}.pg table.adr td:first-child b{color:#1a201d;font-size:10.3px}
+.pg table.adr td{height:25px;font-weight:600;color:#0b3d2b}.pg table.adr th{font-size:9.5px;line-height:1.25}.pg table.adr td:first-child{font-weight:400;color:#4b5a53;font-size:9.5px}.pg table.adr td:first-child b{color:#1a201d;font-size:10.3px}
 .pg .decl{margin-top:10px;font-size:10.3px;color:#1a201d;text-align:center}
 .pg .und{font-size:11px}.pg .und p{margin:2px 0 6px}.pg .und ol{margin:0;padding-left:20px}.pg .und li{margin-bottom:6px}
 .pg .und .ub{display:block;font-size:11.5px;color:#1a201d}.pg .und .ue{display:block;font-size:9.5px;color:#5b6b63}.pg .und p .ue{display:inline}
@@ -427,7 +445,7 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg table.tbs th{font-size:10.8px;padding:4px 2px;text-align:center}
 .pg table.tbs td{font-size:12px;padding:4px 3px;text-align:center}
 .pg table.tbs td:nth-child(2){text-align:left;padding-left:6px}
-.pg table.rtb td{padding:7px 5px;font-size:13px}
+.pg table.rtb td{padding:5px 4px;font-size:12.6px}
 .pg .psec.bn{font-size:13.5px;font-weight:600}
 .pg .bsg{margin-top:54px}.pg .bsg div{font-size:12px;line-height:1.45}
 .pg .bsg.one{justify-content:flex-end}.pg .bsg.one div{flex:0 0 240px}
@@ -437,18 +455,18 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .nbody{font-size:14.2px;line-height:1.8;text-align:justify}.pg .nbody p{margin:0 0 10px;text-indent:2.2em}
 .pg .nsig{display:flex;justify-content:flex-end;margin-top:64px}.pg .nsig div{width:260px;border-top:1px solid #333;text-align:center;padding-top:5px;font-size:12.5px;line-height:1.5}
 .pg .admg{display:flex;flex-direction:column}
-.pg .adm{height:335px;border:1.5px solid #0f6b45;border-radius:12px;padding:12px 18px 10px;display:flex;flex-direction:column;background:rgba(255,255,255,.6)}
+.pg .adm{height:250px;border:1.5px solid #0f6b45;border-radius:12px;padding:10px 18px 9px;display:flex;flex-direction:column;background:rgba(255,255,255,.6)}
 .pg .adh{display:flex;align-items:center;gap:14px}
-.pg .adh .lg{width:80px;height:80px;flex:none}
+.pg .adh .lg{width:64px;height:64px;flex:none}
 .pg .adh .t{flex:1;text-align:center}
-.pg .adh .n{font-size:23px;font-weight:600;color:#0b3d2b;line-height:1.3}
-.pg .adh .e{font-size:14px;color:#1a201d}
+.pg .adh .n{font-size:21px;font-weight:600;color:#0b3d2b;line-height:1.25}
+.pg .adh .e{font-size:13.5px;color:#1a201d;line-height:1.35}
 .pg .adh .ac{display:inline-block;margin-top:3px;background:#0f6b45;color:#fff;font-size:13px;font-weight:600;padding:0 16px 2px;border-radius:14px}
-.pg .adh .ph{width:78px;height:94px;border:1.5px solid #e9a23b;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#8a9a92;font-size:11px;flex:none;background:#f6faf8}
+.pg .adh .ph{width:64px;height:76px;border:1.5px solid #e9a23b;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#8a9a92;font-size:11px;flex:none;background:#f6faf8}
 .pg .adh .ph img{width:100%;height:100%;object-fit:cover}
-.pg table.adt{margin:10px 0 6px}.pg table.adt td{font-size:13.5px;padding:5px 10px;border:1px solid #9fb3a9;background:#fff!important}.pg table.adt span{color:#4b5a53}.pg table.adt b{font-weight:600;color:#0b3d2b}
-.pg .adr{font-size:12.8px;line-height:1.6;color:#0b3d2b}.pg .adr b{color:#c62828;display:block;font-weight:600}
-.pg .ads{margin-top:auto;display:flex;justify-content:flex-end}.pg .ads span{border-top:1px solid #333;padding:3px 26px 0;font-size:12px}
+.pg table.adt{margin:7px 0 5px}.pg table.adt td{font-size:13.2px;padding:4px 10px;border:1px solid #9fb3a9;background:#fff!important}.pg table.adt span{color:#4b5a53}.pg table.adt b{font-weight:600;color:#0b3d2b}
+.pg .adf{display:flex;justify-content:space-between;gap:18px;flex:1;min-height:0}.pg .adr{font-size:12.3px;line-height:1.5;color:#0b3d2b;align-self:flex-start;min-width:0}.pg .adr b{color:#c62828;display:block;font-weight:600}
+.pg .ads{align-self:flex-end;display:flex;flex:none}.pg .ads span{border-top:1px solid #333;padding:3px 26px 0;font-size:12px}
 .pg .rcg{display:flex;gap:22px;flex:1}
 .pg .rcd{flex:1;border:1.5px solid #0f6b45;border-radius:12px;padding:12px 16px 10px;display:flex;flex-direction:column;background:rgba(255,255,255,.6)}
 .pg .rcd.ghost{border:0;background:none}
@@ -456,9 +474,27 @@ label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px;font-we
 .pg .rch .ph{width:56px;height:68px;border:1.5px solid #e9a23b;border-radius:5px;overflow:hidden;flex:none;background:#f6faf8}.pg .rch .ph img{width:100%;height:100%;object-fit:cover}
 .pg .rcd .bpt{margin:8px 0 8px}.pg .rcd .bpt span{font-size:13.5px}
 .pg .rcf{display:grid;grid-template-columns:1fr 1fr;gap:5px 16px;margin-bottom:10px;font-size:13px}.pg .rcf .w{grid-column:1/-1}.pg .rcf div{border-bottom:1px dotted #7d8c85;display:flex;gap:6px}.pg .rcf span{color:#4b5a53;flex:none}.pg .rcf b{font-weight:600;color:#0b3d2b}
-.pg table.rtab{margin-bottom:8px}.pg table.rtab th{font-size:10.8px;padding:4px 3px;text-align:center;line-height:1.25;vertical-align:middle}.pg table.rtab td{font-size:12.5px;padding:6px 6px;vertical-align:middle}.pg table.rtab td.c{text-align:center}.pg table.rtab td.m{text-align:center;font-weight:600;font-size:14px;background:#f3f8f5!important;color:#0b3d2b}
+.pg table.rtab{margin-bottom:8px}.pg table.rtab th{font-size:10.8px;padding:4px 3px;text-align:center;line-height:1.25;vertical-align:middle}.pg table.rtab td{font-size:12.5px;padding:var(--rp,6px) 6px;vertical-align:middle}.pg table.rtab td.c{text-align:center}.pg table.rtab td.m{text-align:center;white-space:nowrap;font-weight:600;font-size:14px;background:#f3f8f5!important;color:#0b3d2b}
 .pg .rres{font-size:12.5px;display:flex;flex-direction:column;gap:2px}.pg .rres span{font-size:10.2px;color:#5b6b63}
 .pg .rsg3{display:flex;gap:16px;margin-top:auto}.pg .rsg3 div{flex:1;border-top:1px solid #333;text-align:center;padding-top:3px;font-size:10.8px}
+.pg .ntc{height:519px;display:flex;flex-direction:column;overflow:hidden}
+.pg .ntc .blh img,.pg .ntc .blh .r{width:52px;height:52px}.pg .ntc .blh .n{font-size:21px}.pg .ntc .blh .a{font-size:11px;line-height:1.3}
+.pg .ntc .nrow{margin:7px 0 0;font-size:12px}.pg .ntc .bpt{margin:2px 0 4px}.pg .ntc .bpt.big span{font-size:17px;padding:1px 30px 3px}
+.pg .ntc .nsub{font-size:13.2px;margin:3px 0 5px}.pg .ntc .nbody{font-size:13.6px;line-height:1.68}.pg .ntc .nbody p{margin:0 0 5px}
+.pg .ntc .nsig{margin-top:auto}.pg .ntc .nsig div{width:230px;font-size:11.5px;line-height:1.4}
+.pg .nfee{display:grid;grid-template-columns:1fr 1fr;gap:3px 26px;font-size:12.2px;margin:6px 0 0;padding:7px 12px;border:1px solid #cfe0d6;border-radius:8px;background:#f5faf7}
+.pg .nfee>b{grid-column:1/-1;color:#0f6b45;font-size:12.5px}.pg .nfee div{display:flex;align-items:baseline;gap:6px;min-width:0}.pg .nfee div i{flex:1;border-bottom:1px dotted #9aa9a2;min-width:12px}.pg .nfee div b{color:#0b3d2b;white-space:nowrap}
+.pg .rr1{display:flex;flex-wrap:wrap;gap:2px 26px}.pg .rrem{display:flex;align-items:flex-end;gap:8px;font-size:11.5px;color:#4b5a53;margin:6px 0 0}.pg .rrem i{flex:1;border-bottom:1px dotted #7d8c85;height:14px}
+.pg .rcg.one{flex:1}
+.pg .rcg.one .rcd{padding:24px 32px 20px;border-width:2px;border-radius:16px}
+.pg .rcg.one .rch>img{width:86px;height:86px}.pg .rcg.one .rch .n{font-size:28px}.pg .rcg.one .rch .a{font-size:13px}
+.pg .rcg.one .rch .ph{width:84px;height:100px}
+.pg .rcg.one .bpt{margin:16px 0 16px}.pg .rcg.one .bpt span{font-size:17px;padding:3px 28px 5px}
+.pg .rcg.one .rcf{font-size:15px;gap:10px 26px;margin-bottom:18px}
+.pg .rcg.one table.rtab th{font-size:13px;padding:9px 4px}.pg .rcg.one table.rtab td{font-size:15px;padding:var(--rp,12.5px) 10px}.pg .rcg.one table.rtab td.m{font-size:18px}
+.pg .rcg.one .rres{font-size:15px;margin-top:8px;gap:4px}.pg .rcg.one .rres span{font-size:12.5px}
+.pg .rcg.one .rrem{font-size:13.5px;margin-top:14px}.pg .rcg.one .rrem i{height:20px}
+.pg .rcg.one .rsg3 div{font-size:13px;padding-top:5px}
 </style>
 
 <script>
@@ -964,7 +1000,7 @@ const exRate=(e,c)=>{const v=e.fees?.[ck(c)];return v!=null&&v!==""?+v:(examRate
 const exPayMap=e=>{const m={};allPays().forEach(p=>{if(p.examId===e.id)m[p.sid]=(m[p.sid]||0)+(+payItems(p).exam||0)});return m};
 const exPays=(e,sid)=>allPays().filter(p=>p.examId===e.id&&p.sid===sid).sort((a,b)=>(b.ts||0)-(a.ts||0));
 const feeSt=(rate,paid)=>!rate?["No fee","mu"]:paid>=rate?["Paid","ok"]:paid>0?["Part paid","wa"]:["Due","bd"];
-const exRateGroups=e=>{const out=[];(e.classes||[]).forEach(c=>{const r=exRate(e,c);if(!r)return;const l=out[out.length-1];if(l&&l.rate===r)l.names.push(clsBn(c));else out.push({rate:r,names:[clsBn(c)]})});return out};
+const exRateGroups=(e,only)=>{const out=[];(only||e.classes||[]).forEach(c=>{const r=exRate(e,c);if(!r)return;const l=out[out.length-1];if(l&&l.rate===r)l.names.push(clsBn(c));else out.push({rate:r,names:[clsBn(c)]})});out.forEach(g=>g.label=g.names.length>2?g.names[0]+" – "+g.names[g.names.length-1]:g.names.join(", "));return out};
 const seatNo=(e,s)=>((e.classes||[]).indexOf(s.cls)+1)*100+(+s.roll||0);
 /* results — average = total ÷ subjects (two papers of one subject count once), 33% pass in every paper, position by total */
 const GR=[[80,"A+"],[70,"A"],[60,"A-"],[50,"B"],[40,"C"],[33,"D"],[0,"F"]];
@@ -978,7 +1014,7 @@ function exRes(e,c,src){const subs=exSubs(e,c),gs=[...new Set(subs.map(b=>b.g))]
     if(byG)gs.forEach(g=>{const ps=subs.filter(b=>b.g===g);if(ps.some(b=>blank(mk[b.k])||mk[b.k]==="x"))return;if(ps.reduce((a,b)=>a+(+mk[b.k]),0)<ps.reduce((a,b)=>a+b.full,0)*pp)ps.forEach(b=>pf[b.k]=1)});
     const done=!!subs.length&&n===subs.length,fail=Object.keys(pf).length>0,avg=tot/nu;
     return {s,mk,pf,tot,n,num,done,fail,avg,grade:num?(fail?"F":done?grOf(avg):null):(done?"F":null)}});
-  const rk=rows.filter(r=>r.num).sort((a,b)=>b.tot-a.tot);rk.forEach((r,i)=>r.pos=i&&r.tot===rk[i-1].tot?rk[i-1].pos:i+1);
+  const F=r=>r.grade==="F"?1:0,rk=rows.filter(r=>r.done&&r.num).sort((a,b)=>F(a)-F(b)||b.tot-a.tot);rk.forEach((r,i)=>r.pos=i&&r.tot===rk[i-1].tot&&F(r)===F(rk[i-1])?rk[i-1].pos:i+1);
   return {subs,gs,nu,rows,full:subs.reduce((a,b)=>a+b.full,0)}}
 const exResFor=(e,c)=>exRes(e,c,U.mkFor===e.id?U.mk?.[ck(c)]:null);
 const exStats=e=>{const pm=exPayMap(e);let st=0,done=0,exp=0,got=0,paidN=0,feeN=0;(e.classes||[]).forEach(c=>{const r=exResFor(e,c),rate=exRate(e,c);r.rows.forEach(x=>{st++;if(x.done)done++;if(rate){feeN++;exp+=rate;const pd=pm[x.s.id]||0;got+=pd;if(pd>=rate)paidN++}})});return {st,done,exp,got,paidN,feeN}};
@@ -1019,8 +1055,8 @@ function exOverview(e){const st=exStats(e),pm=exPayMap(e);
     return `<tr><td><b>${esc(c)}</b><div class="mute small">${esc(clsBn(c))}</div></td><td>${r.rows.length}</td><td>${r.subs.length?r.subs.length+" papers":tg("No subjects","bd")}</td><td>${rate?tk(rate):"—"}</td><td>${rate?`${paid}/${r.rows.length}`:"—"}</td><td>${done}/${r.rows.length}</td><td>${done?`${pass} passed`:"—"}</td><td><div class="acts"><button class="btn ghost sm" data-a="ex-go" data-t="marks" data-c="${esc(c)}">${ic("edit",16)}Marks</button><button class="btn ghost sm" data-a="ex-go" data-t="results" data-c="${esc(c)}">${ic("award",16)}Results</button></div></td></tr>`});
   return `<div class="kg">${kpi("Students",nf(st.st),`${(e.classes||[]).length} classes in this exam`,"users","#2563eb")}${kpi("Exam fee collected",tk(st.got),`${st.paidN} of ${st.feeN} paid · ${tk(Math.max(0,st.exp-st.got))} due`,"wallet","#0f7a4f")}${kpi("Marks complete",`${st.done}/${st.st}`,`${st.st?Math.round(st.done/st.st*100):0}% of students`,"edit","#7c3aed")}${kpi("Routine",`${(e.routine||[]).length} days`,e.time||"Time not set","calc","#d97706")}</div>`+
   panel("Classes in this exam","Exam fee, marks and results of each class",table([["Class"],["Students"],["Subjects"],["Exam fee"],["Fee paid"],["Marks done"],["Result"],[""]],rows,"No classes — press Edit exam and tick the classes"))+
-  `<div class="g2">${panel("Exam notice · নোটিশ","Printed in Bangla for the notice board",`<textarea id="exNotice" style="min-height:230px" aria-label="Notice text">${esc(exNoticeText(e))}</textarea><div class="row" style="margin-top:10px"><button class="btn sm" data-a="ex-notice-save">${ic("check",16)}Save notice</button>${e.notice?`<button class="btn ghost sm" data-a="ex-notice-reset">Use automatic text</button>`:`<span class="mute small">Automatic text — follows the exam dates</span>`}<span class="sp"></span>${P("exNotice","Print notice","ghost sm",xd(e))}</div>`)}
-  ${panel("Print","Every paper is A4, in Bangla like your current papers",`<div class="xpr">${[["exNotice","Exam notice","note"],["exRoutine","Exam routine","calc"],["admit","Admit cards","id"],["exFeeDue","Exam fee due list","wallet"],["tabSheet","Result sheet","table"],["resCards","Result cards","award"],["exMerit","Merit list","award"]].map(([d,l,i])=>`<button class="btn ghost" data-a="print" data-doc="${d}"${xd(e)}>${ic(i,18)}<span>${l}</span></button>`).join("")}</div>
+  `<div class="g2">${panel("Exam notice · নোটিশ","Printed in Bangla for the notice board",`<textarea id="exNotice" style="min-height:230px" aria-label="Notice text">${esc(exNoticeText(e))}</textarea><div class="row" style="margin-top:10px"><button class="btn sm" data-a="ex-notice-save">${ic("check",16)}Save notice</button>${e.notice?`<button class="btn ghost sm" data-a="ex-notice-reset">Use automatic text</button>`:`<span class="mute small">Automatic text — follows the exam dates</span>`}<span class="sp"></span>${P("exNotice","Print — 2 per A4","ghost sm",xd(e))}${P("exNotice","Notice board — full A4","ghost sm",xd(e)+' data-size="full"')}</div>`)}
+  ${panel("Print","Every paper is A4, in Bangla like your current papers",`<div class="xpr">${[["exNotice","Notice — 2 per A4","note"],["exNotice","Notice board — A4","note",' data-size="full"'],["exRoutine","Exam routine","calc"],["admit","Admit cards — 4 per A4","id"],["exFeeDue","Exam fee due list","wallet"],["tabSheet","Result sheet","table"],["resCards","Result cards — 2 per A4","award"],["exMerit","Merit list","award"]].map(([d,l,i,x])=>`<button class="btn ghost" data-a="print" data-doc="${d}"${xd(e)}${x||""}>${ic(i,18)}<span>${l}</span></button>`).join("")}</div>
   <div class="row" style="margin-top:18px"><span class="sp"></span><button class="btn red sm" data-a="ex-del" data-id="${esc(e.id)}">${ic("trash",16)}Delete exam</button></div>`)}</div>`}
 const rtRow=e=>{const last=U.rt[U.rt.length-1]?.d;let d=last?addDays(last,1):(e.start||"");if(d&&wday(d)===5)d=addDays(d,1);U.rt.push({d,s:{}})};
 function exRoutine(e){const cl=e.classes||[];if(!U.rt||U.rtFor!==e.id){U.rt=structuredClone(e.routine||[]);U.rtFor=e.id;U.rtDirty=false}const rows=U.rt;
@@ -1038,7 +1074,7 @@ function exFee(e){const c=exCl(e),pm=exPayMap(e),rate=exRate(e,c),list=act().fil
     B("ex-fees","Edit exam fees","edit","ghost sm")+P("exFeeDue","Print due list","ghost sm",xd(e,c)))}
 function exAdmit(e){const pm=exPayMap(e),cl=e.classes||[],ac=cl.includes(U.exAC)?U.exAC:"",ok=s=>{const r=exRate(e,s.cls);return !r||(pm[s.id]||0)>=r};
   const show=act().filter(s=>cl.includes(s.cls)&&(!ac||s.cls===ac)&&(!U.exPaid||ok(s))).sort(byRoll);
-  return panel("Admit cards · প্রবেশপত্র",`${show.length} cards · 3 on each A4 page · photo, roll and seat number`,`<div class="fb"><select id="exAC" aria-label="Class" style="max-width:260px">${opt(cl,ac,"All classes")}</select><label class="tgl"><input type="checkbox" id="exPaid"${U.exPaid?" checked":""}>Only students who have paid the exam fee</label></div>`+
+  return panel("Admit cards · প্রবেশপত্র",`${show.length} cards · 4 on each A4 page · photo, roll and seat number`,`<div class="fb"><select id="exAC" aria-label="Class" style="max-width:260px">${opt(cl,ac,"All classes")}</select><label class="tgl"><input type="checkbox" id="exPaid"${U.exPaid?" checked":""}>Only students who have paid the exam fee</label></div>`+
     table([["Seat no."],["Roll"],["Student"],["Class"],["Exam fee"]],show.map(s=>{const [l,k]=feeSt(exRate(e,s.cls),pm[s.id]||0);return `<tr><td><b>${seatNo(e,s)}</b></td><td>${esc(s.roll||"—")}</td><td>${pc(s.name,s.nameBn||s.sidNo,s.id)}</td><td>${esc(s.cls)}</td><td>${tg(l,k)}</td></tr>`}),U.exPaid?"Nobody here has paid the exam fee yet":"No students"),
     P("admit","Print admit cards","gold sm",`${xd(e,ac)} data-paid="${U.exPaid?1:""}"`))+
   panel("Rules printed on the card · পরীক্ষার নিয়মাবলী","One rule on each line",`<textarea id="exRules" style="min-height:120px" aria-label="Rules">${esc(e.rules??cfg().admitRules??"")}</textarea><div class="row" style="margin-top:10px"><button class="btn sm" data-a="ex-rules-save">${ic("check",16)}Save rules</button><span class="mute small">Seat no. = class number × 100 + roll, so no two students share a seat number.</span></div>`)}
@@ -1138,7 +1174,7 @@ R.accounts=()=>{
   const ms=yrMonths().map(([k])=>k),mx=Math.max(1,...ms.flatMap(k=>[income(k),expense(k)]));
   return banner("chart","Finance","Income & Expenses",ymL(ym),P("statement","Print statement")+B("add-in","Income","up","w")+B("add-out","Expense","down","gold"))+
   `<div class="fb" style="max-width:260px"><input type="month" id="accMo" value="${ym}" aria-label="Month"></div>
-  <div class="kg">${kpi("Total income",tk(inT),`Student fees ${tk(feeT)}`,"up","#0f7a4f")}${kpi("Total expenses",tk(outT),`${Object.keys(cats).length} categories`,"down","#dc2626")}${kpi(inT-outT<0?"Deficit":"Surplus",tk(inT-outT),"Income minus expenses","chart",inT-outT<0?"#dc2626":"#2563eb")}</div>
+  <div class="kg">${kpi("Total income",tk(inT),`Student fees ${tk(feeT)}`,"up","#0f7a4f")}${kpi("Total expenses",tk(outT),`${Object.keys(cats).length} categories`,"down","#dc2626")}${kpi(inT-outT<0?"Deficit":"Surplus",tk(Math.abs(inT-outT)),"Income minus expenses","chart",inT-outT<0?"#dc2626":"#2563eb")}</div>
   <div class="g2">${panel("Expenses by category",ymL(ym),Object.keys(cats).length?hbars(Object.entries(cats).sort((a,b)=>b[1]-a[1]),"#d98a1c",v=>tk(v)):`<div class="empty">No expenses this month</div>`)}
   ${panel("Income vs expenses — "+S.yr,"Green is income, gold is expense",`<div class="cc" style="--n:12">${ms.map(k=>`<div title="${ymL(k)}: income ${tk(income(k))}, expense ${tk(expense(k))}"><div style="display:flex;gap:3px;flex:1;width:100%;justify-content:center;align-items:flex-end"><div class="tr" style="height:100%;width:45%"><i style="height:${income(k)/mx*100}%"></i></div><div class="tr g" style="height:100%;width:45%"><i style="height:${expense(k)/mx*100}%"></i></div></div><span>${ymS(k)}</span></div>`).join("")}</div>`)}</div>`+
   panel("Transactions",`${rows.length} entries`,table([["Date"],["Category"],["Details"],["Income",1],["Expense",1],[""]],[...rows].reverse().map(r=>`<tr><td>${fd(r.date)}</td><td>${esc(r.cat)}</td><td>${esc(r.note)}</td><td class="r">${r.type==="in"?`<b style="color:#16a34a">${tk(r.amt)}</b>`:""}</td><td class="r">${r.type==="out"?`<b style="color:#dc2626">${tk(r.amt)}</b>`:""}</td><td>${r.fee?"":`<button class="btn red sm" data-a="del-led" data-mo="${esc(r.mo)}" data-id="${esc(r.id)}" aria-label="Delete">${ic("trash",16)}</button>`}</td></tr>`),"No transactions this month"),"","",true);
@@ -1155,7 +1191,7 @@ R.reports=()=>{
   ${card("admForm","file","#0d9488","Admission application form","Bilingual A4 form — blank to hand out, or filled for a student",`<select data-p="sid" aria-label="Student">${opt(stOpts,"","Blank form")}</select>`)}
   ${card("merit","award","#d97706","Admission merit list","Applicants ranked by admission test marks")}
   ${card("profile","id","#2563eb","Student profiles","Full admission record, one student per page",cs("cls")+`<select data-p="sid" aria-label="Student">${opt(stOpts,"","All students in class")}</select>`)}
-  ${card("idcards","id","#7c3aed","Student ID cards","8 cards per A4 sheet, with photos",cs("cls"))}
+  ${card("idcards","id","#7c3aed","Student ID cards","10 cards per A4 sheet, standard card size, with photos",cs("cls"))}
   ${card("guardians","home","#0d9488","Guardian contacts","Parents and phone numbers for each family",cs("cls"))}
   ${card("staffList","users","#db2777","Teachers & staff list","Designations, contacts and salaries")}</div>
   <div class="st"><h2>Attendance & academics</h2></div><div class="cards" style="margin-bottom:26px">
@@ -1164,12 +1200,12 @@ R.reports=()=>{
   ${card("hifz","book","#d97706","Hifz progress report","Para progress and lesson record",`<select data-p="sid" aria-label="Student">${opt(hz,"",hz.length?"":"No hifz students")}</select>`)}
 </div>
   <div class="st"><h2>Exams & results</h2></div><div class="cards" style="margin-bottom:26px">
-  ${card("exNotice","note","#0d9488","Exam notice","Bangla notice with the dates and exam fees",xs)}
+  ${card("exNotice","note","#0d9488","Exam notice","Bangla notice with the dates and exam fees",xs+`<select data-p="size" aria-label="Size">${opt([["half","2 copies per A4 (for guardians)"],["full","Full A4 (notice board)"]],"half")}</select>`)}
   ${card("exRoutine","calc","#2563eb","Exam routine","Date-wise routine of every class",xs)}
-  ${card("admit","id","#7c3aed","Admit cards","3 on each A4 page, with photo, roll and seat number",xs+cs("cls"))}
+  ${card("admit","id","#7c3aed","Admit cards","4 on each A4 page, with photo, roll and seat number",xs+cs("cls"))}
   ${card("exFeeDue","wallet","#dc2626","Exam fee due list","Students who still owe the exam fee",xs+cs("cls"))}
   ${card("tabSheet","table","#0f7a4f","Result sheet","Marks, total, average, grade and position of a class",xs+cs("cls"))}
-  ${card("resCards","award","#db2777","Result cards","2 on each A4 landscape page, one for every student",xs+cs("cls"))}
+  ${card("resCards","award","#db2777","Result cards","Whole class: 2 per A4 landscape · one student: full A4 (from Results)",xs+cs("cls"))}
   ${card("exMerit","award","#d97706","Merit list","Best results of each class",xs+cs("cls")+`<select data-p="top" aria-label="How many">${opt([["3","Top 3"],["5","Top 5"],["10","Top 10"],["all","Everyone who passed"]],"3")}</select>`)}</div>
   <div class="st"><h2>Finance</h2></div><div class="cards">
   ${card("feeMonth","wallet","#0f7a4f","Monthly fee report","Paid and unpaid monthly fees by student",mo("mo")+cs("cls"))}
@@ -1202,7 +1238,7 @@ const H=h=>({h});
 let BUILT=null;
 function build(doc){
   const land=!!doc.land,W=land?1123:794,Ht=land?794:1123,pz=$("#pz");pz.innerHTML="";const pages=[];
-  const mk=inner=>{const pg=document.createElement("div");pg.className="pg"+(doc.bnp?" bnp":"");pg.style.width=W+"px";pg.style.height=Ht+"px";pg.innerHTML=`<img class="wm" src="${LOGO}" alt="">`+inner;pz.append(pg);pages.push(pg);return pg};
+  const mk=inner=>{const pg=document.createElement("div");pg.className="pg"+(doc.bnp?" bnp":"");pg.style.width=W+"px";pg.style.height=Ht+"px";if(doc.pad)pg.style.padding=doc.pad;pg.innerHTML=`<img class="wm" src="${LOGO}" alt="">`+inner;pz.append(pg);pages.push(pg);return pg};
   if(doc.raw)doc.raw.forEach(mk);
   else{let body;const np=bare=>{const first=!pages.length;body=mk((first?(doc.head??(LH()+PT(doc.title,doc.meta))):bare?"":(doc.mhd||`<div class="mhd"><img src="${LOGO}" alt=""><b>${esc(cfg().name)}</b><span>${esc(doc.title)} — continued</span></div>`))+`<div class="pb"></div>`+(doc.foot||PF())).querySelector(".pb")};
     const fits=()=>body.scrollHeight<=body.clientHeight+1;np();
@@ -1253,7 +1289,7 @@ const PRINT={family:printFamily};
 const stamp=()=>`Session ${S.yr} · Printed ${fd(today())}`;
 PRINT.students=p=>{const cls=p.cls??U.cls,list=act().filter(s=>!cls||s.cls===cls).sort(byRoll);
   return {title:"Student List",file:`Student-List-${cls||"All-Classes"}`,meta:`${esc(cls||"All classes")} · ${list.length} active students · ${stamp()}`,
-  blocks:[T([["#","4%","center"],["Student ID","12%"],["Roll","5%","center"],["Name","20%"],["Class","9%"],["Father's name","18%"],["Contact","12%"],["Admitted","11%"],["Monthly fee","9%","right"]],list.map((s,i)=>[i+1,esc(s.sidNo),esc(s.roll||""),`<b>${esc(s.name)}</b>`,esc(s.cls),esc(s.father),esc(s.phone),fd(s.admDate),tk(s.fee)]),["","","","","","","","Total",tk(list.reduce((a,s)=>a+(+s.fee||0),0))])],sign:["Prepared by","Principal"]}};
+  blocks:[T([["#","4%","center"],["Student ID","14%"],["Roll","5%","center"],["Name","20%"],["Class","9%"],["Father's name","16%"],["Contact","12%"],["Admitted","11%"],["Monthly fee","9%","right"]],list.map((s,i)=>[i+1,`<span style="white-space:nowrap">${esc(s.sidNo)}</span>`,esc(s.roll||""),`<b>${esc(s.name)}</b>`,esc(s.cls),esc(s.father),esc(s.phone),fd(s.admDate),tk(s.fee)]),["","","","","","","","Total",tk(list.reduce((a,s)=>a+(+s.fee||0),0))])],sign:["Prepared by","Principal"]}};
 const profilePage=s=>{const due=dueM(s),ph=S.photos[s.id],ym=curYM(),c={P:0,A:0,L:0,E:0};Object.values(S.att).forEach(a=>{const v=a.rec?.[s.id];if(v&&a.date.startsWith(ym))c[v]++});const t=c.P+c.A+c.L+c.E;
   return LH()+PT("Student Profile",`${esc(s.sidNo||"")} · ${stamp()}`)+`<div style="display:flex;gap:20px;align-items:flex-start"><div style="flex:1"><div class="psec" style="margin-top:0">Student information</div>${pkv([["Full name",s.name],["Student ID",s.sidNo],["Class",s.cls],["Roll no.",s.roll],["Gender",s.gender],["Date of birth",fd(s.dob)],["Birth reg. no.",s.birthReg],["Blood group",s.blood],["Admission date",fd(s.admDate)],["Residential",s.resid],["Previous institution",s.prevInst],["Status",s.status==="left"?"Left":"Active"]])}</div><div class="pph">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(s.name))}</div></div>
   <div class="psec">Guardian information</div><div style="display:flex;gap:14px;align-items:flex-start"><div style="flex:1">${pkv([["Father's name",s.father],["Father's phone",s.fatherPhone],["Father's occupation",s.fatherOcc],["Father's NID",s.fatherNid],["Mother's name",s.mother],["Mother's phone",s.motherPhone],["Mother's occupation",s.motherOcc],["Primary contact",s.phone],["Local guardian",s.lgName],["Relation / phone",[s.lgRel,s.lgPhone].filter(Boolean).join(" · ")]])}</div>${[["Father",s.id+"_f"],["Mother",s.id+"_m"]].map(([l,k])=>`<div style="text-align:center"><div class="pph" style="width:74px;height:89px;font-size:11px">${isImg(S.photos[k])?`<img src="${S.photos[k]}" alt="">`:"Photo"}</div><div style="font-size:9.5px;color:#5b6b63;margin-top:3px">${l}</div></div>`).join("")}</div>
@@ -1264,8 +1300,8 @@ const profilePage=s=>{const due=dueM(s),ph=S.photos[s.id],ym=curYM(),c={P:0,A:0,
 PRINT.profile=async p=>{const list=p.sid?[stu(p.sid)].filter(Boolean):act().filter(s=>!(p.cls??"")||s.cls===p.cls).sort(byRoll);if(!list.length)throw {msg:"No students to print."};await loadPhotos(list.flatMap(s=>[s.id,s.id+"_f",s.id+"_m"]));
   return {title:list.length===1?"Student Profile — "+list[0].name:"Student Profiles",file:list.length===1?"Profile-"+list[0].name:"Student-Profiles-"+(p.cls||"All"),raw:list.map(profilePage)}};
 PRINT.idcards=async p=>{const list=act().filter(s=>!p.cls||s.cls===p.cls).sort(byRoll);if(!list.length)throw {msg:"No students to print."};await loadPhotos(list.map(s=>s.id));const c=cfg(),pages=[];
-  for(let i=0;i<list.length;i+=8)pages.push(PT("Student ID Cards",`${esc(p.cls||"All classes")} · Session ${S.yr} · cut along the card edges`)+`<div class="idg">${list.slice(i,i+8).map(s=>{const ph=S.photos[s.id];return `<div class="idc"><div class="idh"><img src="${LOGO}" alt=""><div><b>${esc(c.name)}</b><small>STUDENT IDENTITY CARD</small></div></div><div class="idb"><div class="idp">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(s.name))}</div><div class="idi"><div class="nm">${esc(s.name)}</div><div><span>ID:</span> <b>${esc(s.sidNo||"—")}</b></div><div><span>Class:</span> ${esc(s.cls)} · <span>Roll:</span> ${esc(s.roll||"—")}</div><div><span>Blood:</span> ${esc(s.blood||"—")}</div><div><span>Guardian:</span> ${esc(s.phone||"—")}</div></div></div><div class="idf"><span>Valid for session ${S.yr}</span><span>Principal's signature</span></div></div>`}).join("")}</div>`+PF());
-  return {title:"Student ID Cards",file:"ID-Cards-"+(p.cls||"All"),raw:pages}};
+  for(let i=0;i<list.length;i+=10)pages.push(`<div class="idg">${list.slice(i,i+10).map(s=>{const ph=S.photos[s.id];return `<div class="idc"><div class="idh"><img src="${LOGO}" alt=""><div><b>${esc(c.name)}</b><small>STUDENT IDENTITY CARD</small></div></div><div class="idb"><div class="idp">${isImg(ph)?`<img src="${ph}" alt="">`:esc(ini(s.name))}</div><div class="idi"><div class="nm">${esc(s.name)}</div>${s.nameBn?`<div class="nb">${esc(s.nameBn)}</div>`:""}<div><span>ID:</span> <b>${esc(s.sidNo||"—")}</b></div><div><span>Class:</span> ${esc(s.cls)} · <span>Roll:</span> ${esc(s.roll||"—")}</div><div><span>Blood:</span> ${esc(s.blood||"—")}</div><div><span>Guardian:</span> ${esc(s.phone||"—")}</div></div></div><div class="idf"><span>Valid for session ${S.yr}</span><span>Principal's signature</span></div></div>`}).join("")}</div>`+PF());
+  return {title:"Student ID Cards",pad:"18px 42px 12px",file:"ID-Cards-"+(p.cls||"All"),raw:pages}};
 PRINT.guardians=p=>{const cls=p.cls??U.gcls,gs=guardians(cls);return {title:"Guardian Contact List",file:"Guardians-"+(cls||"All"),meta:`${esc(cls||"All classes")} · ${gs.length} families · ${stamp()}`,
   blocks:[T([["#","4%","center"],["Guardian (father)","19%"],["Primary contact","13%"],["Mother","17%"],["Children","24%"],["Address","23%"]],gs.map((g,i)=>[i+1,`<b>${esc(g.father||"—")}</b>${g.occ?`<br><span style="color:#6b7a73">${esc(g.occ)}</span>`:""}`,esc(g.phone),`${esc(g.mother||"—")}${g.motherPhone?"<br>"+esc(g.motherPhone):""}`,g.kids.map(k=>`${esc(k.name)} (${esc(k.cls)})`).join("<br>"),esc(g.address||"")]))]}};
 PRINT.staffList=()=>{const list=S.staff.filter(t=>t.status!=="left").sort(byName);return {title:"Teachers & Staff List",file:"Staff-List",meta:`${list.length} active staff · ${stamp()}`,
@@ -1314,7 +1350,7 @@ PRINT.salary=p=>{const mo=p.mo||U.salMo;if(mo.slice(0,4)!=String(S.yr))throw {ms
   return {title:"Salary Sheet",file:"Salary-Sheet-"+mo,meta:`${ymL(mo)} · ${list.length} staff · Paid ${tk(tp)} of ${tk(ts)}`,blocks:[T([["#","4%","center"],["Staff member","22%"],["Designation","15%"],["Salary","11%","right"],["Paid","11%","right"],["Due","10%","right"],["Paid on","11%"],["Signature","16%"]],rows,["","","Total",tk(ts),tk(tp),tk(Math.max(0,ts-tp)),"",""])],sign:["Accountant","Principal"]}};
 PRINT.statement=p=>{const mo=p.mo||U.accMo;if(mo.slice(0,4)!=String(S.yr))throw {msg:`Switch the session to ${mo.slice(0,4)} in the sidebar first, then print.`};const rows=stmt(mo),ins=rows.filter(r=>r.type==="in"),outs=rows.filter(r=>r.type==="out"),si=ins.reduce((a,r)=>a+r.amt,0),so=outs.reduce((a,r)=>a+r.amt,0);
   const cols=[["#","5%","center"],["Date","13%"],["Category","20%"],["Details","46%"],["Amount","16%","right"]],m=(r,i)=>[i+1,fd(r.date),esc(r.cat),esc(r.note||""),tk(r.amt)];
-  return {title:"Income & Expense Statement",file:"Statement-"+mo,meta:ymL(mo),blocks:[H(`<div class="pbox"><div><span>Total income</span><b>${tk(si)}</b></div><div><span>Total expenses</span><b>${tk(so)}</b></div><div><span>${si-so<0?"Deficit":"Surplus"}</span><b>${tk(si-so)}</b></div></div><div class="psec">Income</div>`),T(cols,ins.map(m),["","","","Total income",tk(si)]),H(`<div class="psec">Expenses</div>`),T(cols,outs.map(m),["","","","Total expenses",tk(so)])],sign:["Accountant","Principal"]}};
+  return {title:"Income & Expense Statement",file:"Statement-"+mo,meta:ymL(mo),blocks:[H(`<div class="pbox"><div><span>Total income</span><b>${tk(si)}</b></div><div><span>Total expenses</span><b>${tk(so)}</b></div><div><span>${si-so<0?"Deficit":"Surplus"}</span><b>${tk(Math.abs(si-so))}</b></div></div><div class="psec">Income</div>`),T(cols,ins.map(m),["","","","Total income",tk(si)]),H(`<div class="psec">Expenses</div>`),T(cols,outs.map(m),["","","","Total expenses",tk(so)])],sign:["Accountant","Principal"]}};
 PRINT.hifz=async p=>{const s=stu(p.sid||U.hz);if(!s)throw {msg:"Choose a hifz student first."};let logs=[];if(S.db){const q=await S.db.collection("hifz").where("sid","==",s.id).get();logs=q.docs.flatMap(d=>Object.values(d.data().logs||{})).sort((a,b)=>(b.date||"").localeCompare(a.date||""))}
   const pd=+s.paraDone||0,cp=+s.curPara||1;
   return {title:"Hifz Progress Report",file:"Hifz-Report-"+s.name,meta:`${esc(s.name)} · ${esc(s.sidNo||"")} · ${esc(s.cls)} · Printed ${fd(today())}`,blocks:[H(`<div class="pbox" style="--n:4"><div><span>Paras completed</span><b>${pd} / 30</b></div><div><span>Current para</span><b>${cp}</b></div><div><span>Lessons recorded</span><b>${logs.length}</b></div><div><span>Progress</span><b>${Math.round(pd/30*100)}%</b></div></div><div class="pgr">${Array.from({length:30},(_,i)=>`<div class="${i<pd?"d":i+1===cp?"c":""}">${i+1}</div>`).join("")}</div><div class="psec">Lesson record</div>`),
@@ -1334,26 +1370,27 @@ const bsig=a=>`<div class="sig bsg${a.length===1?" one":""}">${a.map(x=>`<div>${
 const mohSig=()=>{const c=cfg();return `${c.principalBn?esc(c.principalBn)+"<br>":""}মোহতামিম`};
 const exArgs=p=>{const e=(p.exam&&S.exams.find(x=>x.id===p.exam&&x.term))||curEx()||curExam();if(!e)throw {msg:"Create an exam first — Exams & Results → New exam."};return e};
 const exClsList=(e,cls)=>(e.classes||[]).filter(c=>!cls||c===cls);
-PRINT.exNotice=p=>{const e=exArgs(p),c=cfg(),rg=exRateGroups(e),live=$("#exNotice"),txt=live&&U.exam===e.id?live.value:exNoticeText(e);
-  return {bnp:true,title:"Exam Notice — "+exEn(e),file:"Exam-Notice-"+exEn(e),raw:[BLH()+`<div class="nrow"><span>স্মারক নংঃ ……………</span><span>তারিখঃ ${bnDate(today())}</span></div><div class="bpt big"><span>নোটিশ</span></div><div class="nsub">বিষয়ঃ ${esc(exBn(e))} প্রসঙ্গে।</div>
-  <div class="nbody">${txt.split(/\n+/).filter(x=>x.trim()).map(x=>`<p>${esc(x.trim())}</p>`).join("")}</div>
-  ${rg.length?`<div class="psec bn">পরীক্ষার ফি</div><table class="bt"><colgroup><col style="width:12%"><col><col style="width:26%"></colgroup><thead><tr><th style="text-align:center">ক্রমিক</th><th>শ্রেণি</th><th style="text-align:right">ফি (টাকা)</th></tr></thead><tbody>${rg.map((g,i)=>`<tr><td style="text-align:center">${bnN(i+1)}</td><td>${g.names.map(esc).join(", ")}</td><td style="text-align:right">${bnN(g.rate)}/-</td></tr>`).join("")}</tbody></table>`:""}
-  <div class="nsig"><div>${mohSig()}<br>${esc(c.nameBn||c.name)}</div></div><div style="flex:1"></div>`+BPF()]}};
+PRINT.exNotice=p=>{const e=exArgs(p),c=cfg(),rg=exRateGroups(e),live=$("#exNotice"),txt=live&&U.exam===e.id?live.value:exNoticeText(e),paras=txt.split(/\n+/).map(x=>x.trim()).filter(Boolean),full=p.size==="full"||txt.length>1100;
+  const top=`<div class="nrow"><span>স্মারক নংঃ ……………</span><span>তারিখঃ ${bnDate(today())}</span></div><div class="bpt big"><span>নোটিশ</span></div><div class="nsub">বিষয়ঃ ${esc(exBn(e))} প্রসঙ্গে।</div><div class="nbody">${paras.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`,sig=`<div class="nsig"><div>${mohSig()}<br>${esc(c.nameBn||c.name)}</div></div>`;
+  if(full)return {bnp:true,title:"Exam Notice — "+exEn(e),file:"Exam-Notice-"+exEn(e),raw:[BLH()+top+(rg.length?`<div class="psec bn">পরীক্ষার ফি</div><table class="bt"><colgroup><col style="width:12%"><col><col style="width:26%"></colgroup><thead><tr><th style="text-align:center">ক্রমিক</th><th>শ্রেণি</th><th style="text-align:right">ফি (টাকা)</th></tr></thead><tbody>${rg.map((g,i)=>`<tr><td style="text-align:center">${bnN(i+1)}</td><td>${esc(g.label)}</td><td style="text-align:right">${bnN(g.rate)}/-</td></tr>`).join("")}</tbody></table>`:"")+sig+`<div style="flex:1"></div>`+BPF()]};
+  const one=`<div class="ntc">${BLH()+top}${rg.length?`<div class="nfee"><b>পরীক্ষার ফি</b>${rg.map(g=>`<div><span>${esc(g.label)}</span><i></i><b>${bnN(g.rate)}/-</b></div>`).join("")}</div>`:""}${sig}</div>`;
+  return {bnp:true,pad:"20px 34px 16px",title:"Exam Notice — "+exEn(e)+" · 2 copies per A4",file:"Exam-Notice-2-per-A4-"+exEn(e),raw:[one+`<div class="cut"><i></i>✂ কেটে নিন<i></i></div>`+one]}};
 PRINT.exRoutine=p=>{const e=exArgs(p),cl=e.classes||[],rows=(U.rtFor===e.id&&U.rt?U.rt:e.routine||[]).filter(r=>r.d).sort((a,b)=>a.d.localeCompare(b.d));if(!rows.length)throw {msg:"The routine is empty — open the exam → Routine and add the exam days."};
   const used=cl.filter(c=>rows.some(r=>r.s?.[ck(c)])),per=used.length>8?7:Math.max(1,used.length),land=used.length>4,rg=exRateGroups(e),bl=[H(BLH(esc(bnOf(exB(e)))+" রুটিন – "+bnN(e.yr)+" ইং",e.time?"সময়ঃ "+esc(e.time):""))];
   if(!used.length)throw {msg:"No subjects in the routine yet — fill them in the Routine tab."};
-  for(let i=0;i<used.length;i+=per){const ch=used.slice(i,i+per),w=((land?78:72)/ch.length).toFixed(2);
-    bl.push(T([["তারিখ",(land?13:16)+"%","center"],["বার",(land?9:12)+"%","center"],...ch.map(c=>[esc(clsBn(c)),w+"%","center"])],rows.filter(r=>ch.some(c=>r.s?.[ck(c)])).map(r=>[bnN(r.d.slice(8,10)+"/"+r.d.slice(5,7)+"/"+r.d.slice(0,4)),BNDAY[wday(r.d)],...ch.map(c=>esc(r.s?.[ck(c)]||"—"))]),null,"bt rtb"))}
-  bl.push(H(`<div class="rnotes">${rg.length?`<p><b>পরীক্ষার ফিঃ</b> ${rg.map(g=>`${g.names.map(esc).join(", ")} — ${bnN(g.rate)}/- টাকা`).join("; ")}।${e.feeDue?` পরীক্ষার ফি ${bnDate(e.feeDue)} তারিখের মধ্যে পরিশোধ করতে হবে।`:""}</p>`:""}<p><b>বিঃদ্রঃ</b> পরীক্ষার সুবিধার্থে পরীক্ষার সময়সূচী পরিবর্তন করা যেতে পারে।</p></div>`+bsig([mohSig()])));
+  const own=used.length>per&&rows.length>7,note=ch=>rtNote(e,exRateGroups(e,ch));for(let i=0;i<used.length;i+=per){const ch=used.slice(i,i+per),w=((land?78:72)/ch.length).toFixed(2);if(own&&i)bl.push({pb:true},bl[0]);
+    bl.push(T([["তারিখ",(land?13:16)+"%","center"],["বার",(land?9:12)+"%","center"],...ch.map(c=>[esc(clsBn(c)),w+"%","center"])],rows.filter(r=>ch.some(c=>r.s?.[ck(c)])).map(r=>[bnN(r.d.slice(8,10)+"/"+r.d.slice(5,7)+"/"+r.d.slice(0,4)),BNDAY[wday(r.d)],...ch.map(c=>esc(r.s?.[ck(c)]||"—"))]),null,"bt rtb"));if(own)bl.push(note(ch))}
+  if(!own)bl.push(note(used));
   return {bnp:true,land,head:"",mhd:BMH("পরীক্ষার রুটিন"),foot:BPF(),title:"Exam Routine — "+exEn(e),file:"Exam-Routine-"+exEn(e),blocks:bl}};
+const rtNote=(e,rg)=>H(`<div class="rnotes">${rg.length?`<p><b>পরীক্ষার ফিঃ</b> ${rg.map(g=>`${esc(g.label)} — ${bnN(g.rate)}/- টাকা`).join("; ")}।${e.feeDue?` পরীক্ষার ফি ${bnDate(e.feeDue)} তারিখের মধ্যে পরিশোধ করতে হবে।`:""}</p>`:""}<p><b>বিঃদ্রঃ</b> পরীক্ষার সুবিধার্থে পরীক্ষার সময়সূচী পরিবর্তন করা যেতে পারে।</p></div>`+bsig([mohSig()]));
 PRINT.admit=async p=>{const e=exArgs(p),pm=exPayMap(e),cl=e.classes||[],c=cfg();let list=act().filter(s=>cl.includes(s.cls)&&(!p.cls||s.cls===p.cls)&&(!p.sid||s.id===p.sid)).sort(byRoll);
   if(p.paid)list=list.filter(s=>{const r=exRate(e,s.cls);return !r||(pm[s.id]||0)>=r});if(!list.length)throw {msg:p.paid?"Nobody in this selection has paid the exam fee yet.":"No students to print."};await loadPhotos(list.map(s=>s.id));
   const rules=String(e.rules??c.admitRules??"").split("\n").map(x=>x.trim().replace(/^[০-৯\d]+\s*[।.)]\s*/,"")).filter(Boolean);
   const card=s=>{const ph=S.photos[s.id];return `<div class="adm"><div class="adh"><img class="lg" src="${LOGO}" alt=""><div class="t"><div class="n">${esc(c.nameBn||c.name)}</div><div class="e">${esc(exBn(e))}</div><div class="ac">প্রবেশপত্র · Admit Card</div></div><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:"ছবি"}</div></div>
   <table class="adt"><colgroup><col><col style="width:34%"></colgroup><tr><td><span>শিক্ষার্থীর নামঃ</span> <b>${esc(s.nameBn||s.name)}</b></td><td><span>রোলঃ</span> <b>${bnRoll(s.roll)||"—"}</b></td></tr><tr><td><span>শ্রেণিঃ</span> <b>${esc(clsBn(s.cls))}</b></td><td><span>সীট নংঃ</span> <b>${bnN(seatNo(e,s))}</b></td></tr></table>
-  ${rules.length?`<div class="adr"><b>পরীক্ষার নিয়মাবলীঃ</b>${rules.map((r,i)=>`<div>${bnN(i+1)}। ${esc(r)}</div>`).join("")}</div>`:""}<div class="ads"><span>মোহতামিমের স্বাক্ষর</span></div></div>`};
-  const pages=[];for(let i=0;i<list.length;i+=3)pages.push(`<div class="admg">${list.slice(i,i+3).map(card).join(`<div class="cut"><i></i>✂<i></i></div>`)}</div>`);
-  return {bnp:true,title:"Admit Cards — "+exEn(e),file:"Admit-Cards-"+(p.cls||"All")+"-"+exEn(e),raw:pages}};
+  <div class="adf">${rules.length?`<div class="adr"><b>পরীক্ষার নিয়মাবলীঃ</b>${rules.map((r,i)=>`<div>${bnN(i+1)}। ${esc(r)}</div>`).join("")}</div>`:"<div></div>"}<div class="ads"><span>মোহতামিমের স্বাক্ষর</span></div></div></div>`};
+  const pages=[];for(let i=0;i<list.length;i+=4)pages.push(`<div class="admg">${list.slice(i,i+4).map(card).join(`<div class="cut"><i></i>✂<i></i></div>`)}</div>`);
+  return {bnp:true,pad:"20px 30px 16px",title:"Admit Cards — "+exEn(e),file:"Admit-Cards-"+(p.cls||"All")+"-"+exEn(e),raw:pages}};
 PRINT.tabSheet=p=>{const e=exArgs(p),cls=exClsList(e,p.cls).filter(nIn);if(!cls.length)throw {msg:"No students to print."};const bl=[];
   cls.forEach((c,ci)=>{const R=exResFor(e,c),subs=R.subs;if(!subs.length)return;if(bl.length)bl.push({pb:true});bl.push(H(BLH(esc(bnOf(exB(e)))+" ফলাফল সীট – "+bnN(e.yr)+" ইং",esc(clsBn(c)))));
     const top=[`<th rowspan="2">রোল</th>`,`<th rowspan="2" style="text-align:left">ছাত্র-ছাত্রীর নাম</th>`],bot=[];
@@ -1365,14 +1402,16 @@ PRINT.tabSheet=p=>{const e=exArgs(p),cls=exClsList(e,p.cls).filter(nIn);if(!cls.
     bl.push(H(bsig(["অভিভাবকদের স্বাক্ষর","শ্রেণি শিক্ষকের স্বাক্ষর","মোহতামিমের স্বাক্ষর"])))});
   if(!bl.length)throw {msg:"No subjects set for this class — see Settings → Exams & results."};
   return {bnp:true,land:true,head:"",mhd:BMH("ফলাফল সীট"),foot:BPF(),title:"Result Sheet — "+exEn(e),file:"Result-Sheet-"+(p.cls||"All")+"-"+exEn(e),blocks:bl}};
-PRINT.resCards=async p=>{const e=exArgs(p),items=[];exClsList(e,p.cls).forEach(c=>{const R=exResFor(e,c);if(R.subs.length)R.rows.filter(r=>!p.sid||r.s.id===p.sid).forEach(r=>items.push({r,R,c}))});if(!items.length)throw {msg:"No students to print."};await loadPhotos(items.map(x=>x.r.s.id));const cf=cfg();
-  const card=({r,R,c})=>{const s=r.s,ph=S.photos[s.id],n=R.subs.length;return `<div class="rcd"><div class="rch"><img src="${LOGO}" alt=""><div class="t"><div class="n">${esc(cf.nameBn||cf.name)}</div><div class="a">${esc(cf.addressBn||cf.address)}</div></div><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:""}</div></div>
+const yrAtt=(id,yr)=>{let p=0,t=0;Object.values(S.att).forEach(a=>{const v=a.rec?.[id];if(v&&String(a.date).startsWith(yr+"-")){t++;if(v!=="A"&&v!=="E")p++}});return t?{p,t,pc:Math.round(p/t*100)}:null};
+PRINT.resCards=async p=>{const e=exArgs(p),items=[];await Promise.all(Array.from({length:12},(_,i)=>ensureMonth(e.yr+"-"+pad(i+1))));exClsList(e,p.cls).forEach(c=>{const R=exResFor(e,c);if(R.subs.length)R.rows.filter(r=>!p.sid||r.s.id===p.sid).forEach(r=>items.push({r,R,c}))});if(!items.length)throw {msg:"No students to print."};await loadPhotos(items.map(x=>x.r.s.id));const cf=cfg();
+  const card=({r,R,c},one)=>{const s=r.s,ph=S.photos[s.id],n=R.subs.length,rp=Math.min(one?32:16,Math.max(one?12.5:6,((one?430:270)/n-(one?18:16))/2)).toFixed(1);return `<div class="rcd"><div class="rch"><img src="${LOGO}" alt=""><div class="t"><div class="n">${esc(cf.nameBn||cf.name)}</div><div class="a">${esc(cf.addressBn||cf.address)}</div></div><div class="ph">${isImg(ph)?`<img src="${ph}" alt="">`:""}</div></div>
   <div class="bpt"><span>${esc(bnOf(exB(e)))} ফলাফল – ${bnN(e.yr)} ইং</span></div>
   <div class="rcf"><div class="w"><span>ছাত্র-ছাত্রীর নামঃ</span><b>${esc(s.nameBn||s.name)}</b></div><div><span>শ্রেণিঃ</span><b>${esc(clsBn(c))}</b></div><div><span>রোলঃ</span><b>${bnN(s.roll||"—")}</b></div><div class="w"><span>পিতা/মাতার নামঃ</span><b>${esc(s.father||s.mother||"")}</b></div></div>
-  <table class="rtab"><colgroup><col style="width:33%"><col style="width:11%"><col style="width:14%"><col style="width:11%"><col style="width:11%"><col style="width:9%"><col style="width:11%"></colgroup><thead><tr><th style="text-align:left">বিষয়</th><th>পূর্ণমান</th><th>প্রাপ্ত নম্বর</th><th>মোট নম্বর</th><th>গড় নম্বর</th><th>গ্রেড</th><th>মেধা স্থান</th></tr></thead><tbody>${R.subs.map((b,i)=>{const v=r.mk[b.k];return `<tr><td>${esc(b.bn)}</td><td class="c">${bnN(b.full)}</td><td class="c">${blank(v)?"":v==="x"?'<span class="cA">অনুপস্থিত</span>':r.pf[b.k]?`<span class="cA">${bnN(v)}</span>`:bnN(v)}</td>${i?"":`<td class="m" rowspan="${n}">${r.num?bnN(r.tot):""}</td><td class="m" rowspan="${n}">${r.num?bnN(avgS(r.avg)):""}</td><td class="m" rowspan="${n}">${r.grade||""}</td><td class="m" rowspan="${n}">${r.pos?bnOrd(r.pos):""}</td>`}</tr>`}).join("")}</tbody></table>
-  <div class="rres"><div>ফলাফলঃ <b class="${r.grade==="F"?"cA":"cP"}">${r.grade?(r.grade==="F"?"অকৃতকার্য":"উত্তীর্ণ"):"—"}</b></div><span>গ্রেডঃ A+ ৮০–১০০ · A ৭০–৭৯ · A- ৬০–৬৯ · B ৫০–৫৯ · C ৪০–৪৯ · D ৩৩–৩৯ · F ০–৩২</span></div>
-  <div class="rsg3"><div>অভিভাবকের স্বাক্ষর</div><div>শ্রেণি শিক্ষকের স্বাক্ষর</div><div>মোহতামিমের স্বাক্ষর</div></div></div>`};
-  const pages=[];for(let i=0;i<items.length;i+=2)pages.push(`<div class="rcg">${items.slice(i,i+2).map(card).join("")}${items.length-i<2?`<div class="rcd ghost"></div>`:""}</div>`);
+  <table class="rtab" style="--rp:${rp}px"><colgroup><col style="width:31%"><col style="width:10%"><col style="width:13%"><col style="width:12%"><col style="width:13%"><col style="width:9%"><col style="width:12%"></colgroup><thead><tr><th style="text-align:left">বিষয়</th><th>পূর্ণমান</th><th>প্রাপ্ত নম্বর</th><th>মোট নম্বর</th><th>গড় নম্বর</th><th>গ্রেড</th><th>মেধা স্থান</th></tr></thead><tbody>${R.subs.map((b,i)=>{const v=r.mk[b.k];return `<tr><td>${esc(b.bn)}</td><td class="c">${bnN(b.full)}</td><td class="c">${blank(v)?"":v==="x"?'<span class="cA">অনুপস্থিত</span>':r.pf[b.k]?`<span class="cA">${bnN(v)}</span>`:bnN(v)}</td>${i?"":`<td class="m" rowspan="${n}">${r.num?bnN(r.tot):""}</td><td class="m" rowspan="${n}">${r.num?bnN(avgS(r.avg)):""}</td><td class="m" rowspan="${n}">${r.grade||""}</td><td class="m" rowspan="${n}">${r.pos?bnOrd(r.pos):""}</td>`}</tr>`}).join("")}</tbody></table>
+  <div class="rres"><div class="rr1"><div>ফলাফলঃ <b class="${r.grade==="F"?"cA":"cP"}">${r.grade?(r.grade==="F"?"অকৃতকার্য":"উত্তীর্ণ"):"—"}</b></div>${(a=>a?`<div>উপস্থিতিঃ <b>${bnN(a.p)}/${bnN(a.t)} দিন (${bnN(a.pc)}%)</b></div>`:"")(yrAtt(s.id,e.yr))}</div><span>গ্রেডঃ A+ ৮০–১০০ · A ৭০–৭৯ · A- ৬০–৬৯ · B ৫০–৫৯ · C ৪০–৪৯ · D ৩৩–৩৯ · F ০–৩২</span></div>
+  <div class="rrem"><span>শ্রেণি শিক্ষকের মন্তব্যঃ</span><i></i></div><div class="rrem"><i></i></div><div class="rsg3"><div>অভিভাবকের স্বাক্ষর</div><div>শ্রেণি শিক্ষকের স্বাক্ষর</div><div>মোহতামিমের স্বাক্ষর</div></div></div>`};
+  if(p.sid&&items.length===1)return {bnp:true,title:"Result Card — "+items[0].r.s.name,file:"Result-Card-"+items[0].r.s.name+"-"+exEn(e),raw:[`<div class="rcg one">${card(items[0],1)}</div>`]};
+  const pages=[];for(let i=0;i<items.length;i+=2)pages.push(`<div class="rcg">${items.slice(i,i+2).map(x=>card(x)).join("")}${items.length-i<2?`<div class="rcd ghost"></div>`:""}</div>`);
   return {bnp:true,land:true,title:"Result Cards — "+exEn(e),file:"Result-Cards-"+(items.length===1?items[0].r.s.name:(p.cls||"All"))+"-"+exEn(e),raw:pages}};
 PRINT.exMerit=p=>{const e=exArgs(p),top=p.top==="all"?999:+(p.top||(p.cls?999:3)),cls=exClsList(e,p.cls).filter(nIn),bl=[H(BLH(esc(bnOf(exB(e)))+" মেধা তালিকা – "+bnN(e.yr)+" ইং",p.cls?esc(clsBn(p.cls)):""))];
   cls.forEach(c=>{const rk=exResFor(e,c).rows.filter(r=>r.pos&&r.pos<=top&&r.grade&&r.grade!=="F").sort((a,b)=>a.pos-b.pos);if(!rk.length)return;if(!p.cls)bl.push(H(`<div class="psec bn">${esc(clsBn(c))}</div>`));
@@ -1402,11 +1441,11 @@ function admPages(r,kind){const c=cfg(),id=r?.id,PH=k=>id&&isImg(S.photos[id+k])
   ${SH("Parents","পিতা-মাতার তথ্য")}<div class="ag">${pcol("Father","পিতা","_f",r?.father,r?.fatherOcc,r?.fatherNid,r?.fatherPhone)}${pcol("Mother","মাতা","_m",r?.mother,r?.motherOcc,r?.motherNid,r?.motherPhone)}</div>
   ${SH("Guardian (if other than parents)","অভিভাবক (পিতা-মাতা ব্যতীত)")}<div class="ag">${F("Name","নাম",r?.lgName)}${F("Relation","সম্পর্ক",r?.lgRel)}${F("Occupation","পেশা",r?.lgOcc)}${F("Mobile","মোবাইল",r?.lgPhone)}${F("Primary contact for SMS","যোগাযোগের মোবাইল (SMS)",r?.phone,1)}</div>
   ${SH("Address","ঠিকানা")}<table class="adr"><colgroup><col style="width:16%"><col><col style="width:18%"><col style="width:20%"><col style="width:17%"></colgroup><thead><tr><th></th><th>Village / road<br>গ্রাম / রোড</th><th>Post office<br>ডাকঘর</th><th>Thana / upazila<br>থানা / উপজেলা</th><th>District<br>জেলা</th></tr></thead><tbody><tr><td><b>Present</b><br>বর্তমান</td>${adr(1)}</tr><tr><td><b>Permanent</b><br>স্থায়ী</td>${adr(0)}</tr></tbody></table>
-  ${SH("Previous education","পূর্ববর্তী শিক্ষা")}<div class="ag" style="--c:3">${F("Institution","প্রতিষ্ঠানের নাম",r?.prevInst,1)}${F("Class completed","যে শ্রেণি সম্পন্ন করেছে",r?.prevClass)}${F("Year","সাল",r?.prevYear)}${F("Result","ফলাফল",r?.prevResult)}</div>
+  ${SH("Previous education","পূর্ববর্তী শিক্ষা")}<div class="ag" style="grid-template-columns:2.1fr 1.4fr .7fr .9fr">${F("Institution","প্রতিষ্ঠানের নাম",r?.prevInst)}${F("Class completed","যে শ্রেণি সম্পন্ন করেছে",r?.prevClass)}${F("Year","সাল",r?.prevYear)}${F("Result","ফলাফল",r?.prevResult)}</div>
   ${SH("Admission sought","ভর্তির তথ্য")}<div class="af w" style="align-items:flex-start"><span class="l"><b>Class / department</b>যে শ্রেণি / বিভাগে ভর্তি হতে ইচ্ছুক</span><span class="chk">${c.classes.map(x=>CB(r&&(stud?stud.cls:r.cls)===x,esc(x))).join("")}</span></div>
   <div class="ag" style="margin-top:6px"><div class="af"><span class="l"><b>Residential status</b>আবাসিক অবস্থা</span><span class="chk">${CB(r?.resid==="Residential","Residential · আবাসিক")}${CB(r&&r.resid!=="Residential","Day scholar · অনাবাসিক")}</span></div></div>
   <div class="decl">I declare that all the information above is correct. · আমি ঘোষণা করছি যে, উপরের সকল তথ্য সঠিক।</div>
-  <div class="sig" style="margin-top:30px"><div>Applicant's signature<br>আবেদনকারীর স্বাক্ষর</div><div>Guardian's signature<br>অভিভাবকের স্বাক্ষর</div><div>Date<br>তারিখ</div></div>`+PF();
+  <div class="sig" style="margin-top:16px"><div>Applicant's signature<br>আবেদনকারীর স্বাক্ষর</div><div>Guardian's signature<br>অভিভাবকের স্বাক্ষর</div><div>Date<br>তারিখ</div></div>`+PF();
   const rules=String(c.undertaking||"").split("\n").map(l=>l.trim()).filter(Boolean).map(l=>{const [bn,en]=l.split("|").map(x=>x.trim());return `<li><span class="ub">${esc(bn)}</span>${en?`<span class="ue">${esc(en)}</span>`:""}</li>`}).join("");
   const p2=`<div class="mhd"><img src="${LOGO}" alt=""><b>${esc(c.name)}</b><span>Admission form — page 2 · ${esc(r?.formNo||"")}</span></div>
   ${SH("Guardian's undertaking","অভিভাবকের অঙ্গীকারনামা")}<div class="und"><p>আমি উক্ত ছাত্রের অভিভাবক হিসেবে অঙ্গীকার করছি যে — <span class="ue">As the guardian of the above student, I promise that:</span></p><ol>${rules}</ol></div>
@@ -1423,7 +1462,7 @@ PRINT.admForm=async p=>{let r=null,kind="blank";if(p.app){r=app(p.app);kind="app
   return {bn:true,title:r?"Admission Form — "+r.name:"Admission Application Form",file:r?"Admission-Form-"+r.name:"Admission-Form-Blank",raw:admPages(r,kind)}};
 PRINT.merit=()=>{const list=S.apps.filter(a=>(a.yr||S.yr)===S.yr&&a.test&&a.test.total).sort((a,b)=>b.test.obtained/b.test.total-a.test.obtained/a.test.total);
   return {title:"Admission Test — Merit List",file:"Merit-List-"+S.yr,meta:`Session ${S.yr} · ${list.length} candidates tested · ${stamp()}`,
-  blocks:[T([["Rank","6%","center"],["Form no.","12%"],["Applicant","25%"],["Class applied","12%"],["Marks","11%","center"],["%","7%","center"],["Eligible class","12%"],["Status","15%"]],list.map((a,i)=>[i+1,esc(a.formNo),`<b>${esc(a.name)}</b>${a.nameBn?"<br>"+esc(a.nameBn):""}`,esc(a.cls),`${nf(a.test.obtained)}/${nf(a.test.total)}`,Math.round(a.test.obtained/a.test.total*100)+"%",esc(a.test.eligible||""),APPST[a.status]?.[0]||""]))],sign:["Exam controller","Principal"]}};
+  blocks:[T([["Rank","6%","center"],["Form no.","15%"],["Applicant","25%"],["Class applied","12%"],["Marks","10%","center"],["%","7%","center"],["Eligible class","12%"],["Status","13%"]],list.map((a,i)=>[i+1,`<span style="white-space:nowrap">${esc(a.formNo)}</span>`,`<b>${esc(a.name)}</b>${a.nameBn?"<br>"+esc(a.nameBn):""}`,esc(a.cls),`${nf(a.test.obtained)}/${nf(a.test.total)}`,Math.round(a.test.obtained/a.test.total*100)+"%",esc(a.test.eligible||""),APPST[a.status]?.[0]||""]))],sign:["Exam controller","Principal"]}};
 
 /* ===== RENDER ===== */
 const main=$("#main");
@@ -1468,6 +1507,7 @@ document.addEventListener("click",async e=>{
     "satt-save":async()=>{if(!need())return;b.disabled=true;const dd=U.sattD,rec={};S.staff.filter(t=>t.status!=="left").forEach(t=>rec[t.id]={s:U.sd[dd][t.id]?.s||"P",in:U.sd[dd][t.id]?.in||""});
       const doc={date:dd,mo:dd.slice(0,7),rec,ts:Date.now()};try{await S.db.doc("staffatt/"+dd).set(doc);S.satt[dd]=doc;U.sdirty[dd]=0;toast("Staff attendance saved");render()}catch(err){fail(err);b.disabled=false}},
     "hz-add":()=>hifzLog(U.hz),
+    "me":()=>{if(!SB||!S.user)return toast("Test mode — not signed in");confirmBox(`Sign out of ${S.user.email}?`,async()=>{await SB.auth.signOut();location.reload()},"Sign out")},
     "ex-new":()=>{U.exNext=null;exForm()},
     "ex-step":()=>{const e=curExam()||exList()[0],t=d.t==="notice"?"overview":d.t;if(!e){U.exNext=t;toast("Create the exam first — then this step opens");return exForm()}U.exam=e.id;U.exTab=t;render();if(d.t==="notice")setTimeout(()=>{const n=$("#exNotice");if(n){n.scrollIntoView({behavior:"smooth",block:"center"});n.focus()}},80);else scrollTo(0,0)},"ex-edit":()=>exForm(S.exams.find(x=>x.id===d.id)),"ex-open":()=>{U.exam=d.id;U.exTab="overview";render();scrollTo(0,0)},"ex-back":()=>{U.exam=null;render();scrollTo(0,0)},
     "ex-tab":()=>{U.exTab=d.t;render()},"ex-cls":()=>{U.exCls=d.c;render()},"ex-go":()=>{U.exTab=d.t;U.exCls=d.c;render();scrollTo(0,0)},
@@ -1537,6 +1577,8 @@ render();
 
 /* ===== LOCAL DATABASE (temporary until Supabase) ===== */
 function LocalDB(){const KEY="dq_madrasah_db_v1";let store={};try{store=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  const CLEAN="dq_clean_20261214";if(!localStorage.getItem(CLEAN)){const keep={};for(const k in store)if(k.startsWith("config/"))keep[k]=store[k];const n=Object.keys(store).length-Object.keys(keep).length;store=keep;
+    try{localStorage.setItem(KEY,JSON.stringify(store));localStorage.setItem(CLEAN,"1")}catch(e){}if(n)setTimeout(()=>toast("Old test data cleared — the software is empty and ready"),1800)}
   const subs=new Set(),meta={fromCache:false,hasPendingWrites:false},clone=v=>v==null?v:JSON.parse(JSON.stringify(v)),segs=p=>p.split("/").length;
   const notify=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){console.error(e);toast("Browser storage is full — the Supabase version removes this limit")}subs.forEach(f=>{try{f()}catch(e){console.error(e)}})};
   const snap=p=>({id:p.split("/").pop(),exists:p in store,data:()=>clone(store[p]),metadata:meta});
@@ -1551,17 +1593,62 @@ function LocalDB(){const KEY="dq_madrasah_db_v1";let store={};try{store=JSON.par
     onSnapshot:next=>{const run=()=>next(snap(p));subs.add(run);run();return ()=>subs.delete(run)},collection:c=>query(p+"/"+c,[])}}
   return {doc,collection:c=>query(c,[])}}
 
-/* ===== SUPABASE CONNECTION TEST ===== */
+/* ===== SUPABASE: login + database ===== */
 let SB=null;
-async function connectSupabase(){
-  try{await loadJS(SBJS);SB=window.supabase.createClient(SB_URL,SB_KEY);
-    const res=await Promise.race([SB.from("app_ping").select("*").limit(1),new Promise(r=>setTimeout(()=>r({error:{message:"timeout"},status:0}),12000))]);
-    const {error,status}=res;
-    if(!error||error.code==="PGRST205"||error.code==="42P01")return {ok:true};
-    if(status===0)return {ok:false,msg:"Can't reach Supabase — check the internet connection, or the project may be paused."};
-    if(status===401||status===403||/api key/i.test(error.message||""))return {ok:false,msg:"Supabase rejected the key — check the publishable key."};
-    return {ok:false,msg:"Supabase error: "+(error.message||"status "+status)};
-  }catch(e){console.error(e);return {ok:false,msg:"Can't load the Supabase library — check the internet connection."}}}
+function SupaDB(sb){
+  const TB=new Set(["config","students","staff","applications","exams","attendance","staffatt","fees","ledger","hifz","photos"]);
+  const meta={fromCache:false,hasPendingWrites:false},L={},T={};
+  const split=p=>{const i=p.indexOf("/"),t=p.slice(0,i);if(!TB.has(t))throw {msg:"Unknown record type: "+t};return [t,p.slice(i+1)]};
+  const kick=t=>{clearTimeout(T[t]);T[t]=setTimeout(()=>(L[t]||[]).forEach(f=>f()),250)};
+  const listen=(t,run)=>{(L[t]=L[t]||new Set).add(run);run();return ()=>L[t].delete(run)};
+  const ok=({error})=>{if(error)throw error};
+  const snap=(id,row)=>({id,exists:!!row,data:()=>row?structuredClone(row.data):undefined,metadata:meta});
+  let was=false;sb.channel("dq-live").on("postgres_changes",{event:"*",schema:"public"},pl=>kick(pl.table)).subscribe(st=>{
+    if(st==="SUBSCRIBED"){if(was)Object.keys(L).forEach(kick);was=false;if(S.sb&&!S.sb.ok){S.sb.ok=true;setChip(true)}}
+    else if(st==="CHANNEL_ERROR"||st==="TIMED_OUT"||st==="CLOSED"){was=true;if(S.sb){S.sb.ok=false;setChip(true)}}});
+  const OP={"==":"eq","!=":"neq","<":"lt","<=":"lte",">":"gt",">=":"gte"};
+  function query(t,f){const q={where:(k,o,v)=>query(t,[...f,[k,o,v]]),orderBy:()=>q,limit:()=>q,
+    get:async()=>{const rows=[];for(let a=0;;a+=1000){let r=sb.from(t).select("id,data");for(const [k,o,v] of f)r=o==="in"?r.in("data->>"+k,v.map(String)):r[OP[o]]("data->>"+k,String(v));
+        const {data,error}=await r.order("id").range(a,a+999);if(error)throw error;rows.push(...data);if(data.length<1000)break}
+      const docs=rows.map(x=>snap(x.id,x));return {docs,size:docs.length,empty:!docs.length,metadata:meta,docChanges:()=>[]}},
+    onSnapshot:(next,err)=>listen(t,()=>q.get().then(next,err||(e=>console.error(e)))),
+    doc:id=>doc(t+"/"+(id||uid())),add:async d=>{const r=doc(t+"/"+uid());await r.set(d);return r}};return q}
+  function doc(p){const [t,id]=split(p);return {id,path:p,
+    get:async()=>{const {data,error}=await sb.from(t).select("id,data").eq("id",id).maybeSingle();if(error)throw error;return snap(id,data)},
+    set:async d=>{ok(await sb.from(t).upsert({id,data:JSON.parse(JSON.stringify(d))}));kick(t)},
+    update:async d=>{const r=await sb.rpc("merge_doc",{t,k:id,patch:JSON.parse(JSON.stringify(d))});if(r.error){if(r.error.code==="P0002")throw {code:"invalid_argument",msg:"This record no longer exists."};throw r.error}kick(t)},
+    delete:async()=>{ok(await sb.from(t).delete().eq("id",id));kick(t)},
+    onSnapshot:(next,err)=>listen(t,()=>doc(p).get().then(next,err||(e=>console.error(e))))}}
+  return {doc,collection:c=>query(c,[])}}
+function gate(inner){let g=$("#login");if(!g){g=document.createElement("div");g.id="login";g.className="lgw";document.body.append(g)}const c=cfg();
+  g.innerHTML=`<div class="lgs"><img src="${LOGO}" alt=""><b>${esc(c.nameBn||"")}</b><h2>${esc(c.name)}</h2><p>${esc(c.address)}</p><small>Madrasah Management System</small></div><div class="lgc">${inner}</div>`;return g}
+const gateMsg=(title,text,btns)=>new Promise(res=>{const g=gate(`<div class="lgf"><h1>${title}</h1><p class="lgm">${text}</p><div class="lgb">${btns.map(([k,l,cls])=>`<button type="button" class="btn ${cls||""}" data-k="${k}">${l}</button>`).join("")}</div></div>`);
+  g.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>res(b.dataset.k))});
+function loginForm(){return new Promise(res=>{const g=gate(`<form class="lgf" id="lgf" novalidate><h1>Sign in</h1><p class="lgm">Use the email and password given by the madrasah office.</p>
+  <label for="lg_e">Email</label><input id="lg_e" type="email" autocomplete="username" inputmode="email" required>
+  <label for="lg_p">Password</label><div class="lgp"><input id="lg_p" type="password" autocomplete="current-password" required><button type="button" id="lg_eye" aria-label="Show password">Show</button></div>
+  <div class="lge" id="lg_err" role="alert"></div><button class="btn" type="submit" id="lg_go">${ic("check",18)}<span>Sign in</span></button></form>`);
+  const e=$("#lg_e"),p=$("#lg_p"),er=$("#lg_err"),go=$("#lg_go");e.focus();
+  $("#lg_eye").onclick=()=>{const s=p.type==="password";p.type=s?"text":"password";$("#lg_eye").textContent=s?"Hide":"Show"};
+  $("#lgf").onsubmit=async ev=>{ev.preventDefault();er.textContent="";if(!e.value.trim()||!p.value){er.textContent="Enter your email and password.";return}
+    go.disabled=true;go.querySelector("span").textContent="Signing in…";
+    try{const {data,error}=await SB.auth.signInWithPassword({email:e.value.trim(),password:p.value});if(error)throw error;res(data.session)}
+    catch(x){er.textContent=/invalid login/i.test(x?.message||"")?"Wrong email or password.":/not confirmed/i.test(x?.message||"")?"This email is not confirmed yet — in Supabase → Authentication → Users, confirm the user.":/fetch|network/i.test(x?.message||"")?"No internet connection — try again.":(x?.message||"Could not sign in.");go.disabled=false;go.querySelector("span").textContent="Sign in";p.select()}}})}
+async function startSupabase(){
+  for(;;){
+    try{if(!window.supabase)await loadJS(SBJS)}catch(e){if(await gateMsg("No connection","Can't reach the internet right now. Check the connection and try again.",[["r","Try again"]]))continue}
+    if(!SB)SB=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,storageKey:"dq-auth"}});
+    let session=(await SB.auth.getSession()).data?.session;if(!session)session=await loginForm();
+    const r=await SB.rpc("is_member");
+    if(r.error){const set=["PGRST202","PGRST205","42883","42P01"].includes(r.error.code);
+      const k=await gateMsg(set?"Database not set up yet":"Can't reach the database",set?"Run <b>schema.sql</b> once in Supabase → SQL Editor, then press Try again.":"The server did not answer. Check the internet connection, or the Supabase project may be paused.",[["r","Try again"],["o","Sign out","ghost"]]);
+      if(k==="o"){await SB.auth.signOut();}continue}
+    if(!r.data){const k=await gateMsg("No access yet",`<b>${esc(session.user.email)}</b> can sign in, but is not on the madrasah's user list. Add this email to the <b>app_users</b> table in Supabase, then press Try again.`,[["r","Try again"],["o","Use another account","ghost"]]);
+      if(k==="o")await SB.auth.signOut();continue}
+    S.user=session.user;SB.auth.onAuthStateChange(ev=>{if(ev==="SIGNED_OUT")location.reload()});
+    $("#login")?.remove();const em=session.user.email||"",nm=em.split("@")[0];
+    const me=$(".me");if(me){me.querySelector(".av").textContent=(nm.slice(0,2)||"AD").toUpperCase();me.querySelector("b").textContent=nm;me.querySelector("small").textContent=em;me.title="Signed in as "+em+" — click to sign out"}
+    return SupaDB(SB)}}
 function setChip(demo){const sy=$("#sync"),t=sy.querySelector("span");
   if(!demo){sy.className="sync ok";t.textContent="Synced";return}
   if(!S.sb){sy.className="sync";t.textContent="Connecting…";return}
@@ -1576,8 +1663,8 @@ function subYear(){S.yrSubs.forEach(u=>{try{u()}catch(_){}});S.yrSubs=[];S.fees=
   const has=window.claude&&typeof claude.use==="function";
   if(has)claude.use("downloads").then(x=>{S.dl=x}).catch(()=>{});
   let db=has?await claude.use("db"):null;const sy=$("#sync"),demo=!db;
-  if(demo){db=LocalDB();S.note="";
-    connectSupabase().then(r=>{S.sb=r;S.note=r.ok?"":r.msg+" Data is saving in this browser for now.";setChip(true);if(READY)render()})}
+  if(demo&&/[?&]local\b/.test(location.search)){db=LocalDB();S.sb={ok:true};S.note="Test mode — data stays in this browser only."}
+  else if(demo){db=await startSupabase();if(!db)return;S.sb={ok:true}}
   S.db=db;const ms=curYM()+"-01",w=addDays(today(),-7);S.since=w<ms?w:ms;
   let fresh=0;const want=7,got={};
   const timer=setTimeout(()=>{S.note="Can't reach the server right now — what you see may be out of date.";render()},10000);
